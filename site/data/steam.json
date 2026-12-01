@@ -25,6 +25,14 @@
   },
   "news": [
     {
+      "date": 1796077888,
+      "excerpt": "NEW - I added Runes: five stones hanging on chains from the cave wall, each one boosting one of your stats: Click Damage, DPS, gold, Heat Resistance and Critical Damage. - The first rune unlocks once you pass floor 150…",
+      "feedlabel": "Community Announcements",
+      "gid": "1850460853000885",
+      "title": "1.14.0 Major Update — December 1, 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853000885"
+    },
+    {
       "date": 1794160909,
       "excerpt": "NEW - I added Contracts: with the Contracts button on the Awakening and Ascension pages you can pick contracts that make your next run harder and earn more Essence and Pure Essence. - You can pick up to 2 contracts per…",
       "feedlabel": "Community Announcements",
@@ -63,14 +71,6 @@
       "gid": "1847920302234093",
       "title": "1.13.32 Patch Notes — October 29, 2026",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302234093"
-    },
-    {
-      "date": 1793126017,
-      "excerpt": "The new tutorials in 1.13.30 left the screen locked for some players; I'm sorry for the trouble. To make up for it, enter BUGFIX1 in the code field on the main page of the Settings to get 50 diamonds. IMPROVEMENTS - I…",
-      "feedlabel": "Community Announcements",
-      "gid": "1847286114050061",
-      "title": "1.13.31 Patch Notes — October 27, 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114050061"
     }
   ],
   "screenshots": [
