@@ -37,7 +37,7 @@ jobs:
         run: python site/build_site.py
 
       - name: Rebuild the player guides
-        run: python guide/build.py
+        run: python site/guide/build.py
 
       - name: Commit if anything changed
         run: |

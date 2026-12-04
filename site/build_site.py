@@ -1,7 +1,7 @@
 """Render index.html: a landing page for the game, fed by Steam.
 
 Reads site/data/steam.json (written by site/steam.py) for the store copy, the
-announcements and the artwork, and reads guide/lang/*.py for the language tiles,
+announcements and the artwork, and reads site/guide/lang/*.py for the language tiles,
 so the home page never lists a guide by hand.
 
 Images and the trailer thumbnail are hotlinked from Steam's CDN on purpose: they
@@ -24,7 +24,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-sys.path.insert(0, os.path.join(ROOT, "guide"))
+sys.path.insert(0, os.path.join(ROOT, "site", "guide"))
 
 import build as guide_build
 import landing_style as style_module

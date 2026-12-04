@@ -4,8 +4,8 @@
 this folder, then rebuild - never hand-edit the HTML, the next build overwrites it.
 
 ```bash
-python guide/build.py             # write all 18 player_guide_*.html
-python guide/build.py tr de       # or just some languages
+python site/guide/build.py        # write all 18 player_guide_*.html
+python site/guide/build.py tr de  # or just some languages
 ```
 
 ## What lives where
@@ -38,5 +38,5 @@ python guide/build.py tr de       # or just some languages
 1. Add the code to `LANGUAGES` in `build.py`.
 2. Regenerate `names.py` with the new language from the game project.
 3. Copy `lang/en.py` to `lang/<code>.py`, translate, and set `name`, `html_lang`, `locale`.
-4. Run `python guide/build.py`, then `python site/build_site.py` - the home page reads the
+4. Run `python site/guide/build.py`, then `python site/build_site.py` - the home page reads the
    language tiles from these same modules, so it picks the new language up on its own.

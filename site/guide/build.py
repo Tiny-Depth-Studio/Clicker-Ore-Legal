@@ -7,8 +7,8 @@ generated from the game's localization tables) and one prose dictionary per lang
 A balance fix is a single edit in numbers.py and a rebuild; a wording fix
 touches exactly one language file.
 
-Run:  python guide/build.py            # every language that has a lang/ file
-      python guide/build.py tr de      # just those two
+Run:  python site/guide/build.py            # every language that has a lang/ file
+      python site/guide/build.py tr de      # just those two
 """
 
 import importlib
@@ -16,7 +16,7 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
+ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 
 import names as names_module

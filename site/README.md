@@ -43,7 +43,7 @@ carries a Content-Security-Policy `<meta>`: no script, no forms, no `<base>`, im
 from this site (plus Steam's CDN on the landing page). `style-src` is `'unsafe-inline'`
 because the pages use inline `<style>` blocks and a few `style="..."` attributes; with
 scripts blocked that only allows CSS. The policy lives in the templates (`build_site.py`,
-`guide/build.py`) and in the two hand-written legal pages.
+`site/guide/build.py`) and in the two hand-written legal pages.
 
 Workflow actions are pinned to commit SHAs; Dependabot (`.github/dependabot.yml`)
 proposes updates monthly.
