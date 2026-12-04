@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>MELHORIAS</b>\n- Os cards de picareta, armadura e pet pesam menos no jogo durante a mineração; o jogo fica mais fluido com o menu aberto.\n\n<b>CORREÇÕES</b>\n- Corrigidos os travamentos constantes e congelamentos de vários segundos para jogadores cujos golens chegaram a níveis muito altos.\n\nObrigado ao jogador que relatou o problema com um arquivo de save e um vídeo!\nBoa escavação!",
+   "date": "2026-12-05",
+   "id": "2026-12-05_1.14.2",
+   "subtitle": "Corrigidos travamentos e congelamentos para jogadores com golens de nível muito alto",
+   "summary": "Corrigidos os travamentos constantes e congelamentos de segundos para jogadores com golens de nível muito alto; os cards de melhoria ficaram mais leves.",
+   "title": "1.14.2 Notas do patch — 5 de dezembro de 2026",
+   "version": "1.14.2"
+  },
+  {
    "body": "<b>MELHORIAS</b>\n- O dano excedente agora também passa para o minério do próximo andar com o Andar automático ativado; um golpe forte pode subir até 20 andares de uma vez.\n- O salto de tempo também passa o dano excedente para os próximos andares da mesma forma com o Andar automático ativado.\n\n<b>CORREÇÕES</b>\n- Corrigido o problema em que minérios ficavam presos com 0 de vida sem quebrar, o que fazia o Andar automático parar de avançar.\n- Corrigido o escudo que continuava aparecendo em um minério depois de ser esvaziado pelo dano excedente.\n- Corrigido o Cristal de Ouro do andar da resposta de uma inscrição na parede, que podia recomeçar no mesmo andar e perder sua recompensa.\n\nDesculpe pelo transtorno: digite BUGFIX2 no campo de código da página Geral das Configurações e receba 50 diamantes.\nBoa escavação!",
    "date": "2026-12-02",
    "id": "2026-12-02_1.14.1",
@@ -170,15 +179,6 @@
    "summary": "Salto de tempo, minérios raros, cristal dourado, dois pacotes premium e várias correções.",
    "title": "1.5.12 Notas de atualização — 23 de agosto de 2026",
    "version": "1.5.12"
-  },
-  {
-   "body": "<b>NOVIDADES</b>\n- Adicionada a Roleta da Sorte: uma roda de 8 fatias que se renova a cada 3 horas.\n- 2 giros grátis por ciclo; os seguintes custam diamantes e cada giro aumenta o preço do próximo.\n- Fatias ganhas ficam fechadas durante o ciclo; a roda pode ser esvaziada por completo.\n- As recompensas incluem ouro, pedra de minério, Taskium, pedra de habilidade, essência, chave de masmorra, diamantes e impulsos temporários.\n- O ícone de informações do painel mostra a quantidade e a chance atual de cada recompensa.\n- As dicas das fatias mostram o efeito dos impulsos em porcentagem e o valor exato das moedas.\n- Adicionada a opção de pular a animação do giro.\n- Um ponto de notificação aparece no botão da roleta quando um giro grátis está pronto.\n- Impulsos ativos são listados na tela com o tempo restante.\n\n<b>MELHORIAS</b>\n- A recompensa de ouro escala com o seu andar atual.\n- As dicas de conquistas agora mostram sua porcentagem de progresso.\n- A conversão máxima no comércio agora é calculada automaticamente.\n- Manutenção do servidor e problemas de conexão agora mostram mensagens separadas.\n- Atualizações de tradução em 18 idiomas.\n\n<b>CORREÇÕES</b>\n- Corrigido o botão de aceitar tarefa que às vezes não mostrava o preço.\n- Corrigido o tremido das dicas sob o cursor e o bloqueio de botões abaixo delas.\n\nBoa mineração!",
-   "date": "2026-08-19",
-   "id": "2026-08-19_1.4.11",
-   "subtitle": "A Roleta da Sorte chegou: gire e ganhe!",
-   "summary": "Roleta da Sorte, probabilidades ao vivo, opção de pular a animação e várias correções.",
-   "title": "1.4.11 Notas de atualização — 19 de agosto de 2026",
-   "version": "1.4.11"
   }
  ],
  "language": "portuguese_brazil",

@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>ULEPSZENIA</b>\n- Karty kilofów, zbroi i zwierzaków mniej obciążają grę podczas kopania; z otwartym menu gra działa płynniej.\n\n<b>POPRAWKI</b>\n- Naprawiono ciągłe przycięcia i kilkusekundowe zawieszenia u graczy, których golemy osiągnęły bardzo wysoki poziom.\n\nDziękujemy graczowi, który zgłosił problem wraz z plikiem zapisu i nagraniem!\nUdanego kopania!",
+   "date": "2026-12-05",
+   "id": "2026-12-05_1.14.2",
+   "subtitle": "Naprawiono przycięcia i zawieszenia u graczy z golemami na bardzo wysokim poziomie",
+   "summary": "Naprawiono ciągłe przycięcia i kilkusekundowe zawieszenia u graczy z golemami na bardzo wysokim poziomie; karty ulepszeń mniej obciążają grę.",
+   "title": "1.14.2 Informacje o poprawce — 5 grudnia 2026",
+   "version": "1.14.2"
+  },
+  {
    "body": "<b>ULEPSZENIA</b>\n- Nadmiarowe obrażenia przechodzą teraz na rudę następnego piętra również przy włączonym Auto-piętrze; mocne uderzenie może wspiąć się nawet o 20 pięter naraz.\n- Przeskok czasu przy włączonym Auto-piętrze również przenosi nadmiarowe obrażenia na kolejne piętra w ten sam sposób.\n\n<b>POPRAWKI</b>\n- Naprawiono zacinanie się rud na 0 zdrowia bez rozbicia, przez które Auto-piętro przestawało postępować.\n- Naprawiono tarczę, która pozostawała widoczna na rudzie po tym, jak opróżniły ją nadmiarowe obrażenia.\n- Naprawiono złoty kryształ na piętrze odpowiedzi inskrypcji na ścianie, który mógł zacząć się od nowa na tym samym piętrze i stracić swoją nagrodę.\n\nPrzepraszam za kłopot: wpisz BUGFIX2 w polu kodu na stronie „Główne” w ustawieniach i odbierz 50 diamentów.\nUdanego kopania!",
    "date": "2026-12-02",
    "id": "2026-12-02_1.14.1",
@@ -170,15 +179,6 @@
    "summary": "Przeskok czasu, rzadkie rudy, złoty kryształ, dwa pakiety premium i wiele poprawek.",
    "title": "1.5.12 Informacje o aktualizacji — 23 sierpnia 2026",
    "version": "1.5.12"
-  },
-  {
-   "body": "<b>NOWOŚCI</b>\n- Dodano Koło Fortuny: koło z 8 polami, odnawiające się co 3 godziny.\n- 2 darmowe losowania na cykl; kolejne kosztują diamenty, a każde podnosi cenę następnego.\n- Wygrane pola pozostają zamknięte do końca cyklu; koło można całkowicie opróżnić.\n- Nagrody obejmują złoto, kamień rudy, Taskium, kamień umiejętności, esencję, klucz do lochu, diamenty i czasowe wzmocnienia.\n- Ikona informacji na panelu pokazuje liczbę i aktualną szansę wygranej każdej nagrody.\n- Podpowiedzi pól pokazują efekt wzmocnień w procentach, a nagrody walutowe jako dokładne kwoty.\n- Dodano opcję pomijania animacji losowania.\n- Na przycisku koła pojawia się kropka powiadomienia, gdy darmowe losowanie jest gotowe.\n- Aktywne wzmocnienia są wyświetlane na ekranie z pozostałym czasem.\n\n<b>ULEPSZENIA</b>\n- Nagroda w złocie skaluje się z twoim aktualnym piętrem.\n- Podpowiedzi osiągnięć pokazują teraz procent postępu.\n- Maksymalna wymiana w handlu jest teraz liczona automatycznie.\n- Przerwa techniczna serwera i problemy z połączeniem mają teraz osobne komunikaty.\n- Aktualizacje tłumaczeń w 18 językach.\n\n<b>POPRAWKI</b>\n- Naprawiono przycisk przyjęcia zadania, który czasem nie pokazywał ceny.\n- Naprawiono migotanie podpowiedzi pod kursorem i blokowanie przycisków pod nimi.\n\nMiłego kopania!",
-   "date": "2026-08-19",
-   "id": "2026-08-19_1.4.11",
-   "subtitle": "Koło Fortuny już jest: zakręć i wygraj!",
-   "summary": "Koło Fortuny, podgląd szans na żywo, pomijanie animacji i wiele poprawek.",
-   "title": "1.4.11 Informacje o aktualizacji — 19 sierpnia 2026",
-   "version": "1.4.11"
   }
  ],
  "language": "polish",

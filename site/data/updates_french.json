@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>AMÉLIORATIONS</b>\n- Les cartes de pioche, d'armure et de familier pèsent moins sur le jeu pendant le minage ; le jeu est plus fluide avec le menu ouvert.\n\n<b>CORRECTIONS</b>\n- Correction des saccades constantes et des gels de plusieurs secondes chez les joueurs dont les golems ont atteint un très haut niveau.\n\nMerci au joueur qui a signalé le problème avec un fichier de sauvegarde et une vidéo !\nBonne excavation !",
+   "date": "2026-12-05",
+   "id": "2026-12-05_1.14.2",
+   "subtitle": "Correction des saccades et gels pour les joueurs aux golems de très haut niveau",
+   "summary": "Correction des saccades constantes et des gels de plusieurs secondes pour les joueurs aux golems de très haut niveau ; les cartes d'amélioration sont plus légères.",
+   "title": "1.14.2 Notes de correctif — 5 décembre 2026",
+   "version": "1.14.2"
+  },
+  {
    "body": "<b>AMÉLIORATIONS</b>\n- Les dégâts excédentaires se reportent désormais aussi sur le minerai de l'étage suivant avec l'Étage auto activé ; un coup puissant peut gravir jusqu'à 20 étages d'un coup.\n- Le saut temporel reporte aussi les dégâts excédentaires sur les étages suivants de la même façon avec l'Étage auto activé.\n\n<b>CORRECTIONS</b>\n- Correction des minerais bloqués à 0 PV sans se briser, ce qui empêchait l'Étage auto d'avancer.\n- Correction du bouclier qui restait affiché sur un minerai après avoir été vidé par des dégâts excédentaires.\n- Correction du cristal d'or de l'étage réponse d'une inscription murale qui pouvait recommencer au même étage et perdre sa récompense.\n\nDésolé pour le désagrément : saisissez BUGFIX2 dans le champ de code de la page Général des Options pour recevoir 50 diamants.\nBonne excavation !",
    "date": "2026-12-02",
    "id": "2026-12-02_1.14.1",
@@ -170,15 +179,6 @@
    "summary": "Saut temporel, minerais rares, cristal doré, deux formules premium et de nombreuses corrections.",
    "title": "1.5.12 Notes de mise à jour — 23 août 2026",
    "version": "1.5.12"
-  },
-  {
-   "body": "<b>NOUVEAUTÉS</b>\n- Ajout de la Roue de la chance : une roue à 8 cases qui se renouvelle toutes les 3 heures.\n- 2 tours gratuits par cycle ; les tours suivants coûtent des diamants, chaque tour augmente le prix du suivant.\n- Les cases gagnées restent fermées pendant le cycle ; la roue peut être entièrement vidée.\n- Les récompenses incluent or, pierre de minerai, Taskium, pierre de compétence, essence, clé de donjon, diamants et boosts temporaires.\n- L'icône d'info du panneau affiche le nombre et la chance de gain actuelle de chaque récompense.\n- Les infobulles des cases affichent l'effet des boosts en pourcentage et le montant exact des récompenses en monnaie.\n- Ajout d'une option pour passer l'animation de la roue.\n- Un point de notification apparaît sur le bouton de la roue quand un tour gratuit est prêt.\n- Les boosts actifs s'affichent à l'écran avec leur temps restant.\n\n<b>AMÉLIORATIONS</b>\n- La récompense d'or s'adapte à ton étage actuel.\n- Les infobulles des succès affichent désormais ton pourcentage de progression.\n- La conversion max dans le commerce est désormais calculée automatiquement.\n- La maintenance du serveur et les problèmes de connexion affichent désormais des messages distincts.\n- Mises à jour des traductions dans 18 langues.\n\n<b>CORRECTIONS</b>\n- Correction du bouton d'acceptation de quête qui n'affichait parfois pas le prix.\n- Correction des infobulles qui scintillaient sous le curseur et bloquaient les boutons en dessous.\n\nBon minage !",
-   "date": "2026-08-19",
-   "id": "2026-08-19_1.4.11",
-   "subtitle": "La Roue de la chance est là : tourne et gagne !",
-   "summary": "Roue de la chance, probabilités en direct, option pour passer l'animation et de nombreuses corrections.",
-   "title": "1.4.11 Notes de mise à jour — 19 août 2026",
-   "version": "1.4.11"
   }
  ],
  "language": "french",

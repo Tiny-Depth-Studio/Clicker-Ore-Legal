@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>İYİLEŞTİRMELER</b>\n- Kazma, zırh ve pet kartları kazarken daha az yük bindiriyor; menü açıkken oyun daha akıcı.\n\n<b>DÜZELTMELER</b>\n- Golemleri çok yüksek seviyeye ulaşan oyuncularda oyunun sürekli takılması ve saniyelerce donması düzeltildi.\n\nSorunu kayıt dosyası ve videoyla bildiren oyuncumuza teşekkürler!\nİyi kazılar!",
+   "date": "2026-12-05",
+   "id": "2026-12-05_1.14.2",
+   "subtitle": "Golemleri çok yüksek seviyeli oyuncularda takılma ve donmalar düzeltildi",
+   "summary": "Golemleri çok yüksek seviyeye ulaşan oyuncularda sürekli takılma ve saniyelerce donma düzeltildi; kazma, zırh ve pet kartları kazarken daha hafif çalışıyor.",
+   "title": "1.14.2 Yama Notları — 5 Aralık 2026",
+   "version": "1.14.2"
+  },
+  {
    "body": "<b>İYİLEŞTİRMELER</b>\n- Otomatik kat açıkken de artan hasar sonraki katın cevherine geçiyor; güçlü bir vuruş tek seferde 20 kata kadar ilerletebiliyor.\n- Zaman atlama da otomatik katta artan hasarı sonraki katlara aynı şekilde aktarıyor.\n\n<b>DÜZELTMELER</b>\n- Cevherin canının 0'da kalıp kırılmaması ve otomatik katın ilerlemeyi durdurması düzeltildi.\n- Kalkanı artan hasarla biten cevherde kalkan görüntüsünün kalması düzeltildi.\n- Duvar yazıtının cevap katında beliren altın kristalinin aynı katta yeniden başlayıp ödülünün kaybolabilmesi düzeltildi.\n\nYaşattığım sorun için özür dilerim: Ayarlar'ın ana sayfasındaki kod alanına BUGFIX2 yazarak 50 elmas alabilirsiniz.\nİyi kazılar!",
    "date": "2026-12-02",
    "id": "2026-12-02_1.14.1",
@@ -170,15 +179,6 @@
    "summary": "Zaman atlama, nadir cevherler, altın kristali, iki premium paket ve birçok düzeltme.",
    "title": "1.5.12 Güncelleme Notları — 23 Ağustos 2026",
    "version": "1.5.12"
-  },
-  {
-   "body": "<b>YENİLİKLER</b>\n- Şans Çarkı eklendi: her 3 saatte bir yenilenen 8 dilimli çark.\n- Her döngüde 2 ücretsiz çevirme; devamı elmasla çevrilebilir, her çevirme sonrakinin fiyatını artırır.\n- Kazanılan dilim döngü boyunca kapanır; çark tamamen boşaltılabilir.\n- Ödüller arasında altın, cevher taşı, Taskium, yetenek taşı, öz, zindan anahtarı, elmas ve süreli güçlendirmeler var.\n- Çark panelindeki bilgi ikonu her ödülün adedini ve o anki kazanılma yüzdesini gösterir.\n- Dilim ipuçları güçlendirmelerde etkiyi yüzde, para ödüllerinde net miktar olarak gösterir.\n- Çark animasyonunu atlama seçeneği eklendi.\n- Ücretsiz çevirme hazır olduğunda çark butonunda bildirim noktası görünür.\n- Aktif güçlendirmeler ekranda süresiyle birlikte listelenir.\n\n<b>İYİLEŞTİRMELER</b>\n- Altın ödülü bulunduğunuz kata göre ölçeklenir.\n- Başarım ipuçlarında ilerleme yüzdesi gösteriliyor.\n- Ticarette maksimum dönüştürme otomatik hesaplanıyor.\n- Sunucu bakımı ile bağlantı sorunu artık ayrı mesajlarla bildiriliyor.\n- 18 dilde çeviri güncellemeleri yapıldı.\n\n<b>DÜZELTMELER</b>\n- Görev kabul butonunda fiyatın bazen görünmemesi düzeltildi.\n- İpucu pencerelerinin imleç altında titremesi ve alttaki butonları engellemesi giderildi.\n\nİyi kazılar!",
-   "date": "2026-08-19",
-   "id": "2026-08-19_1.4.11",
-   "subtitle": "Şans Çarkı geldi: çevir ve kazan!",
-   "summary": "Şans Çarkı, canlı olasılık göstergesi, animasyon atlama seçeneği ve birçok düzeltme.",
-   "title": "1.4.11 Güncelleme Notları — 19 Ağustos 2026",
-   "version": "1.4.11"
   }
  ],
  "language": "turkish",

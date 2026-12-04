@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>CẢI TIẾN</b>\n- Thẻ cuốc, giáp và thú cưng giờ ít gây tải cho trò chơi hơn khi đào; trò chơi mượt hơn khi mở menu.\n\n<b>SỬA LỖI</b>\n- Sửa lỗi trò chơi giật liên tục và đứng hình vài giây với người chơi có golem đạt cấp rất cao.\n\nCảm ơn người chơi đã báo lỗi kèm tệp lưu và video!\nChúc đào vui vẻ!",
+   "date": "2026-12-05",
+   "id": "2026-12-05_1.14.2",
+   "subtitle": "Sửa lỗi giật và đứng hình cho người chơi có golem cấp rất cao",
+   "summary": "Sửa lỗi giật liên tục và đứng hình vài giây cho người chơi có golem cấp rất cao; thẻ nâng cấp giờ nhẹ hơn khi đào.",
+   "title": "1.14.2 Ghi chú bản vá — 5 tháng 12, 2026",
+   "version": "1.14.2"
+  },
+  {
    "body": "<b>CẢI TIẾN</b>\n- Sát thương dư giờ cũng được chuyển sang quặng của tầng tiếp theo khi bật Tầng tự động; một đòn mạnh có thể leo tối đa 20 tầng cùng lúc.\n- Tua thời gian cũng chuyển sát thương dư sang các tầng tiếp theo theo cách tương tự khi bật Tầng tự động.\n\n<b>SỬA LỖI</b>\n- Đã sửa lỗi quặng bị kẹt ở 0 máu mà không vỡ, khiến Tầng tự động ngừng tiến lên.\n- Đã sửa lỗi khiên vẫn hiển thị trên quặng sau khi bị sát thương dư làm cạn.\n- Đã sửa lỗi tinh thể vàng ở tầng đáp án của bia khắc trên vách có thể bắt đầu lại ở cùng tầng và mất phần thưởng.\n\nXin lỗi vì sự cố: hãy nhập BUGFIX2 vào ô nhập mã ở trang Chung trong cài đặt để nhận 50 kim cương.\nChúc đào vui vẻ!",
    "date": "2026-12-02",
    "id": "2026-12-02_1.14.1",
@@ -170,15 +179,6 @@
    "summary": "Nhảy thời gian, quặng hiếm, tinh thể vàng, hai gói premium và nhiều sửa lỗi.",
    "title": "1.5.12 Ghi chú cập nhật — 23 tháng 8, 2026",
    "version": "1.5.12"
-  },
-  {
-   "body": "<b>MỚI</b>\n- Thêm Vòng quay may mắn: vòng quay 8 ô, làm mới mỗi 3 giờ.\n- 2 lượt quay miễn phí mỗi chu kỳ; các lượt sau tốn kim cương, mỗi lượt làm tăng giá lượt kế tiếp.\n- Ô đã trúng sẽ đóng trong chu kỳ; có thể quay đến khi vòng quay trống hoàn toàn.\n- Phần thưởng gồm vàng, đá quặng, Taskium, đá kỹ năng, tinh chất, chìa khóa hầm ngục, kim cương và các buff có thời hạn.\n- Biểu tượng thông tin trên bảng hiển thị số lượng và tỉ lệ trúng hiện tại của từng phần thưởng.\n- Chú giải từng ô hiển thị hiệu ứng buff theo phần trăm và phần thưởng tiền tệ theo số chính xác.\n- Thêm tùy chọn bỏ qua hoạt ảnh quay.\n- Chấm thông báo xuất hiện trên nút vòng quay khi có lượt quay miễn phí.\n- Các buff đang hoạt động hiển thị trên màn hình kèm thời gian còn lại.\n\n<b>CẢI TIẾN</b>\n- Phần thưởng vàng tăng theo tầng hiện tại của bạn.\n- Chú giải thành tựu giờ hiển thị phần trăm tiến độ.\n- Chuyển đổi tối đa trong giao dịch giờ được tính tự động.\n- Bảo trì máy chủ và sự cố kết nối giờ có thông báo riêng.\n- Cập nhật bản dịch cho 18 ngôn ngữ.\n\n<b>SỬA LỖI</b>\n- Sửa nút nhận nhiệm vụ đôi khi không hiển thị giá.\n- Sửa chú giải nhấp nháy dưới con trỏ và chặn các nút bên dưới.\n\nChúc đào vui vẻ!",
-   "date": "2026-08-19",
-   "id": "2026-08-19_1.4.11",
-   "subtitle": "Vòng quay may mắn đã đến: quay là trúng!",
-   "summary": "Vòng quay may mắn, hiển thị tỉ lệ trực tiếp, bỏ qua hoạt ảnh và nhiều sửa lỗi.",
-   "title": "1.4.11 Ghi chú cập nhật — 19 tháng 8, 2026",
-   "version": "1.4.11"
   }
  ],
  "language": "vietnamese",

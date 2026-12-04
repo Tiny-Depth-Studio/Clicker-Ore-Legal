@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>IMPROVEMENTS</b>\n- Pickaxe, armor and pet cards put less load on the game while mining; the game runs smoother with the menu open.\n\n<b>FIXES</b>\n- Fixed constant stuttering and freezes of several seconds for players whose golems reached very high levels.\n\nThanks to the player who reported the issue with a save file and a video!\nHappy digging!",
+   "date": "2026-12-05",
+   "id": "2026-12-05_1.14.2",
+   "subtitle": "Fixes stuttering and freezes for players with very high-level golems",
+   "summary": "Fixes constant stuttering and multi-second freezes for players with very high-level golems, and upgrade cards now run lighter while mining.",
+   "title": "1.14.2 Patch Notes — December 5, 2026",
+   "version": "1.14.2"
+  },
+  {
    "body": "<b>IMPROVEMENTS</b>\n- Leftover damage now carries over to the next floor's ore with Auto Floor on too; a strong hit can climb up to 20 floors at once.\n- Time skip carries leftover damage over to the next floors the same way when Auto Floor is on.\n\n<b>FIXES</b>\n- Fixed ores getting stuck at 0 health without breaking, which stopped Auto Floor from advancing.\n- Fixed the shield still showing on an ore after leftover damage emptied it.\n- Fixed the gold crystal on a wall inscription's answer floor restarting on the same floor and losing its reward.\n\nSorry for the trouble: enter BUGFIX2 in the code field on the main page of the Settings to get 50 diamonds.\nHappy digging!",
    "date": "2026-12-02",
    "id": "2026-12-02_1.14.1",
@@ -170,15 +179,6 @@
    "summary": "Time skip, rare ores, the gold crystal, two premium packages and plenty of fixes.",
    "title": "1.5.12 Update Notes — August 23, 2026",
    "version": "1.5.12"
-  },
-  {
-   "body": "<b>NEW</b>\n- Added the Lucky Spin: an 8-slice wheel that refreshes every 3 hours.\n- 2 free spins per cycle; further spins cost diamonds, and each spin raises the next price.\n- Won slices stay closed for the cycle; the wheel can be fully cleared.\n- Rewards include gold, ore stone, Taskium, skill stone, essence, dungeon key, diamonds and timed boosts.\n- The info icon on the wheel panel shows each reward's count and current win chance.\n- Slice tooltips show boost effects as percentages and currency rewards as exact amounts.\n- Added an option to skip the spin animation.\n- A notification dot appears on the wheel button when a free spin is ready.\n- Active boosts are listed on screen with their remaining time.\n\n<b>IMPROVEMENTS</b>\n- The gold reward scales with your current floor.\n- Achievement tooltips now show your progress percentage.\n- Max conversion in trading is now calculated automatically.\n- Server maintenance and connection issues now show separate messages.\n- Translation updates across 18 languages.\n\n<b>FIXES</b>\n- Fixed the task accept button sometimes not showing the price.\n- Fixed tooltips flickering under the cursor and blocking buttons beneath them.\n\nHappy mining!",
-   "date": "2026-08-19",
-   "id": "2026-08-19_1.4.11",
-   "subtitle": "The Lucky Spin is here: spin and win!",
-   "summary": "Lucky Spin wheel, live odds display, skip animation option and plenty of fixes.",
-   "title": "1.4.11 Update Notes — August 19, 2026",
-   "version": "1.4.11"
   }
  ],
  "language": "english",

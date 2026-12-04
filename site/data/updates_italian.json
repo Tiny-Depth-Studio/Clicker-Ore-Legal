@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>MIGLIORIE</b>\n- Le carte di piccone, armatura e famiglio pesano meno sul gioco durante lo scavo; con il menu aperto il gioco è più fluido.\n\n<b>CORREZIONI</b>\n- Corretti gli scatti continui e i blocchi di diversi secondi per i giocatori i cui golem hanno raggiunto livelli molto alti.\n\nGrazie al giocatore che ha segnalato il problema con un file di salvataggio e un video!\nBuono scavo!",
+   "date": "2026-12-05",
+   "id": "2026-12-05_1.14.2",
+   "subtitle": "Corretti scatti e blocchi per i giocatori con golem di livello molto alto",
+   "summary": "Corretti gli scatti continui e i blocchi di secondi per i giocatori con golem di livello molto alto; le carte di potenziamento sono più leggere.",
+   "title": "1.14.2 Note della patch — 5 dicembre 2026",
+   "version": "1.14.2"
+  },
+  {
    "body": "<b>MIGLIORIE</b>\n- I danni in eccesso ora passano al minerale del piano successivo anche con il Piano automatico attivo; un colpo potente può salire fino a 20 piani in una volta.\n- Il salto temporale trasferisce allo stesso modo i danni in eccesso ai piani successivi con il Piano automatico attivo.\n\n<b>CORREZIONI</b>\n- Corretto il blocco dei minerali a 0 di salute senza rompersi, che fermava l'avanzamento del Piano automatico.\n- Corretto lo scudo che restava visibile su un minerale dopo essere stato svuotato dai danni in eccesso.\n- Corretto il cristallo d'oro del piano della risposta di un'iscrizione murale, che poteva ripartire sullo stesso piano e perdere la sua ricompensa.\n\nMi scuso per il disagio: inserisci BUGFIX2 nel campo del codice nella pagina Generale delle Impostazioni e ricevi 50 diamanti.\nBuono scavo!",
    "date": "2026-12-02",
    "id": "2026-12-02_1.14.1",
@@ -170,15 +179,6 @@
    "summary": "Salto temporale, minerali rari, cristallo d'oro, due pacchetti premium e molte correzioni.",
    "title": "1.5.12 Note di aggiornamento — 23 agosto 2026",
    "version": "1.5.12"
-  },
-  {
-   "body": "<b>NOVITÀ</b>\n- Aggiunta la Ruota della Fortuna: una ruota a 8 spicchi che si rinnova ogni 3 ore.\n- 2 giri gratis per ciclo; i successivi costano diamanti e ogni giro aumenta il prezzo del prossimo.\n- Gli spicchi vinti restano chiusi per il ciclo; la ruota può essere svuotata del tutto.\n- Le ricompense includono oro, pietra di minerale, Taskium, pietra abilità, essenza, chiave del dungeon, diamanti e potenziamenti a tempo.\n- L'icona info del pannello mostra quantità e probabilità di vincita attuale di ogni ricompensa.\n- I tooltip degli spicchi mostrano l'effetto dei potenziamenti in percentuale e l'importo esatto delle valute.\n- Aggiunta l'opzione per saltare l'animazione della ruota.\n- Un punto di notifica appare sul pulsante della ruota quando un giro gratis è pronto.\n- I potenziamenti attivi sono elencati a schermo con il tempo rimanente.\n\n<b>MIGLIORAMENTI</b>\n- La ricompensa in oro scala con il tuo piano attuale.\n- I tooltip degli obiettivi ora mostrano la percentuale di progresso.\n- La conversione massima nel commercio ora è calcolata automaticamente.\n- Manutenzione del server e problemi di connessione ora mostrano messaggi separati.\n- Aggiornamenti delle traduzioni in 18 lingue.\n\n<b>CORREZIONI</b>\n- Corretto il pulsante di accettazione missione che a volte non mostrava il prezzo.\n- Corretto lo sfarfallio dei tooltip sotto il cursore e il blocco dei pulsanti sottostanti.\n\nBuono scavo!",
-   "date": "2026-08-19",
-   "id": "2026-08-19_1.4.11",
-   "subtitle": "La Ruota della Fortuna è arrivata: gira e vinci!",
-   "summary": "Ruota della Fortuna, probabilità in tempo reale, animazione saltabile e molte correzioni.",
-   "title": "1.4.11 Note di aggiornamento — 19 agosto 2026",
-   "version": "1.4.11"
   }
  ],
  "language": "italian",

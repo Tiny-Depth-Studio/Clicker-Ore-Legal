@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>MEJORAS</b>\n- Las tarjetas de pico, armadura y mascota cargan menos el juego mientras excavas; el juego va más fluido con el menú abierto.\n\n<b>CORRECCIONES</b>\n- Corregidos los tirones constantes y congelaciones de varios segundos para jugadores cuyos gólems alcanzaron niveles muy altos.\n\n¡Gracias al jugador que informó del problema con un archivo de guardado y un vídeo!\n¡Feliz excavación!",
+   "date": "2026-12-05",
+   "id": "2026-12-05_1.14.2",
+   "subtitle": "Corregidos tirones y congelaciones para jugadores con gólems de nivel muy alto",
+   "summary": "Corregidos los tirones constantes y congelaciones de segundos para jugadores con gólems de nivel muy alto; las tarjetas de mejora son más ligeras.",
+   "title": "1.14.2 Notas del parche — 5 de diciembre de 2026",
+   "version": "1.14.2"
+  },
+  {
    "body": "<b>MEJORAS</b>\n- El daño sobrante ahora también pasa al mineral del siguiente piso con el Piso automático activado; un golpe fuerte puede subir hasta 20 pisos de una vez.\n- El salto de tiempo también pasa el daño sobrante a los siguientes pisos de la misma forma con el Piso automático activado.\n\n<b>CORRECCIONES</b>\n- Se ha corregido que los minerales se quedaran atascados con 0 de vida sin romperse, lo que detenía el avance del Piso automático.\n- Se ha corregido que el escudo siguiera visible en un mineral después de que el daño sobrante lo vaciara.\n- Se ha corregido que el cristal de oro del piso de la respuesta de una inscripción en la pared pudiera reiniciarse en el mismo piso y perder su recompensa.\n\nPerdón por las molestias: introduce BUGFIX2 en el campo de código de la página General de los Ajustes y recibirás 50 diamantes.\n¡Feliz excavación!",
    "date": "2026-12-02",
    "id": "2026-12-02_1.14.1",
@@ -170,15 +179,6 @@
    "summary": "Salto temporal, minerales raros, cristal dorado, dos paquetes premium y muchas correcciones.",
    "title": "1.5.12 Notas de actualización — 23 de agosto de 2026",
    "version": "1.5.12"
-  },
-  {
-   "body": "<b>NOVEDADES</b>\n- Añadida la Ruleta de la suerte: una rueda de 8 casillas que se renueva cada 3 horas.\n- 2 giros gratis por ciclo; los siguientes cuestan diamantes y cada giro sube el precio del próximo.\n- Las casillas ganadas quedan cerradas durante el ciclo; la rueda puede vaciarse por completo.\n- Las recompensas incluyen oro, piedra de mineral, Taskium, piedra de habilidad, esencia, llave de mazmorra, diamantes y potenciadores temporales.\n- El icono de información del panel muestra la cantidad y la probabilidad actual de cada recompensa.\n- Los tooltips de las casillas muestran el efecto de los potenciadores en porcentaje y el monto exacto de las monedas.\n- Añadida la opción de saltar la animación del giro.\n- Un punto de notificación aparece en el botón de la rueda cuando hay un giro gratis listo.\n- Los potenciadores activos se muestran en pantalla con su tiempo restante.\n\n<b>MEJORAS</b>\n- La recompensa de oro escala con tu piso actual.\n- Los tooltips de logros ahora muestran tu porcentaje de progreso.\n- La conversión máxima en el comercio ahora se calcula automáticamente.\n- El mantenimiento del servidor y los problemas de conexión ahora muestran mensajes distintos.\n- Actualizaciones de traducción en 18 idiomas.\n\n<b>CORRECCIONES</b>\n- Corregido el botón de aceptar misión que a veces no mostraba el precio.\n- Corregido el parpadeo de los tooltips bajo el cursor y el bloqueo de botones debajo.\n\n¡Feliz minería!",
-   "date": "2026-08-19",
-   "id": "2026-08-19_1.4.11",
-   "subtitle": "¡Llegó la Ruleta de la suerte: gira y gana!",
-   "summary": "Ruleta de la suerte, probabilidades en vivo, opción de saltar la animación y muchas correcciones.",
-   "title": "1.4.11 Notas de actualización — 19 de agosto de 2026",
-   "version": "1.4.11"
   }
  ],
  "language": "spanish",

@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>VERBESSERUNGEN</b>\n- Spitzhacken-, Rüstungs- und Haustierkarten belasten das Spiel beim Graben weniger; mit geöffnetem Menü läuft das Spiel flüssiger.\n\n<b>FEHLERBEHEBUNGEN</b>\n- Behoben: ständige Ruckler und mehrere Sekunden lange Hänger bei Spielern, deren Golems ein sehr hohes Level erreicht haben.\n\nDanke an den Spieler, der das Problem mit einem Spielstand und einem Video gemeldet hat!\nFrohes Graben!",
+   "date": "2026-12-05",
+   "id": "2026-12-05_1.14.2",
+   "subtitle": "Ruckler und Hänger bei Spielern mit Golems auf sehr hohem Level behoben",
+   "summary": "Ständige Ruckler und sekundenlange Hänger bei Spielern mit Golems auf sehr hohem Level behoben; Verbesserungskarten laufen beim Graben leichter.",
+   "title": "1.14.2 Patch-Notizen — 5. Dezember 2026",
+   "version": "1.14.2"
+  },
+  {
    "body": "<b>VERBESSERUNGEN</b>\n- Überschüssiger Schaden geht jetzt auch bei eingeschalteter Auto-Etage auf das Erz der nächsten Etage über; ein starker Treffer kann bis zu 20 Etagen auf einmal aufsteigen.\n- Der Zeitsprung überträgt überschüssigen Schaden bei eingeschalteter Auto-Etage ebenso auf die nächsten Etagen.\n\n<b>FEHLERBEHEBUNGEN</b>\n- Behoben: Erze blieben bei 0 Leben hängen, ohne zu zerbrechen, wodurch die Auto-Etage nicht mehr weiterkam.\n- Behoben: Der Schild blieb auf einem Erz sichtbar, nachdem überschüssiger Schaden ihn geleert hatte.\n- Behoben: Der Goldkristall auf der Lösungsetage einer Wandinschrift konnte auf derselben Etage neu starten und seine Belohnung verlieren.\n\nEntschuldigung für die Unannehmlichkeiten: Gib BUGFIX2 im Code-Feld auf der Seite Allgemein in den Einstellungen ein und erhalte 50 Diamanten.\nFrohes Graben!",
    "date": "2026-12-02",
    "id": "2026-12-02_1.14.1",
@@ -170,15 +179,6 @@
    "summary": "Zeitsprung, seltene Erze, der Goldkristall, zwei Premium-Pakete und viele Fehlerbehebungen.",
    "title": "1.5.12 Update-Notizen — 23. August 2026",
    "version": "1.5.12"
-  },
-  {
-   "body": "<b>NEUES</b>\n- Glücksrad hinzugefügt: ein Rad mit 8 Feldern, das sich alle 3 Stunden erneuert.\n- 2 Gratisdrehungen pro Zyklus; weitere Drehungen kosten Diamanten, jede Drehung erhöht den nächsten Preis.\n- Gewonnene Felder bleiben für den Zyklus geschlossen; das Rad lässt sich komplett leeren.\n- Zu den Belohnungen zählen Gold, Erzstein, Taskium, Fähigkeitsstein, Essenz, Dungeon-Schlüssel, Diamanten und zeitlich begrenzte Boosts.\n- Das Info-Symbol im Radfenster zeigt Anzahl und aktuelle Gewinnchance jeder Belohnung.\n- Feld-Tooltips zeigen Boost-Effekte in Prozent und Währungsbelohnungen als genaue Menge.\n- Option zum Überspringen der Drehanimation hinzugefügt.\n- Ein Benachrichtigungspunkt erscheint am Radknopf, wenn eine Gratisdrehung bereit ist.\n- Aktive Boosts werden mit Restzeit auf dem Bildschirm angezeigt.\n\n<b>VERBESSERUNGEN</b>\n- Die Goldbelohnung skaliert mit deiner aktuellen Ebene.\n- Erfolgs-Tooltips zeigen jetzt deinen Fortschritt in Prozent.\n- Die maximale Umwandlung im Handel wird jetzt automatisch berechnet.\n- Serverwartung und Verbindungsprobleme werden jetzt getrennt gemeldet.\n- Übersetzungsupdates in 18 Sprachen.\n\n<b>FEHLERBEHEBUNGEN</b>\n- Behoben: Der Annehmen-Knopf bei Aufgaben zeigte manchmal keinen Preis.\n- Behoben: Tooltips flackerten unter dem Mauszeiger und blockierten darunterliegende Knöpfe.\n\nFrohes Schürfen!",
-   "date": "2026-08-19",
-   "id": "2026-08-19_1.4.11",
-   "subtitle": "Das Glücksrad ist da: dreh und gewinne!",
-   "summary": "Glücksrad, Live-Gewinnchancen, überspringbare Animation und viele Fehlerbehebungen.",
-   "title": "1.4.11 Update-Notizen — 19. August 2026",
-   "version": "1.4.11"
   }
  ],
  "language": "german",
