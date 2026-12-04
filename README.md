@@ -21,7 +21,8 @@ python site/guide/build.py   # render the 18 player_guide_<code>.html (details i
 | `site/steam.py` | the only place that talks to Steam. Writes `data/steam.json`. |
 | `site/data/steam.json` | **generated, committed.** Store copy, artwork URLs, the six newest announcements. Committed so a build works with no network. |
 | `site/build_site.py` | renders `index.html` from that JSON plus the guide language modules, and `404.html`, which Pages serves for any missing path under the site. |
-| `site/landing_style.py` | the landing page stylesheet. Named apart from `site/guide/style.py` so the two never shadow each other on `sys.path`. |
+| `site/base_style.py` | the studio's base stylesheet, the same file on every Tiny Depth Studio site (layout, type scale, top bar, hero, buttons, cards, grids, footer). Change it in all four site repositories together. |
+| `site/landing_style.py` | the Clicker Ore theme on top of the base (landing and 404 pages). Named apart from `site/guide/style.py` so the two never shadow each other on `sys.path`. |
 | `site/data/updates_<language>.json` | **generated, committed** by `../Clicker-Ore-Game/Tools/UpdateNewsBuilder` from the patch notes in the marketing repository. The game's in-game news panel downloads them; never rename or move them. |
 | `site/guide/` | the player guide generator: prose per language, balance numbers, names from the game (`site/guide/README.md`). |
 
