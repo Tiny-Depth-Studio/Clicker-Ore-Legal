@@ -1,21 +1,29 @@
-# Landing page build
+# Clicker Ore site
 
-`index.html` in the repository root is **generated**. Edit the files here and rebuild;
-never hand-edit the HTML, the next build overwrites it.
+Game site for Clicker Ore, served by GitHub Pages at https://tiny-depth-studio.github.io/Clicker-Ore-Legal/
+(project page under the studio domain, same layout as `Button-Islands-Legal` and `Pixel-Glitch-Legal`).
+Shipped game builds read the privacy policy, the terms, `player_guide_<code>.html` and `site/data/updates_<language>.json`
+from here, so the address and those file names must not move.
+
+`index.html`, `404.html` and `player_guide_<code>.html` in the root are **generated**; never hand-edit them, the next
+build overwrites them. `site/data/updates_*.json` is written by the game repository's `Tools/UpdateNewsBuilder`.
 
 ```bash
-python site/steam.py        # fetch store data + announcements -> site/data/steam.json
-python site/build_site.py   # render index.html
+python site/steam.py         # store data + announcements -> site/data/steam.json
+python site/build_site.py    # render index.html and 404.html
+python site/guide/build.py   # render the 18 player_guide_<code>.html (details in site/guide/README.md)
 ```
 
 ## What lives where
 
 | File | Holds |
 | --- | --- |
-| `steam.py` | the only place that talks to Steam. Writes `data/steam.json`. |
-| `data/steam.json` | **generated, committed.** Store copy, artwork URLs, the six newest announcements. Committed so a build works with no network. |
-| `build_site.py` | renders `index.html` from that JSON plus the guide language modules, and `404.html`, which Pages serves for any missing path under the site. |
-| `landing_style.py` | the landing page stylesheet. Named apart from `guide/style.py` so the two never shadow each other on `sys.path`. |
+| `site/steam.py` | the only place that talks to Steam. Writes `data/steam.json`. |
+| `site/data/steam.json` | **generated, committed.** Store copy, artwork URLs, the six newest announcements. Committed so a build works with no network. |
+| `site/build_site.py` | renders `index.html` from that JSON plus the guide language modules, and `404.html`, which Pages serves for any missing path under the site. |
+| `site/landing_style.py` | the landing page stylesheet. Named apart from `site/guide/style.py` so the two never shadow each other on `sys.path`. |
+| `site/data/updates_<language>.json` | **generated, committed** by `../Clicker-Ore-Game/Tools/UpdateNewsBuilder` from the patch notes in the marketing repository. The game's in-game news panel downloads them; never rename or move them. |
+| `site/guide/` | the player guide generator: prose per language, balance numbers, names from the game (`site/guide/README.md`). |
 
 ## Why the data is baked in
 
@@ -27,7 +35,7 @@ up if Steam's API is briefly down, and there is no key or proxy to keep alive.
 ## How it stays current
 
 `.github/workflows/steam-refresh.yml` runs twice a day (05:17 and 17:17 UTC), on every
-push that touches `site/` or `guide/`, and on demand from the Actions tab
+push that touches `site/`, and on demand from the Actions tab
 (`workflow_dispatch`). It fetches, rebuilds and commits **only when something actually
 changed** - `steam.py` writes no fetch timestamp, so an unchanged feed produces an
 unchanged file and no commit.
