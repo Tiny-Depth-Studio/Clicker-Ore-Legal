@@ -2,526 +2,106 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://shared.akamai.steamstatic.com https://cdn.akamai.steamstatic.com https://shared.fastly.steamstatic.com https://shared.cloudflare.steamstatic.com; style-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Clicker Ore Game - Посібник гравця</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clicker Ore Game - Посібник гравця</title>
 <meta name="description" content="Як влаштована шахта: кайла, улюбленці, големи, робітники, чари, уміння, персонаж і спорядження, Арена, Пробудження, Вознесіння, боси, Безодня і крамниця - стисло.">
-<style>
-  :root {
-    --bg: #14110d;
-    --bg-elevated: #1d1811;
-    --bg-card: #211b13;
-    --text: #ede6d8;
-    --text-dim: #a89a82;
-    --text-faint: #766a55;
-    --accent: #e0a752;
-    --accent-strong: #f2bd6e;
-    --accent-2: #7fb8ad;
-    --border: #3a2f22;
-    --border-soft: #2a2318;
-    --danger: #cf7a5a;
-    --shadow: 0 8px 24px rgba(0,0,0,0.35);
-
-    --cur-gold: #e0a752;
-    --cur-diamond: #7fd1e0;
-    --cur-essence: #b79ef0;
-    --cur-taskium: #93a8d6;
-    --cur-key: #d98a63;
-    --cur-skillstone: #7fc9a0;
-    --cur-orestone: #b5a68c;
-    --cur-abysskey: #8f7fd6;
-    --cur-pureessence: #d7bff5;
-    --cur-elementium: #e07f9e;
-
-    --font-display: "Bahnschrift", "Segoe UI Semibold", "Arial Narrow Bold", "Arial Narrow", sans-serif;
-    --font-body: "Sitka Text", "Iowan Old Style", Georgia, "Times New Roman", serif;
-    --font-mono: "Cascadia Mono", "Consolas", "SF Mono", ui-monospace, monospace;
-  }
-
-  :root[data-theme="light"] {
-    --bg: #efe9da;
-    --bg-elevated: #e6ddc8;
-    --bg-card: #f3ede0;
-    --text: #241d14;
-    --text-dim: #5c5138;
-    --text-faint: #857656;
-    --accent: #a8621a;
-    --accent-strong: #8a4e12;
-    --accent-2: #2f7a70;
-    --border: #d3c5a4;
-    --border-soft: #ddd0b1;
-    --danger: #a3492c;
-    --shadow: 0 8px 20px rgba(90,70,30,0.12);
-  }
-
-  @media (prefers-color-scheme: light) {
-    :root:not([data-theme="dark"]) {
-      --bg: #efe9da;
-      --bg-elevated: #e6ddc8;
-      --bg-card: #f3ede0;
-      --text: #241d14;
-      --text-dim: #5c5138;
-      --text-faint: #857656;
-      --accent: #a8621a;
-      --accent-strong: #8a4e12;
-      --accent-2: #2f7a70;
-      --border: #d3c5a4;
-      --border-soft: #ddd0b1;
-      --danger: #a3492c;
-      --shadow: 0 8px 20px rgba(90,70,30,0.12);
-    }
-  }
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--font-body);
-    font-size: 17px;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  ::selection { background: var(--accent); color: #14110d; }
-
-  a { color: var(--accent-strong); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  a:focus-visible, button:focus-visible, summary:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-
-  h1, h2, h3, h4 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    text-wrap: balance;
-    letter-spacing: 0.01em;
-    color: var(--text);
-  }
-
-  p { max-width: 68ch; }
-  ul, ol { max-width: 68ch; }
-
-  .shell {
-    display: grid;
-    grid-template-columns: 260px minmax(0, 1fr);
-    min-height: 100vh;
-  }
-
-  .topbar {
-    display: none;
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    background: var(--bg-elevated);
-    border-bottom: 1px solid var(--border);
-    padding: 0.7rem 1rem;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .topbar-title {
-    font-family: var(--font-display);
-    font-size: 0.95rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: var(--accent-strong);
-  }
-  #nav-toggle { display: none; }
-  .nav-toggle-btn {
-    font-family: var(--font-display);
-    background: transparent;
-    border: 1px solid var(--border);
-    color: var(--text);
-    padding: 0.4rem 0.7rem;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 0.85rem;
-  }
-
-  nav.toc {
-    position: sticky;
-    top: 0;
-    align-self: start;
-    height: 100vh;
-    overflow-y: auto;
-    padding: 2rem 1.4rem 3rem;
-    background: var(--bg-elevated);
-    border-right: 1px solid var(--border);
-  }
-  .toc-home {
-    display: inline-block;
-    font-family: var(--font-display);
-    font-size: 0.8rem;
-    color: var(--text-dim);
-    margin-bottom: 1.1rem;
-  }
-  .toc-home:hover { color: var(--accent-strong); text-decoration: none; }
-
-  .toc-brand {
-    font-family: var(--font-display);
-    font-size: 1.05rem;
-    letter-spacing: 0.03em;
-    color: var(--accent-strong);
-    margin-bottom: 0.15rem;
-  }
-  .toc-brand small {
-    display: block;
-    font-family: var(--font-body);
-    font-style: italic;
-    font-size: 0.78rem;
-    color: var(--text-faint);
-    letter-spacing: 0;
-    margin-top: 0.25rem;
-  }
-  .toc-list {
-    list-style: none;
-    margin: 1.6rem 0 0;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 0.15rem;
-  }
-  .toc-list a {
-    display: block;
-    color: var(--text-dim);
-    font-size: 0.88rem;
-    padding: 0.32rem 0.5rem;
-    border-radius: 4px;
-    border-left: 2px solid transparent;
-  }
-  .toc-list a:hover {
-    color: var(--text);
-    text-decoration: none;
-    background: rgba(224,167,82,0.08);
-    border-left-color: var(--accent);
-  }
-  .toc-num {
-    font-family: var(--font-mono);
-    color: var(--text-faint);
-    font-size: 0.78rem;
-    margin-right: 0.45rem;
-  }
-
-  main {
-    padding: 3.2rem clamp(1.2rem, 4vw, 4rem) 6rem;
-    max-width: 900px;
-  }
-
-  header.hero {
-    margin-bottom: 3rem;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid var(--border);
-  }
-  .strata {
-    height: 10px;
-    width: 100%;
-    border-radius: 3px;
-    margin-bottom: 1.6rem;
-    background: repeating-linear-gradient(
-      90deg,
-      var(--accent) 0 6%,
-      var(--accent-2) 6% 11%,
-      var(--border-soft) 11% 18%,
-      var(--accent) 18% 24%,
-      var(--border-soft) 24% 34%,
-      var(--accent-2) 34% 40%,
-      var(--accent) 40% 48%,
-      var(--border-soft) 48% 58%,
-      var(--accent-2) 58% 63%,
-      var(--accent) 63% 72%,
-      var(--border-soft) 72% 82%,
-      var(--accent-2) 82% 90%,
-      var(--accent) 90% 100%
-    );
-    opacity: 0.85;
-  }
-  .eyebrow {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.14em;
-    font-size: 0.72rem;
-    color: var(--accent);
-    margin-bottom: 0.6rem;
-  }
-  h1.title {
-    font-size: clamp(2rem, 4.2vw, 2.9rem);
-    margin: 0 0 0.7rem;
-    line-height: 1.1;
-  }
-  .subtitle {
-    color: var(--text-dim);
-    font-size: 1.08rem;
-    max-width: 62ch;
-    margin: 0;
-  }
-
-  .langbar {
-    margin: 1.8rem 0 0;
-    padding-top: 1.2rem;
-    border-top: 1px solid var(--border-soft);
-  }
-  .langbar-label {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    font-size: 0.68rem;
-    color: var(--text-faint);
-    margin-bottom: 0.55rem;
-  }
-  .langbar-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem 0.4rem;
-  }
-  .langbar-list a, .langbar-list span {
-    font-family: var(--font-display);
-    font-size: 0.78rem;
-    padding: 0.18rem 0.55rem;
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    color: var(--text-dim);
-    background: var(--bg-card);
-  }
-  .langbar-list a:hover {
-    text-decoration: none;
-    color: var(--text);
-    border-color: var(--accent);
-  }
-  .langbar-list span {
-    color: #14110d;
-    background: var(--accent);
-    border-color: var(--accent);
-  }
-  :root[data-theme="light"] .langbar-list span { color: #efe9da; }
-
-  section {
-    margin-bottom: 3.6rem;
-    scroll-margin-top: 1.5rem;
-  }
-  .section-head {
-    display: flex;
-    align-items: baseline;
-    gap: 0.7rem;
-    margin-bottom: 0.3rem;
-  }
-  .section-num {
-    font-family: var(--font-mono);
-    color: var(--accent);
-    font-size: 0.95rem;
-  }
-  h2 {
-    font-size: 1.55rem;
-    margin: 0;
-  }
-  .section-dek {
-    color: var(--text-dim);
-    font-size: 0.98rem;
-    margin: 0.3rem 0 1.5rem;
-    max-width: 62ch;
-  }
-
-  .callout {
-    border-left: 3px solid var(--accent);
-    background: var(--bg-card);
-    padding: 0.95rem 1.2rem;
-    border-radius: 0 6px 6px 0;
-    margin: 1.2rem 0;
-    font-size: 0.95rem;
-  }
-  .callout strong { color: var(--accent-strong); }
-  .callout.warn { border-left-color: var(--danger); }
-  .callout-label {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    font-size: 0.72rem;
-    color: var(--accent);
-    margin-bottom: 0.35rem;
-  }
-  .callout.warn .callout-label { color: var(--danger); }
-
-  .currency-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 0.9rem;
-    margin: 1.4rem 0;
-  }
-  .cur-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-top: 3px solid var(--dot);
-    border-radius: 6px;
-    padding: 0.95rem 1rem 1.05rem;
-  }
-  .cur-card h4 {
-    margin: 0 0 0.5rem;
-    font-size: 0.98rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-  .dot {
-    width: 9px; height: 9px; border-radius: 50%;
-    background: var(--dot);
-    flex: none;
-    box-shadow: 0 0 0 3px color-mix(in srgb, var(--dot) 20%, transparent);
-  }
-  .cur-card p {
-    margin: 0.15rem 0;
-    font-size: 0.84rem;
-    color: var(--text-dim);
-    max-width: none;
-  }
-  .cur-card p b { color: var(--text); font-weight: 600; }
-
-  .table-wrap {
-    overflow-x: auto;
-    margin: 1.2rem 0;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-  }
-  table {
-    border-collapse: collapse;
-    width: 100%;
-    min-width: 460px;
-    font-size: 0.9rem;
-  }
-  thead th {
-    text-align: left;
-    font-family: var(--font-display);
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
-    font-size: 0.72rem;
-    color: var(--text-dim);
-    background: var(--bg-elevated);
-    padding: 0.6rem 0.85rem;
-    border-bottom: 1px solid var(--border);
-    white-space: nowrap;
-  }
-  tbody td {
-    padding: 0.55rem 0.85rem;
-    border-bottom: 1px solid var(--border-soft);
-    font-variant-numeric: tabular-nums;
-    color: var(--text);
-  }
-  tbody tr:last-child td { border-bottom: none; }
-  tbody tr:nth-child(even) { background: color-mix(in srgb, var(--accent) 3%, transparent); }
-  td.num, th.num { font-family: var(--font-mono); }
-  td.strong { color: var(--accent-strong); font-weight: 600; }
-
-  .strategy-track {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 1px;
-    background: var(--border);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    margin: 1.4rem 0;
-  }
-  .strategy-stage {
-    background: var(--bg-card);
-    padding: 1rem 1.1rem;
-  }
-  .strategy-stage .stage-label {
-    font-family: var(--font-display);
-    font-size: 0.72rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--accent);
-    margin-bottom: 0.4rem;
-  }
-  .strategy-stage ul {
-    margin: 0;
-    padding-left: 1.1rem;
-    font-size: 0.86rem;
-    color: var(--text-dim);
-  }
-  .strategy-stage li { margin-bottom: 0.25rem; }
-
-  footer.doc-footer {
-    margin-top: 4rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--border);
-    color: var(--text-faint);
-    font-size: 0.8rem;
-  }
-
-  @media (max-width: 880px) {
-    .shell { grid-template-columns: 1fr; }
-    .topbar { display: flex; }
-    nav.toc {
-      position: fixed;
-      inset: 0 20% 0 0;
-      top: 52px;
-      height: calc(100vh - 52px);
-      transform: translateX(-100%);
-      transition: transform 0.22s ease;
-      z-index: 15;
-      box-shadow: var(--shadow);
-    }
-    #nav-toggle:checked ~ .shell nav.toc {
-      transform: translateX(0);
-    }
-    main { padding: 2rem 1.2rem 5rem; }
-  }
-</style>
+<meta property="og:title" content="Clicker Ore Game - Посібник гравця">
+<meta property="og:description" content="Як влаштована шахта: кайла, улюбленці, големи, робітники, чари, уміння, персонаж і спорядження, Арена, Пробудження, Вознесіння, боси, Безодня і крамниця - стисло.">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810540/eb2e374e04f82369c54742fa6ed9213c8594e4ec/header.jpg">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_uk.html">
+<link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_en.html">
+<link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_tr.html">
+<link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_fr.html">
+<link rel="alternate" hreflang="it" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_it.html">
+<link rel="alternate" hreflang="de" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_de.html">
+<link rel="alternate" hreflang="es" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_es.html">
+<link rel="alternate" hreflang="es-419" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_es_la.html">
+<link rel="alternate" hreflang="pt-BR" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_pt_br.html">
+<link rel="alternate" hreflang="pl" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_pl.html">
+<link rel="alternate" hreflang="ru" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ru.html">
+<link rel="alternate" hreflang="uk" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_uk.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_zh_hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_zh_hant.html">
+<link rel="alternate" hreflang="ja" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ja.html">
+<link rel="alternate" hreflang="ko" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ko.html">
+<link rel="alternate" hreflang="th" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_th.html">
+<link rel="alternate" hreflang="vi" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_vi.html">
+<link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_id.html">
+<link rel="alternate" hreflang="x-default" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_en.html">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
-<input type="checkbox" id="nav-toggle">
-
 <div class="topbar">
-  <a class="topbar-title" href="index.html">&#9935; Clicker Ore Game</a>
-  <label class="nav-toggle-btn" for="nav-toggle">Зміст</label>
+  <div class="topbar-inner">
+    <a class="topbar-brand" href="uk/"><span lang="en" translate="no">Clicker Ore</span></a>
+    <nav class="topbar-nav" aria-label="Clicker Ore"><a href="uk/">Головна</a><a href="uk/#guide">Посібник</a><a href="uk/#legal">Правова інформація</a></nav>
+    <div class="topbar-end"><a class="btn sm topbar-cta" href="https://store.steampowered.com/app/3810540/">Steam</a><details class="lang-menu"><summary aria-label="Мова: Українська"><img src="/assets/flags/uk.svg" alt="" width="24" height="16"><span>UK</span></summary><ul class="lang-list"><li><a href="player_guide_en.html" hreflang="en" lang="en"><img src="/assets/flags/en.svg" alt="" width="24" height="16" loading="lazy"><span>English</span></a></li><li><a href="player_guide_tr.html" hreflang="tr" lang="tr"><img src="/assets/flags/tr.svg" alt="" width="24" height="16" loading="lazy"><span>Türkçe</span></a></li><li><a href="player_guide_fr.html" hreflang="fr" lang="fr"><img src="/assets/flags/fr.svg" alt="" width="24" height="16" loading="lazy"><span>Français</span></a></li><li><a href="player_guide_it.html" hreflang="it" lang="it"><img src="/assets/flags/it.svg" alt="" width="24" height="16" loading="lazy"><span>Italiano</span></a></li><li><a href="player_guide_de.html" hreflang="de" lang="de"><img src="/assets/flags/de.svg" alt="" width="24" height="16" loading="lazy"><span>Deutsch</span></a></li><li><a href="player_guide_es.html" hreflang="es" lang="es"><img src="/assets/flags/es.svg" alt="" width="24" height="16" loading="lazy"><span>Español (España)</span></a></li><li><a href="player_guide_es_la.html" hreflang="es-419" lang="es-419"><img src="/assets/flags/es_la.svg" alt="" width="24" height="16" loading="lazy"><span>Español (Latinoamérica)</span></a></li><li><a href="player_guide_pt_br.html" hreflang="pt-BR" lang="pt-BR"><img src="/assets/flags/pt_br.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Brasil)</span></a></li><li><a href="player_guide_pl.html" hreflang="pl" lang="pl"><img src="/assets/flags/pl.svg" alt="" width="24" height="16" loading="lazy"><span>Polski</span></a></li><li><a href="player_guide_ru.html" hreflang="ru" lang="ru"><img src="/assets/flags/ru.svg" alt="" width="24" height="16" loading="lazy"><span>Русский</span></a></li><li><a href="player_guide_uk.html" hreflang="uk" lang="uk" aria-current="page"><img src="/assets/flags/uk.svg" alt="" width="24" height="16" loading="lazy"><span>Українська</span></a></li><li><a href="player_guide_zh_hans.html" hreflang="zh-Hans" lang="zh-Hans"><img src="/assets/flags/zh_hans.svg" alt="" width="24" height="16" loading="lazy"><span>简体中文</span></a></li><li><a href="player_guide_zh_hant.html" hreflang="zh-Hant" lang="zh-Hant"><img src="/assets/flags/zh_hant.svg" alt="" width="24" height="16" loading="lazy"><span>繁體中文</span></a></li><li><a href="player_guide_ja.html" hreflang="ja" lang="ja"><img src="/assets/flags/ja.svg" alt="" width="24" height="16" loading="lazy"><span>日本語</span></a></li><li><a href="player_guide_ko.html" hreflang="ko" lang="ko"><img src="/assets/flags/ko.svg" alt="" width="24" height="16" loading="lazy"><span>한국어</span></a></li><li><a href="player_guide_th.html" hreflang="th" lang="th"><img src="/assets/flags/th.svg" alt="" width="24" height="16" loading="lazy"><span>ไทย</span></a></li><li><a href="player_guide_vi.html" hreflang="vi" lang="vi"><img src="/assets/flags/vi.svg" alt="" width="24" height="16" loading="lazy"><span>Tiếng Việt</span></a></li><li><a href="player_guide_id.html" hreflang="id" lang="id"><img src="/assets/flags/id.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Indonesia</span></a></li></ul></details></div>
+  </div>
 </div>
-
-<div class="shell">
-  <nav class="toc" aria-label="Зміст">
-    <a class="toc-home" href="index.html">← Головна</a>
-    <div class="toc-brand">Clicker Ore Game<small>Посібник гравця</small></div>
-    <ul class="toc-list">
-      <li><a href="#start"><span class="toc-num">01</span>З чого почати</a></li>
-      <li><a href="#currencies"><span class="toc-num">02</span>Валюти</a></li>
-      <li><a href="#damage"><span class="toc-num">03</span>Шкода і критичні удари</a></li>
-      <li><a href="#equipment"><span class="toc-num">04</span>Кайла, броня та улюбленці</a></li>
-      <li><a href="#golems"><span class="toc-num">05</span>Големи</a></li>
-      <li><a href="#temperature"><span class="toc-num">06</span>Спека</a></li>
-      <li><a href="#workers"><span class="toc-num">07</span>Робітники</a></li>
-      <li><a href="#enchantments"><span class="toc-num">08</span>Чари</a></li>
-      <li><a href="#floors"><span class="toc-num">09</span>Поверхи і руда</a></li>
-      <li><a href="#weather"><span class="toc-num">10</span>Погода</a></li>
-      <li><a href="#skills"><span class="toc-num">11</span>Уміння і звання</a></li>
-      <li><a href="#character"><span class="toc-num">12</span>Персонаж і Спорядження</a></li>
-      <li><a href="#arena"><span class="toc-num">13</span>Арена</a></li>
-      <li><a href="#tasks"><span class="toc-num">14</span>Завдання</a></li>
-      <li><a href="#trade"><span class="toc-num">15</span>Торговець</a></li>
-      <li><a href="#extras"><span class="toc-num">16</span>Безкоштовні нагороди</a></li>
-      <li><a href="#awakening"><span class="toc-num">17</span>Пробудження</a></li>
-      <li><a href="#ascension"><span class="toc-num">18</span>Вознесіння</a></li>
-      <li><a href="#dungeons"><span class="toc-num">19</span>Боси і Безодня</a></li>
-      <li><a href="#store"><span class="toc-num">20</span>Крамниця і досягнення</a></li>
-      <li><a href="#progress"><span class="toc-num">21</span>Прогрес і спільнота</a></li>
-    </ul>
+<main class="wrap" id="top">
+<div class="guide">
+  <nav class="guide-toc" aria-label="Зміст">
+    <p class="toc-label">Зміст</p>
+    <ol>
+      <li><a href="#start"><span class="toc-num">01</span><span>З чого почати</span></a></li>
+      <li><a href="#currencies"><span class="toc-num">02</span><span>Валюти</span></a></li>
+      <li><a href="#damage"><span class="toc-num">03</span><span>Шкода і критичні удари</span></a></li>
+      <li><a href="#equipment"><span class="toc-num">04</span><span>Кайла, броня та улюбленці</span></a></li>
+      <li><a href="#golems"><span class="toc-num">05</span><span>Големи</span></a></li>
+      <li><a href="#temperature"><span class="toc-num">06</span><span>Спека</span></a></li>
+      <li><a href="#workers"><span class="toc-num">07</span><span>Робітники</span></a></li>
+      <li><a href="#enchantments"><span class="toc-num">08</span><span>Чари</span></a></li>
+      <li><a href="#floors"><span class="toc-num">09</span><span>Поверхи і руда</span></a></li>
+      <li><a href="#weather"><span class="toc-num">10</span><span>Погода</span></a></li>
+      <li><a href="#skills"><span class="toc-num">11</span><span>Уміння і звання</span></a></li>
+      <li><a href="#character"><span class="toc-num">12</span><span>Персонаж і Спорядження</span></a></li>
+      <li><a href="#arena"><span class="toc-num">13</span><span>Арена</span></a></li>
+      <li><a href="#tasks"><span class="toc-num">14</span><span>Завдання</span></a></li>
+      <li><a href="#trade"><span class="toc-num">15</span><span>Торговець</span></a></li>
+      <li><a href="#extras"><span class="toc-num">16</span><span>Безкоштовні нагороди</span></a></li>
+      <li><a href="#awakening"><span class="toc-num">17</span><span>Пробудження</span></a></li>
+      <li><a href="#ascension"><span class="toc-num">18</span><span>Вознесіння</span></a></li>
+      <li><a href="#dungeons"><span class="toc-num">19</span><span>Боси і Безодня</span></a></li>
+      <li><a href="#store"><span class="toc-num">20</span><span>Крамниця і досягнення</span></a></li>
+      <li><a href="#progress"><span class="toc-num">21</span><span>Прогрес і спільнота</span></a></li>
+    </ol>
   </nav>
-
-  <main>
-    <header class="hero">
-      <div class="strata" role="presentation"></div>
-      <div class="eyebrow">Посібник гравця - 2026-10-28</div>
-      <h1 class="title">Уся шахта,<br>стисло</h1>
-      <p class="subtitle">Для чого потрібна кожна система і на що варто витрачати час. Без чисел і формул - лише те, що треба знати.</p>
-      <div class="langbar">
-        <div class="langbar-label">Мова</div>
-        <div class="langbar-list"><a href="player_guide_en.html" hreflang="en">English</a><a href="player_guide_tr.html" hreflang="tr">Türkçe</a><a href="player_guide_de.html" hreflang="de">Deutsch</a><a href="player_guide_fr.html" hreflang="fr">Français</a><a href="player_guide_es.html" hreflang="es">Español</a><a href="player_guide_es_la.html" hreflang="es-419">Español (Latinoamérica)</a><a href="player_guide_it.html" hreflang="it">Italiano</a><a href="player_guide_pl.html" hreflang="pl">Polski</a><a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a><a href="player_guide_ru.html" hreflang="ru">Русский</a><span>Українська</span><a href="player_guide_ja.html" hreflang="ja">日本語</a><a href="player_guide_ko.html" hreflang="ko">한국어</a><a href="player_guide_zh_hans.html" hreflang="zh-Hans">简体中文</a><a href="player_guide_zh_hant.html" hreflang="zh-Hant">繁體中文</a><a href="player_guide_th.html" hreflang="th">ไทย</a><a href="player_guide_id.html" hreflang="id">Bahasa Indonesia</a><a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a></div>
-      </div>
+  <div class="guide-main">
+    <header class="guide-head">
+      <a class="kicker" href="uk/" lang="en" translate="no">Clicker Ore</a>
+      <h1>Уся шахта,<br>стисло</h1>
+      <p class="lede">Для чого потрібна кожна система і на що варто витрачати час. Без чисел і формул - лише те, що треба знати.</p>
     </header>
-
-    <section id="start">
+    <details class="guide-toc-mobile">
+      <summary>Зміст</summary>
+      <ol>
+      <li><a href="#start"><span class="toc-num">01</span><span>З чого почати</span></a></li>
+      <li><a href="#currencies"><span class="toc-num">02</span><span>Валюти</span></a></li>
+      <li><a href="#damage"><span class="toc-num">03</span><span>Шкода і критичні удари</span></a></li>
+      <li><a href="#equipment"><span class="toc-num">04</span><span>Кайла, броня та улюбленці</span></a></li>
+      <li><a href="#golems"><span class="toc-num">05</span><span>Големи</span></a></li>
+      <li><a href="#temperature"><span class="toc-num">06</span><span>Спека</span></a></li>
+      <li><a href="#workers"><span class="toc-num">07</span><span>Робітники</span></a></li>
+      <li><a href="#enchantments"><span class="toc-num">08</span><span>Чари</span></a></li>
+      <li><a href="#floors"><span class="toc-num">09</span><span>Поверхи і руда</span></a></li>
+      <li><a href="#weather"><span class="toc-num">10</span><span>Погода</span></a></li>
+      <li><a href="#skills"><span class="toc-num">11</span><span>Уміння і звання</span></a></li>
+      <li><a href="#character"><span class="toc-num">12</span><span>Персонаж і Спорядження</span></a></li>
+      <li><a href="#arena"><span class="toc-num">13</span><span>Арена</span></a></li>
+      <li><a href="#tasks"><span class="toc-num">14</span><span>Завдання</span></a></li>
+      <li><a href="#trade"><span class="toc-num">15</span><span>Торговець</span></a></li>
+      <li><a href="#extras"><span class="toc-num">16</span><span>Безкоштовні нагороди</span></a></li>
+      <li><a href="#awakening"><span class="toc-num">17</span><span>Пробудження</span></a></li>
+      <li><a href="#ascension"><span class="toc-num">18</span><span>Вознесіння</span></a></li>
+      <li><a href="#dungeons"><span class="toc-num">19</span><span>Боси і Безодня</span></a></li>
+      <li><a href="#store"><span class="toc-num">20</span><span>Крамниця і досягнення</span></a></li>
+      <li><a href="#progress"><span class="toc-num">21</span><span>Прогрес і спільнота</span></a></li>
+      </ol>
+    </details>
+    <section class="guide-section" id="start">
       <div class="section-head"><span class="section-num">01</span><h2>З чого почати</h2></div>
       <p class="section-dek">Гра відкриває свої системи поступово, у міру того як ти спускаєшся.</p>
       <div class="strategy-track">
@@ -569,57 +149,56 @@
           Кожну нову систему під час першого відкриття представляє коротке навчання. Кроки, що затемнюють екран, мають кнопку «Пропустити».
         </div>
     </section>
-
-    <section id="currencies">
+    <section class="guide-section" id="currencies">
       <div class="section-head"><span class="section-num">02</span><h2>Валюти</h2></div>
       <p class="section-dek">Кожна живить свою систему.</p>
       <div class="currency-grid">
-        <div class="cur-card" style="--dot:var(--cur-gold)">
+        <div class="cur-card cur-gold">
           <h4><span class="dot"></span>Золото</h4>
           <p>Здобувається <b>розбиванням руди</b>; золото приносять також робітники, час офлайн, щогодинне безкоштовне золото, завдання, золоті кульки, стрибки часу і Колесо удачі.</p>
           <p>Іде на кайла, покращення та вміння предметів.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-diamond)">
+        <div class="cur-card cur-diamond">
           <h4><span class="dot"></span>Діамант</h4>
           <p>Їх дають <b>Крамниця</b>, промокоди, сезонні нагороди Арени і Колесо удачі.</p>
           <p>Витрачаються на улюбленців, големів, предмети Infinity, стрибки часу, скрині, набори ключів, додаткові атаки на Арені та оновлення вітрини, яку пропонує Лавка.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-essence)">
+        <div class="cur-card cur-essence">
           <h4><span class="dot"></span>Есенція</h4>
           <p>Це нагорода за <b>Пробудження</b>; трохи дають також боси, завдання, Торговець, набори з крамниці і Колесо удачі.</p>
           <p>Витрачається на постійні параметри Пробудження.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-taskium)">
+        <div class="cur-card cur-taskium">
           <h4><span class="dot"></span>Taskium</h4>
           <p>Потроху капає з кожного кліку по руді, а ще його дає Колесо удачі.</p>
           <p>Іде на прийняття та оновлення завдань.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-key)">
+        <div class="cur-card cur-key">
           <h4><span class="dot"></span>Ключ Підземелля</h4>
           <p>Один безкоштовний ключ на день у крамниці, а також діаманти, набори з крамниці і Колесо удачі.</p>
           <p>Витрачається на вхід у бій із босом.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-skillstone)">
+        <div class="cur-card cur-skillstone">
           <h4><span class="dot"></span>Камінь Умінь</h4>
           <p>Його дають Торговець, набори з крамниці і Колесо удачі.</p>
           <p>Витрачається на посилення активних умінь.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-orestone)">
+        <div class="cur-card cur-orestone">
           <h4><span class="dot"></span>Рудний Камінь</h4>
           <p>Падає з кожної розбитої руди, а також із досягнень, босів, заходів у локацію Безодня, стрибків часу і з обертань, які дає Колесо удачі.</p>
           <p>Витрачається на обміни та комісію за них, створення чарів і покращення робітників.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-abysskey)">
+        <div class="cur-card cur-abysskey">
           <h4><span class="dot"></span>Ключ Безодні</h4>
           <p>Один безкоштовний ключ на день у крамниці, а також діаманти і набори з крамниці.</p>
           <p>Витрачається на захід у локацію Безодня.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-pureessence)">
+        <div class="cur-card cur-pureessence">
           <h4><span class="dot"></span>Чиста Есенція</h4>
           <p>Це нагорода за <b>Вознесіння</b>; більше її ніде не взяти.</p>
           <p>Витрачається лише на параметри Вознесіння.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-elementium)">
+        <div class="cur-card cur-elementium">
           <h4><span class="dot"></span>Elementium</h4>
           <p>Його створює Торговець із зібраних тобою елементів або з валюти Рудний Камінь; також за нього скуповує спорядження Коваль.</p>
           <p>Витрачається на характеристики, які мають Персонаж і Кристал, та на предмети, які продає Лавка.</p>
@@ -630,8 +209,7 @@
           Діаманти, ключі підземелля і Ключ Безодні зберігаються на сервері; щоб їх витратити, треба бути онлайн.
         </div>
     </section>
-
-    <section id="damage">
+    <section class="guide-section" id="damage">
       <div class="section-head"><span class="section-num">03</span><h2>Шкода і критичні удари</h2></div>
       <p class="section-dek">Два окремі джерела шкоди і крити, що їх множать.</p>
       <ul>
@@ -643,8 +221,7 @@
           <li>Големи, благословення і Бонус дня додають згори власні підсилення. Панель Стан ефектів показує кожен активний ефект і його джерело.</li>
         </ul>
     </section>
-
-    <section id="equipment">
+    <section class="guide-section" id="equipment">
       <div class="section-head"><span class="section-num">04</span><h2>Кайла, броня та улюбленці</h2></div>
       <p class="section-dek">Основа твоєї шкоди і твоєї живучості.</p>
       <ul>
@@ -663,8 +240,7 @@
           Пробудження знову замикає кайла й обнуляє покращення броні та улюбленців, а також майстерність кайл. Самі улюбленці лишаються твоїми.
         </div>
     </section>
-
-    <section id="golems">
+    <section class="guide-section" id="golems">
       <div class="section-head"><span class="section-num">05</span><h2>Големи</h2></div>
       <p class="section-dek">Кам'яні супутники, які лише роблять тебе сильнішим.</p>
       <ul>
@@ -674,8 +250,7 @@
           <li>Големи ніколи не скидаються - ні під час Пробудження, ні під час Вознесіння.</li>
         </ul>
     </section>
-
-    <section id="temperature">
+    <section class="guide-section" id="temperature">
       <div class="section-head"><span class="section-num">06</span><h2>Спека</h2></div>
       <p class="section-dek">Що глибше, то спекотніше, і спека тихо зрізає твою шкоду.</p>
       <p>Якщо термостійкість не встигає за температурою поверху, шкода починає танути. У панелі броні є перемикач автопокупки термостійкості. Спека існує лише в головній шахті, а деякі погодні явища на якийсь час її змінюють.</p>
@@ -684,8 +259,7 @@
           Стіна, на якій руда раптом перестає ламатися, майже завжди - спека. Зазирни в індикатор температури, перш ніж витрачати на щось інше.
         </div>
     </section>
-
-    <section id="workers">
+    <section class="guide-section" id="workers">
       <div class="section-head"><span class="section-num">07</span><h2>Робітники</h2></div>
       <p class="section-dek">Помічники, які копають за тебе, доки гра відкрита.</p>
       <ul>
@@ -698,8 +272,7 @@
           Робітники заробляють лише за відкритої гри. Пробудження зберігає їхні рівні, але стирає незібраний дохід.
         </div>
     </section>
-
-    <section id="enchantments">
+    <section class="guide-section" id="enchantments">
       <div class="section-head"><span class="section-num">08</span><h2>Чари</h2></div>
       <p class="section-dek">Створюй чари з видобутого і вставляй їх у кайла, броню та улюбленців.</p>
       <ul>
@@ -713,8 +286,7 @@
           Пробудження ніколи не видаляє чари; ті, що стояли на знову замкненому предметі, повертаються до розділу Інвентар.
         </div>
     </section>
-
-    <section id="floors">
+    <section class="guide-section" id="floors">
       <div class="section-head"><span class="section-num">09</span><h2>Поверхи і руда</h2></div>
       <p class="section-dek">Кожен поверх трохи складніший і трохи прибутковіший за попередній.</p>
       <ul>
@@ -731,14 +303,12 @@
           Пил і фрагменти падають найкраще поруч із найглибшим досягнутим поверхом; якщо сидіти набагато нижче, шанс помітно падає.
         </div>
     </section>
-
-    <section id="weather">
+    <section class="guide-section" id="weather">
       <div class="section-head"><span class="section-num">10</span><h2>Погода</h2></div>
       <p class="section-dek">У шахти є свій настрій.</p>
       <p>З глибиною в головній шахті відкриваються погодні явища. Кожне триває певний час і має власні побічні ефекти; деякі ще й змінюють температуру поверху. Явища ніколи не накладаються, і між двома з них завжди буває тихий проміжок.</p>
     </section>
-
-    <section id="skills">
+    <section class="guide-section" id="skills">
       <div class="section-head"><span class="section-num">11</span><h2>Уміння і звання</h2></div>
       <p class="section-dek">Тимчасові посилення та бонуси, що приходять самі під час спуску.</p>
       <ul>
@@ -750,8 +320,7 @@
           Спершу Надзаряд, потім уміння, яке хочеш підсилити, - наприклад Золоте Шаленство. Далі Обернення Часу скорочує відновлення останнього вміння.
         </div>
     </section>
-
-    <section id="character">
+    <section class="guide-section" id="character">
       <div class="section-head"><span class="section-num">12</span><h2>Персонаж і Спорядження</h2></div>
       <p class="section-dek">Друга лінія прогресу, створена для режиму Арена.</p>
       <ul>
@@ -766,8 +335,7 @@
           Персонаж, спорядження і рейтинг, який дає Арена, переживають і Пробудження, і Вознесіння.
         </div>
     </section>
-
-    <section id="arena">
+    <section class="guide-section" id="arena">
       <div class="section-head"><span class="section-num">13</span><h2>Арена</h2></div>
       <p class="section-dek">Атакуй кристали інших гравців і піднімайся в сезонному рейтингу.</p>
       <ul>
@@ -779,8 +347,7 @@
           <li>Сезон триває місяць. Наприкінці рейтинг скидається, найкращі гравці отримують діаманти, трійка лідерів - постійну медаль, а переможець - титул чемпіона сезону.</li>
         </ul>
     </section>
-
-    <section id="tasks">
+    <section class="guide-section" id="tasks">
       <div class="section-head"><span class="section-num">14</span><h2>Завдання</h2></div>
       <p class="section-dek">Бічна гілка, що перетворює твої кліки на другий дохід.</p>
       <ul>
@@ -788,14 +355,12 @@
           <li><strong>Щоденні місії</strong> оновлюються щодня і дають короткі посилення в міру виконання. Не забувай забирати нагороди в панелі.</li>
         </ul>
     </section>
-
-    <section id="trade">
+    <section class="guide-section" id="trade">
       <div class="section-head"><span class="section-num">15</span><h2>Торговець</h2></div>
       <p class="section-dek">Місце, де зайві ресурси стають чимось корисним.</p>
       <p>Можна перетворити Рудний Камінь на Есенцію, Камінь Умінь чи Elementium, перетворити зібрані елементи на Elementium, обміняти матеріали чарів і Камінь гартування на ранг вище та розібрати непотрібні чари. Комісію за обмін платять у валюті Рудний Камінь. Обмін на Камінь Умінь - це спосіб підсилювати вміння, нічого не купуючи в крамниці.</p>
     </section>
-
-    <section id="extras">
+    <section class="guide-section" id="extras">
       <div class="section-head"><span class="section-num">16</span><h2>Безкоштовні нагороди</h2></div>
       <p class="section-dek">Ресурси, яким потрібна лише твоя поява в грі.</p>
       <ul>
@@ -810,8 +375,7 @@
           <li><strong>Промокоди</strong> - коди з наших оголошень вводять у меню налаштувань.</li>
         </ul>
     </section>
-
-    <section id="awakening">
+    <section class="guide-section" id="awakening">
       <div class="section-head"><span class="section-num">17</span><h2>Пробудження</h2></div>
       <p class="section-dek">Перетвори прогрес цього заходу на постійну силу.</p>
       <ul>
@@ -831,8 +395,7 @@
           Пройти ще кілька поверхів до Пробудження зазвичай цінніше, ніж одразу робити наступне Пробудження.
         </div>
     </section>
-
-    <section id="ascension">
+    <section class="guide-section" id="ascension">
       <div class="section-head"><span class="section-num">18</span><h2>Вознесіння</h2></div>
       <p class="section-dek">Другий шар, надбудований над циклом Пробудження.</p>
       <ul>
@@ -847,8 +410,7 @@
           Вознесіння пришвидшує не один захід, а весь цикл. Воно окупається, коли параметри за Есенцію подорожчали, а чергове Пробудження дає вже небагато.
         </div>
     </section>
-
-    <section id="dungeons">
+    <section class="guide-section" id="dungeons">
       <div class="section-head"><span class="section-num">19</span><h2>Боси і Безодня</h2></div>
       <p class="section-dek">Два випробування на час за межами головної шахти.</p>
       <ul>
@@ -864,8 +426,7 @@
           Якщо час скінчиться раніше, ніж бос упаде, нагороди не буде, а ключ зникне.
         </div>
     </section>
-
-    <section id="store">
+    <section class="guide-section" id="store">
       <div class="section-head"><span class="section-num">20</span><h2>Крамниця і досягнення</h2></div>
       <p class="section-dek">Діаманти, ключі, набори, преміум, стрибки часу, скрині, големи та постійні предмети Infinity.</p>
       <ul>
@@ -879,8 +440,7 @@
           <li><strong>Досягнення</strong> дають нагороди, які треба забирати самому.</li>
         </ul>
     </section>
-
-    <section id="progress">
+    <section class="guide-section" id="progress">
       <div class="section-head"><span class="section-num">21</span><h2>Прогрес і спільнота</h2></div>
       <p class="section-dek">Де стежити за заходом, як зберігається твій прогрес і як ним поділитися.</p>
       <ul>
@@ -893,10 +453,15 @@
           <li>На слабшому комп'ютері вимкнення параметра <strong>Використовувати тіні</strong> у налаштуваннях підвищує продуктивність.</li>
         </ul>
     </section>
-
-    <footer class="doc-footer">Гра змінюється з оновленнями; цей посібник дає загальний огляд. Ціни товарів за реальні гроші Steam показує у твоїй валюті.</footer>
-  </main>
+    <p class="guide-note">Гра змінюється з оновленнями; цей посібник дає загальний огляд. Ціни товарів за реальні гроші Steam показує у твоїй валюті.</p>
+  </div>
 </div>
-
+</main>
+<div class="wrap">
+  <footer class="site">
+    <span>© 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> · <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html" hreflang="en">Політика конфіденційності</a> · <a href="terms-of-service.html" hreflang="en">Умови використання</a></span>
+  </footer>
+</div>
 </body>
 </html>

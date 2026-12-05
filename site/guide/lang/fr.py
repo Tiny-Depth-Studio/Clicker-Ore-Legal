@@ -1,13 +1,8 @@
 LANG = {
     "code": "fr",
-    "name": "Français",
-    "html_lang": "fr",
     "locale": {"group": " ", "decimal": ",", "percent": "{0} %"},
     "title": "Clicker Ore Game - Guide du joueur",
     "description": "Comment fonctionne la mine : pioches, familiers, golems, ouvriers, enchantements, compétences, personnage et équipement, Arène, Éveil, Ascension, boss, Abîme et boutique - en bref.",
-    "brand": "Clicker Ore Game",
-    "brand_sub": "Guide du joueur",
-    "eyebrow": "Guide du joueur - {date}",
     "headline": "Toute la mine,<br>en bref",
     "subtitle": "À quoi sert chaque système et où ton temps rapporte le plus. Ni chiffres ni formules - seulement l'essentiel.",
     "footer": "Le jeu évolue avec les mises à jour ; ce guide donne une vue d'ensemble. Les prix des articles vendus en argent réel sont affichés par Steam dans ta propre devise.",

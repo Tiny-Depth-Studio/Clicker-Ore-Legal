@@ -1,13 +1,8 @@
 LANG = {
     "code": "tr",
-    "name": "Türkçe",
-    "html_lang": "tr",
     "locale": {"group": ".", "decimal": ",", "percent": "%{0}"},
     "title": "Clicker Ore Game - Oyuncu Rehberi",
     "description": "Madende ne nasıl işliyor: kazmalar, petler, golemler, işçiler, efsunlar, yetenekler, karakter ve ekipman, Arena, Uyanış, Yükseliş, bosslar, Uçurum ve mağaza - kısaca.",
-    "brand": "Clicker Ore Game",
-    "brand_sub": "Oyuncu Rehberi",
-    "eyebrow": "Oyuncu Rehberi - {date}",
     "headline": "Madenin Tamamı,<br>Kısaca",
     "subtitle": "Hangi sistem ne işe yarar ve zamanını nereye harcamalısın. Sayı ve formül yok - yalnızca bilmen gerekenler.",
     "footer": "Oyun güncellemelerle değişebilir; bu rehber genel bir bakış sunar. Gerçek parayla satılan ürünlerin fiyatları Steam tarafından kendi para biriminde gösterilir.",

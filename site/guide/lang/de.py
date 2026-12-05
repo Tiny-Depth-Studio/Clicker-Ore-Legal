@@ -1,13 +1,8 @@
 LANG = {
     "code": "de",
-    "name": "Deutsch",
-    "html_lang": "de",
     "locale": {"group": ".", "decimal": ",", "percent": "{0} %"},
     "title": "Clicker Ore Game - Spielerhandbuch",
     "description": "Wie die Mine funktioniert: Spitzhacken, Begleiter, Golems, Arbeiter, Verzauberungen, Fertigkeiten, Charakter und Ausrüstung, die Arena, Erwachen, Aufstieg, Bosse, der Abgrund und der Shop - kurz gefasst.",
-    "brand": "Clicker Ore Game",
-    "brand_sub": "Spielerhandbuch",
-    "eyebrow": "Spielerhandbuch - {date}",
     "headline": "Die ganze Mine,<br>kurz gefasst",
     "subtitle": "Was jedes System bringt und wofür sich deine Zeit lohnt. Keine Zahlen, keine Formeln - nur das, was du wissen musst.",
     "footer": "Das Spiel ändert sich mit Updates; dieses Handbuch gibt einen Überblick. Preise für Echtgeld-Artikel zeigt Steam in deiner eigenen Währung an.",

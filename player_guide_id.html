@@ -2,526 +2,106 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://shared.akamai.steamstatic.com https://cdn.akamai.steamstatic.com https://shared.fastly.steamstatic.com https://shared.cloudflare.steamstatic.com; style-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Clicker Ore Game - Panduan Pemain</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clicker Ore Game - Panduan Pemain</title>
 <meta name="description" content="Cara kerja tambang: beliung, pet, golem, pekerja, mantra, skill, karakter dan perlengkapan, Arena, Kebangkitan, Pendakian, bos, Jurang, dan toko - secara singkat.">
-<style>
-  :root {
-    --bg: #14110d;
-    --bg-elevated: #1d1811;
-    --bg-card: #211b13;
-    --text: #ede6d8;
-    --text-dim: #a89a82;
-    --text-faint: #766a55;
-    --accent: #e0a752;
-    --accent-strong: #f2bd6e;
-    --accent-2: #7fb8ad;
-    --border: #3a2f22;
-    --border-soft: #2a2318;
-    --danger: #cf7a5a;
-    --shadow: 0 8px 24px rgba(0,0,0,0.35);
-
-    --cur-gold: #e0a752;
-    --cur-diamond: #7fd1e0;
-    --cur-essence: #b79ef0;
-    --cur-taskium: #93a8d6;
-    --cur-key: #d98a63;
-    --cur-skillstone: #7fc9a0;
-    --cur-orestone: #b5a68c;
-    --cur-abysskey: #8f7fd6;
-    --cur-pureessence: #d7bff5;
-    --cur-elementium: #e07f9e;
-
-    --font-display: "Bahnschrift", "Segoe UI Semibold", "Arial Narrow Bold", "Arial Narrow", sans-serif;
-    --font-body: "Sitka Text", "Iowan Old Style", Georgia, "Times New Roman", serif;
-    --font-mono: "Cascadia Mono", "Consolas", "SF Mono", ui-monospace, monospace;
-  }
-
-  :root[data-theme="light"] {
-    --bg: #efe9da;
-    --bg-elevated: #e6ddc8;
-    --bg-card: #f3ede0;
-    --text: #241d14;
-    --text-dim: #5c5138;
-    --text-faint: #857656;
-    --accent: #a8621a;
-    --accent-strong: #8a4e12;
-    --accent-2: #2f7a70;
-    --border: #d3c5a4;
-    --border-soft: #ddd0b1;
-    --danger: #a3492c;
-    --shadow: 0 8px 20px rgba(90,70,30,0.12);
-  }
-
-  @media (prefers-color-scheme: light) {
-    :root:not([data-theme="dark"]) {
-      --bg: #efe9da;
-      --bg-elevated: #e6ddc8;
-      --bg-card: #f3ede0;
-      --text: #241d14;
-      --text-dim: #5c5138;
-      --text-faint: #857656;
-      --accent: #a8621a;
-      --accent-strong: #8a4e12;
-      --accent-2: #2f7a70;
-      --border: #d3c5a4;
-      --border-soft: #ddd0b1;
-      --danger: #a3492c;
-      --shadow: 0 8px 20px rgba(90,70,30,0.12);
-    }
-  }
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--font-body);
-    font-size: 17px;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  ::selection { background: var(--accent); color: #14110d; }
-
-  a { color: var(--accent-strong); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  a:focus-visible, button:focus-visible, summary:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-
-  h1, h2, h3, h4 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    text-wrap: balance;
-    letter-spacing: 0.01em;
-    color: var(--text);
-  }
-
-  p { max-width: 68ch; }
-  ul, ol { max-width: 68ch; }
-
-  .shell {
-    display: grid;
-    grid-template-columns: 260px minmax(0, 1fr);
-    min-height: 100vh;
-  }
-
-  .topbar {
-    display: none;
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    background: var(--bg-elevated);
-    border-bottom: 1px solid var(--border);
-    padding: 0.7rem 1rem;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .topbar-title {
-    font-family: var(--font-display);
-    font-size: 0.95rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: var(--accent-strong);
-  }
-  #nav-toggle { display: none; }
-  .nav-toggle-btn {
-    font-family: var(--font-display);
-    background: transparent;
-    border: 1px solid var(--border);
-    color: var(--text);
-    padding: 0.4rem 0.7rem;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 0.85rem;
-  }
-
-  nav.toc {
-    position: sticky;
-    top: 0;
-    align-self: start;
-    height: 100vh;
-    overflow-y: auto;
-    padding: 2rem 1.4rem 3rem;
-    background: var(--bg-elevated);
-    border-right: 1px solid var(--border);
-  }
-  .toc-home {
-    display: inline-block;
-    font-family: var(--font-display);
-    font-size: 0.8rem;
-    color: var(--text-dim);
-    margin-bottom: 1.1rem;
-  }
-  .toc-home:hover { color: var(--accent-strong); text-decoration: none; }
-
-  .toc-brand {
-    font-family: var(--font-display);
-    font-size: 1.05rem;
-    letter-spacing: 0.03em;
-    color: var(--accent-strong);
-    margin-bottom: 0.15rem;
-  }
-  .toc-brand small {
-    display: block;
-    font-family: var(--font-body);
-    font-style: italic;
-    font-size: 0.78rem;
-    color: var(--text-faint);
-    letter-spacing: 0;
-    margin-top: 0.25rem;
-  }
-  .toc-list {
-    list-style: none;
-    margin: 1.6rem 0 0;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 0.15rem;
-  }
-  .toc-list a {
-    display: block;
-    color: var(--text-dim);
-    font-size: 0.88rem;
-    padding: 0.32rem 0.5rem;
-    border-radius: 4px;
-    border-left: 2px solid transparent;
-  }
-  .toc-list a:hover {
-    color: var(--text);
-    text-decoration: none;
-    background: rgba(224,167,82,0.08);
-    border-left-color: var(--accent);
-  }
-  .toc-num {
-    font-family: var(--font-mono);
-    color: var(--text-faint);
-    font-size: 0.78rem;
-    margin-right: 0.45rem;
-  }
-
-  main {
-    padding: 3.2rem clamp(1.2rem, 4vw, 4rem) 6rem;
-    max-width: 900px;
-  }
-
-  header.hero {
-    margin-bottom: 3rem;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid var(--border);
-  }
-  .strata {
-    height: 10px;
-    width: 100%;
-    border-radius: 3px;
-    margin-bottom: 1.6rem;
-    background: repeating-linear-gradient(
-      90deg,
-      var(--accent) 0 6%,
-      var(--accent-2) 6% 11%,
-      var(--border-soft) 11% 18%,
-      var(--accent) 18% 24%,
-      var(--border-soft) 24% 34%,
-      var(--accent-2) 34% 40%,
-      var(--accent) 40% 48%,
-      var(--border-soft) 48% 58%,
-      var(--accent-2) 58% 63%,
-      var(--accent) 63% 72%,
-      var(--border-soft) 72% 82%,
-      var(--accent-2) 82% 90%,
-      var(--accent) 90% 100%
-    );
-    opacity: 0.85;
-  }
-  .eyebrow {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.14em;
-    font-size: 0.72rem;
-    color: var(--accent);
-    margin-bottom: 0.6rem;
-  }
-  h1.title {
-    font-size: clamp(2rem, 4.2vw, 2.9rem);
-    margin: 0 0 0.7rem;
-    line-height: 1.1;
-  }
-  .subtitle {
-    color: var(--text-dim);
-    font-size: 1.08rem;
-    max-width: 62ch;
-    margin: 0;
-  }
-
-  .langbar {
-    margin: 1.8rem 0 0;
-    padding-top: 1.2rem;
-    border-top: 1px solid var(--border-soft);
-  }
-  .langbar-label {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    font-size: 0.68rem;
-    color: var(--text-faint);
-    margin-bottom: 0.55rem;
-  }
-  .langbar-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem 0.4rem;
-  }
-  .langbar-list a, .langbar-list span {
-    font-family: var(--font-display);
-    font-size: 0.78rem;
-    padding: 0.18rem 0.55rem;
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    color: var(--text-dim);
-    background: var(--bg-card);
-  }
-  .langbar-list a:hover {
-    text-decoration: none;
-    color: var(--text);
-    border-color: var(--accent);
-  }
-  .langbar-list span {
-    color: #14110d;
-    background: var(--accent);
-    border-color: var(--accent);
-  }
-  :root[data-theme="light"] .langbar-list span { color: #efe9da; }
-
-  section {
-    margin-bottom: 3.6rem;
-    scroll-margin-top: 1.5rem;
-  }
-  .section-head {
-    display: flex;
-    align-items: baseline;
-    gap: 0.7rem;
-    margin-bottom: 0.3rem;
-  }
-  .section-num {
-    font-family: var(--font-mono);
-    color: var(--accent);
-    font-size: 0.95rem;
-  }
-  h2 {
-    font-size: 1.55rem;
-    margin: 0;
-  }
-  .section-dek {
-    color: var(--text-dim);
-    font-size: 0.98rem;
-    margin: 0.3rem 0 1.5rem;
-    max-width: 62ch;
-  }
-
-  .callout {
-    border-left: 3px solid var(--accent);
-    background: var(--bg-card);
-    padding: 0.95rem 1.2rem;
-    border-radius: 0 6px 6px 0;
-    margin: 1.2rem 0;
-    font-size: 0.95rem;
-  }
-  .callout strong { color: var(--accent-strong); }
-  .callout.warn { border-left-color: var(--danger); }
-  .callout-label {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    font-size: 0.72rem;
-    color: var(--accent);
-    margin-bottom: 0.35rem;
-  }
-  .callout.warn .callout-label { color: var(--danger); }
-
-  .currency-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 0.9rem;
-    margin: 1.4rem 0;
-  }
-  .cur-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-top: 3px solid var(--dot);
-    border-radius: 6px;
-    padding: 0.95rem 1rem 1.05rem;
-  }
-  .cur-card h4 {
-    margin: 0 0 0.5rem;
-    font-size: 0.98rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-  .dot {
-    width: 9px; height: 9px; border-radius: 50%;
-    background: var(--dot);
-    flex: none;
-    box-shadow: 0 0 0 3px color-mix(in srgb, var(--dot) 20%, transparent);
-  }
-  .cur-card p {
-    margin: 0.15rem 0;
-    font-size: 0.84rem;
-    color: var(--text-dim);
-    max-width: none;
-  }
-  .cur-card p b { color: var(--text); font-weight: 600; }
-
-  .table-wrap {
-    overflow-x: auto;
-    margin: 1.2rem 0;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-  }
-  table {
-    border-collapse: collapse;
-    width: 100%;
-    min-width: 460px;
-    font-size: 0.9rem;
-  }
-  thead th {
-    text-align: left;
-    font-family: var(--font-display);
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
-    font-size: 0.72rem;
-    color: var(--text-dim);
-    background: var(--bg-elevated);
-    padding: 0.6rem 0.85rem;
-    border-bottom: 1px solid var(--border);
-    white-space: nowrap;
-  }
-  tbody td {
-    padding: 0.55rem 0.85rem;
-    border-bottom: 1px solid var(--border-soft);
-    font-variant-numeric: tabular-nums;
-    color: var(--text);
-  }
-  tbody tr:last-child td { border-bottom: none; }
-  tbody tr:nth-child(even) { background: color-mix(in srgb, var(--accent) 3%, transparent); }
-  td.num, th.num { font-family: var(--font-mono); }
-  td.strong { color: var(--accent-strong); font-weight: 600; }
-
-  .strategy-track {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 1px;
-    background: var(--border);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    margin: 1.4rem 0;
-  }
-  .strategy-stage {
-    background: var(--bg-card);
-    padding: 1rem 1.1rem;
-  }
-  .strategy-stage .stage-label {
-    font-family: var(--font-display);
-    font-size: 0.72rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--accent);
-    margin-bottom: 0.4rem;
-  }
-  .strategy-stage ul {
-    margin: 0;
-    padding-left: 1.1rem;
-    font-size: 0.86rem;
-    color: var(--text-dim);
-  }
-  .strategy-stage li { margin-bottom: 0.25rem; }
-
-  footer.doc-footer {
-    margin-top: 4rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--border);
-    color: var(--text-faint);
-    font-size: 0.8rem;
-  }
-
-  @media (max-width: 880px) {
-    .shell { grid-template-columns: 1fr; }
-    .topbar { display: flex; }
-    nav.toc {
-      position: fixed;
-      inset: 0 20% 0 0;
-      top: 52px;
-      height: calc(100vh - 52px);
-      transform: translateX(-100%);
-      transition: transform 0.22s ease;
-      z-index: 15;
-      box-shadow: var(--shadow);
-    }
-    #nav-toggle:checked ~ .shell nav.toc {
-      transform: translateX(0);
-    }
-    main { padding: 2rem 1.2rem 5rem; }
-  }
-</style>
+<meta property="og:title" content="Clicker Ore Game - Panduan Pemain">
+<meta property="og:description" content="Cara kerja tambang: beliung, pet, golem, pekerja, mantra, skill, karakter dan perlengkapan, Arena, Kebangkitan, Pendakian, bos, Jurang, dan toko - secara singkat.">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810540/eb2e374e04f82369c54742fa6ed9213c8594e4ec/header.jpg">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_id.html">
+<link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_en.html">
+<link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_tr.html">
+<link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_fr.html">
+<link rel="alternate" hreflang="it" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_it.html">
+<link rel="alternate" hreflang="de" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_de.html">
+<link rel="alternate" hreflang="es" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_es.html">
+<link rel="alternate" hreflang="es-419" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_es_la.html">
+<link rel="alternate" hreflang="pt-BR" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_pt_br.html">
+<link rel="alternate" hreflang="pl" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_pl.html">
+<link rel="alternate" hreflang="ru" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ru.html">
+<link rel="alternate" hreflang="uk" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_uk.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_zh_hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_zh_hant.html">
+<link rel="alternate" hreflang="ja" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ja.html">
+<link rel="alternate" hreflang="ko" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ko.html">
+<link rel="alternate" hreflang="th" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_th.html">
+<link rel="alternate" hreflang="vi" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_vi.html">
+<link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_id.html">
+<link rel="alternate" hreflang="x-default" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_en.html">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
-<input type="checkbox" id="nav-toggle">
-
 <div class="topbar">
-  <a class="topbar-title" href="index.html">&#9935; Clicker Ore Game</a>
-  <label class="nav-toggle-btn" for="nav-toggle">Daftar isi</label>
+  <div class="topbar-inner">
+    <a class="topbar-brand" href="id/"><span lang="en" translate="no">Clicker Ore</span></a>
+    <nav class="topbar-nav" aria-label="Clicker Ore"><a href="id/">Beranda</a><a href="id/#guide">Panduan</a><a href="id/#legal">Hukum</a></nav>
+    <div class="topbar-end"><a class="btn sm topbar-cta" href="https://store.steampowered.com/app/3810540/">Steam</a><details class="lang-menu"><summary aria-label="Bahasa: Bahasa Indonesia"><img src="/assets/flags/id.svg" alt="" width="24" height="16"><span>ID</span></summary><ul class="lang-list"><li><a href="player_guide_en.html" hreflang="en" lang="en"><img src="/assets/flags/en.svg" alt="" width="24" height="16" loading="lazy"><span>English</span></a></li><li><a href="player_guide_tr.html" hreflang="tr" lang="tr"><img src="/assets/flags/tr.svg" alt="" width="24" height="16" loading="lazy"><span>Türkçe</span></a></li><li><a href="player_guide_fr.html" hreflang="fr" lang="fr"><img src="/assets/flags/fr.svg" alt="" width="24" height="16" loading="lazy"><span>Français</span></a></li><li><a href="player_guide_it.html" hreflang="it" lang="it"><img src="/assets/flags/it.svg" alt="" width="24" height="16" loading="lazy"><span>Italiano</span></a></li><li><a href="player_guide_de.html" hreflang="de" lang="de"><img src="/assets/flags/de.svg" alt="" width="24" height="16" loading="lazy"><span>Deutsch</span></a></li><li><a href="player_guide_es.html" hreflang="es" lang="es"><img src="/assets/flags/es.svg" alt="" width="24" height="16" loading="lazy"><span>Español (España)</span></a></li><li><a href="player_guide_es_la.html" hreflang="es-419" lang="es-419"><img src="/assets/flags/es_la.svg" alt="" width="24" height="16" loading="lazy"><span>Español (Latinoamérica)</span></a></li><li><a href="player_guide_pt_br.html" hreflang="pt-BR" lang="pt-BR"><img src="/assets/flags/pt_br.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Brasil)</span></a></li><li><a href="player_guide_pl.html" hreflang="pl" lang="pl"><img src="/assets/flags/pl.svg" alt="" width="24" height="16" loading="lazy"><span>Polski</span></a></li><li><a href="player_guide_ru.html" hreflang="ru" lang="ru"><img src="/assets/flags/ru.svg" alt="" width="24" height="16" loading="lazy"><span>Русский</span></a></li><li><a href="player_guide_uk.html" hreflang="uk" lang="uk"><img src="/assets/flags/uk.svg" alt="" width="24" height="16" loading="lazy"><span>Українська</span></a></li><li><a href="player_guide_zh_hans.html" hreflang="zh-Hans" lang="zh-Hans"><img src="/assets/flags/zh_hans.svg" alt="" width="24" height="16" loading="lazy"><span>简体中文</span></a></li><li><a href="player_guide_zh_hant.html" hreflang="zh-Hant" lang="zh-Hant"><img src="/assets/flags/zh_hant.svg" alt="" width="24" height="16" loading="lazy"><span>繁體中文</span></a></li><li><a href="player_guide_ja.html" hreflang="ja" lang="ja"><img src="/assets/flags/ja.svg" alt="" width="24" height="16" loading="lazy"><span>日本語</span></a></li><li><a href="player_guide_ko.html" hreflang="ko" lang="ko"><img src="/assets/flags/ko.svg" alt="" width="24" height="16" loading="lazy"><span>한국어</span></a></li><li><a href="player_guide_th.html" hreflang="th" lang="th"><img src="/assets/flags/th.svg" alt="" width="24" height="16" loading="lazy"><span>ไทย</span></a></li><li><a href="player_guide_vi.html" hreflang="vi" lang="vi"><img src="/assets/flags/vi.svg" alt="" width="24" height="16" loading="lazy"><span>Tiếng Việt</span></a></li><li><a href="player_guide_id.html" hreflang="id" lang="id" aria-current="page"><img src="/assets/flags/id.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Indonesia</span></a></li></ul></details></div>
+  </div>
 </div>
-
-<div class="shell">
-  <nav class="toc" aria-label="Daftar isi">
-    <a class="toc-home" href="index.html">← Beranda</a>
-    <div class="toc-brand">Clicker Ore Game<small>Panduan Pemain</small></div>
-    <ul class="toc-list">
-      <li><a href="#start"><span class="toc-num">01</span>Mulai dari mana</a></li>
-      <li><a href="#currencies"><span class="toc-num">02</span>Mata Uang</a></li>
-      <li><a href="#damage"><span class="toc-num">03</span>Damage dan Kritis</a></li>
-      <li><a href="#equipment"><span class="toc-num">04</span>Beliung, Zirah, dan Pet</a></li>
-      <li><a href="#golems"><span class="toc-num">05</span>Golem</a></li>
-      <li><a href="#temperature"><span class="toc-num">06</span>Panas</a></li>
-      <li><a href="#workers"><span class="toc-num">07</span>Pekerja</a></li>
-      <li><a href="#enchantments"><span class="toc-num">08</span>Mantra</a></li>
-      <li><a href="#floors"><span class="toc-num">09</span>Lantai dan Bijih</a></li>
-      <li><a href="#weather"><span class="toc-num">10</span>Cuaca</a></li>
-      <li><a href="#skills"><span class="toc-num">11</span>Skill dan Gelar</a></li>
-      <li><a href="#character"><span class="toc-num">12</span>Karakter dan Perlengkapan</a></li>
-      <li><a href="#arena"><span class="toc-num">13</span>Arena</a></li>
-      <li><a href="#tasks"><span class="toc-num">14</span>Tugas</a></li>
-      <li><a href="#trade"><span class="toc-num">15</span>Pedagang</a></li>
-      <li><a href="#extras"><span class="toc-num">16</span>Hadiah Gratis</a></li>
-      <li><a href="#awakening"><span class="toc-num">17</span>Kebangkitan</a></li>
-      <li><a href="#ascension"><span class="toc-num">18</span>Pendakian</a></li>
-      <li><a href="#dungeons"><span class="toc-num">19</span>Bos dan Jurang</a></li>
-      <li><a href="#store"><span class="toc-num">20</span>Toko dan Pencapaian</a></li>
-      <li><a href="#progress"><span class="toc-num">21</span>Kemajuan dan Komunitas</a></li>
-    </ul>
+<main class="wrap" id="top">
+<div class="guide">
+  <nav class="guide-toc" aria-label="Daftar isi">
+    <p class="toc-label">Daftar isi</p>
+    <ol>
+      <li><a href="#start"><span class="toc-num">01</span><span>Mulai dari mana</span></a></li>
+      <li><a href="#currencies"><span class="toc-num">02</span><span>Mata Uang</span></a></li>
+      <li><a href="#damage"><span class="toc-num">03</span><span>Damage dan Kritis</span></a></li>
+      <li><a href="#equipment"><span class="toc-num">04</span><span>Beliung, Zirah, dan Pet</span></a></li>
+      <li><a href="#golems"><span class="toc-num">05</span><span>Golem</span></a></li>
+      <li><a href="#temperature"><span class="toc-num">06</span><span>Panas</span></a></li>
+      <li><a href="#workers"><span class="toc-num">07</span><span>Pekerja</span></a></li>
+      <li><a href="#enchantments"><span class="toc-num">08</span><span>Mantra</span></a></li>
+      <li><a href="#floors"><span class="toc-num">09</span><span>Lantai dan Bijih</span></a></li>
+      <li><a href="#weather"><span class="toc-num">10</span><span>Cuaca</span></a></li>
+      <li><a href="#skills"><span class="toc-num">11</span><span>Skill dan Gelar</span></a></li>
+      <li><a href="#character"><span class="toc-num">12</span><span>Karakter dan Perlengkapan</span></a></li>
+      <li><a href="#arena"><span class="toc-num">13</span><span>Arena</span></a></li>
+      <li><a href="#tasks"><span class="toc-num">14</span><span>Tugas</span></a></li>
+      <li><a href="#trade"><span class="toc-num">15</span><span>Pedagang</span></a></li>
+      <li><a href="#extras"><span class="toc-num">16</span><span>Hadiah Gratis</span></a></li>
+      <li><a href="#awakening"><span class="toc-num">17</span><span>Kebangkitan</span></a></li>
+      <li><a href="#ascension"><span class="toc-num">18</span><span>Pendakian</span></a></li>
+      <li><a href="#dungeons"><span class="toc-num">19</span><span>Bos dan Jurang</span></a></li>
+      <li><a href="#store"><span class="toc-num">20</span><span>Toko dan Pencapaian</span></a></li>
+      <li><a href="#progress"><span class="toc-num">21</span><span>Kemajuan dan Komunitas</span></a></li>
+    </ol>
   </nav>
-
-  <main>
-    <header class="hero">
-      <div class="strata" role="presentation"></div>
-      <div class="eyebrow">Panduan Pemain - 2026-10-28</div>
-      <h1 class="title">Seluruh tambang,<br>secara singkat</h1>
-      <p class="subtitle">Apa guna tiap sistem dan ke mana waktumu sebaiknya pergi. Tanpa angka, tanpa rumus - hanya yang perlu kamu tahu.</p>
-      <div class="langbar">
-        <div class="langbar-label">Bahasa</div>
-        <div class="langbar-list"><a href="player_guide_en.html" hreflang="en">English</a><a href="player_guide_tr.html" hreflang="tr">Türkçe</a><a href="player_guide_de.html" hreflang="de">Deutsch</a><a href="player_guide_fr.html" hreflang="fr">Français</a><a href="player_guide_es.html" hreflang="es">Español</a><a href="player_guide_es_la.html" hreflang="es-419">Español (Latinoamérica)</a><a href="player_guide_it.html" hreflang="it">Italiano</a><a href="player_guide_pl.html" hreflang="pl">Polski</a><a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a><a href="player_guide_ru.html" hreflang="ru">Русский</a><a href="player_guide_uk.html" hreflang="uk">Українська</a><a href="player_guide_ja.html" hreflang="ja">日本語</a><a href="player_guide_ko.html" hreflang="ko">한국어</a><a href="player_guide_zh_hans.html" hreflang="zh-Hans">简体中文</a><a href="player_guide_zh_hant.html" hreflang="zh-Hant">繁體中文</a><a href="player_guide_th.html" hreflang="th">ไทย</a><span>Bahasa Indonesia</span><a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a></div>
-      </div>
+  <div class="guide-main">
+    <header class="guide-head">
+      <a class="kicker" href="id/" lang="en" translate="no">Clicker Ore</a>
+      <h1>Seluruh tambang,<br>secara singkat</h1>
+      <p class="lede">Apa guna tiap sistem dan ke mana waktumu sebaiknya pergi. Tanpa angka, tanpa rumus - hanya yang perlu kamu tahu.</p>
     </header>
-
-    <section id="start">
+    <details class="guide-toc-mobile">
+      <summary>Daftar isi</summary>
+      <ol>
+      <li><a href="#start"><span class="toc-num">01</span><span>Mulai dari mana</span></a></li>
+      <li><a href="#currencies"><span class="toc-num">02</span><span>Mata Uang</span></a></li>
+      <li><a href="#damage"><span class="toc-num">03</span><span>Damage dan Kritis</span></a></li>
+      <li><a href="#equipment"><span class="toc-num">04</span><span>Beliung, Zirah, dan Pet</span></a></li>
+      <li><a href="#golems"><span class="toc-num">05</span><span>Golem</span></a></li>
+      <li><a href="#temperature"><span class="toc-num">06</span><span>Panas</span></a></li>
+      <li><a href="#workers"><span class="toc-num">07</span><span>Pekerja</span></a></li>
+      <li><a href="#enchantments"><span class="toc-num">08</span><span>Mantra</span></a></li>
+      <li><a href="#floors"><span class="toc-num">09</span><span>Lantai dan Bijih</span></a></li>
+      <li><a href="#weather"><span class="toc-num">10</span><span>Cuaca</span></a></li>
+      <li><a href="#skills"><span class="toc-num">11</span><span>Skill dan Gelar</span></a></li>
+      <li><a href="#character"><span class="toc-num">12</span><span>Karakter dan Perlengkapan</span></a></li>
+      <li><a href="#arena"><span class="toc-num">13</span><span>Arena</span></a></li>
+      <li><a href="#tasks"><span class="toc-num">14</span><span>Tugas</span></a></li>
+      <li><a href="#trade"><span class="toc-num">15</span><span>Pedagang</span></a></li>
+      <li><a href="#extras"><span class="toc-num">16</span><span>Hadiah Gratis</span></a></li>
+      <li><a href="#awakening"><span class="toc-num">17</span><span>Kebangkitan</span></a></li>
+      <li><a href="#ascension"><span class="toc-num">18</span><span>Pendakian</span></a></li>
+      <li><a href="#dungeons"><span class="toc-num">19</span><span>Bos dan Jurang</span></a></li>
+      <li><a href="#store"><span class="toc-num">20</span><span>Toko dan Pencapaian</span></a></li>
+      <li><a href="#progress"><span class="toc-num">21</span><span>Kemajuan dan Komunitas</span></a></li>
+      </ol>
+    </details>
+    <section class="guide-section" id="start">
       <div class="section-head"><span class="section-num">01</span><h2>Mulai dari mana</h2></div>
       <p class="section-dek">Game membuka sistemnya sedikit demi sedikit seiring kamu menggali lebih dalam.</p>
       <div class="strategy-track">
@@ -569,57 +149,56 @@
           Setiap sistem baru diperkenalkan dengan tutorial singkat saat pertama kali terbuka. Langkah yang menggelapkan layar punya tombol lewati.
         </div>
     </section>
-
-    <section id="currencies">
+    <section class="guide-section" id="currencies">
       <div class="section-head"><span class="section-num">02</span><h2>Mata Uang</h2></div>
       <p class="section-dek">Masing-masing menghidupi sistem yang berbeda.</p>
       <div class="currency-grid">
-        <div class="cur-card" style="--dot:var(--cur-gold)">
+        <div class="cur-card cur-gold">
           <h4><span class="dot"></span>Emas</h4>
           <p>Didapat dengan <b>memecah bijih</b>; pekerja, waktu offline, emas gratis tiap jam, tugas, balon emas, lompat waktu, dan Putaran Keberuntungan juga membawa emas.</p>
           <p>Dipakai untuk beliung, peningkatan, dan skill item.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-diamond)">
+        <div class="cur-card cur-diamond">
           <h4><span class="dot"></span>Berlian</h4>
           <p>Berasal dari <b>Toko</b>, kode promo, hadiah musim Arena, dan Putaran Keberuntungan.</p>
           <p>Dipakai untuk pet, golem, item Infinity, lompat waktu, peti, paket kunci, serangan Arena tambahan, dan penyegaran Pasar.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-essence)">
+        <div class="cur-card cur-essence">
           <h4><span class="dot"></span>Esensi</h4>
           <p>Hadiah dari <b>Kebangkitan</b>; bos, tugas, Pedagang, paket toko, dan Putaran Keberuntungan juga memberi sedikit.</p>
           <p>Dipakai untuk parameter permanen Kebangkitan.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-taskium)">
+        <div class="cur-card cur-taskium">
           <h4><span class="dot"></span>Taskium</h4>
           <p>Sedikit didapat setiap kali kamu mengklik bijih, dan Putaran Keberuntungan juga memberi sedikit.</p>
           <p>Dipakai untuk menerima dan mengacak ulang tugas.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-key)">
+        <div class="cur-card cur-key">
           <h4><span class="dot"></span>Kunci Dungeon</h4>
           <p>Satu kunci gratis per hari di toko, selain itu dari berlian, paket toko, dan Putaran Keberuntungan.</p>
           <p>Dipakai untuk masuk pertarungan bos.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-skillstone)">
+        <div class="cur-card cur-skillstone">
           <h4><span class="dot"></span>Batu Skill</h4>
           <p>Berasal dari Pedagang, paket toko, dan Putaran Keberuntungan.</p>
           <p>Dipakai untuk memperkuat skill aktif.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-orestone)">
+        <div class="cur-card cur-orestone">
           <h4><span class="dot"></span>Batu Bijih</h4>
           <p>Jatuh dari setiap bijih yang kamu pecah, juga dari pencapaian, bos, sesi Jurang, lompat waktu, dan Putaran Keberuntungan.</p>
           <p>Dipakai untuk penukaran beserta biayanya, pembuatan mantra, dan peningkatan pekerja.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-abysskey)">
+        <div class="cur-card cur-abysskey">
           <h4><span class="dot"></span>Kunci Jurang</h4>
           <p>Satu kunci gratis per hari di toko, selain itu dari berlian dan paket toko.</p>
           <p>Dipakai untuk masuk sesi Jurang.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-pureessence)">
+        <div class="cur-card cur-pureessence">
           <h4><span class="dot"></span>Esensi Murni</h4>
           <p>Hadiah dari <b>Pendakian</b>; tidak datang dari tempat lain.</p>
           <p>Hanya dipakai untuk parameter Pendakian.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-elementium)">
+        <div class="cur-card cur-elementium">
           <h4><span class="dot"></span>Elementium</h4>
           <p>Dibuat di Pedagang dari elemen yang kamu kumpulkan atau dari Batu Bijih; menjual perlengkapan di Pandai Besi juga menghasilkannya.</p>
           <p>Dipakai untuk stat Karakter dan Kristal serta item di Pasar.</p>
@@ -630,8 +209,7 @@
           Berlian, kunci dungeon, dan Kunci Jurang disimpan di server; kamu harus online untuk memakainya.
         </div>
     </section>
-
-    <section id="damage">
+    <section class="guide-section" id="damage">
       <div class="section-head"><span class="section-num">03</span><h2>Damage dan Kritis</h2></div>
       <p class="section-dek">Dua sumber damage terpisah dan kritis yang melipatgandakannya.</p>
       <ul>
@@ -643,8 +221,7 @@
           <li>Golem, berkah, dan Bonus Harian menambahkan penguatannya sendiri di atas semua itu. Panel Status Efek menampilkan setiap efek yang aktif beserta sumbernya.</li>
         </ul>
     </section>
-
-    <section id="equipment">
+    <section class="guide-section" id="equipment">
       <div class="section-head"><span class="section-num">04</span><h2>Beliung, Zirah, dan Pet</h2></div>
       <p class="section-dek">Fondasi damage dan ketahananmu.</p>
       <ul>
@@ -663,8 +240,7 @@
           Kebangkitan mengunci beliung lagi dan mereset peningkatan zirah dan pet serta penguasaan beliung. Pet-nya sendiri tetap milikmu.
         </div>
     </section>
-
-    <section id="golems">
+    <section class="guide-section" id="golems">
       <div class="section-head"><span class="section-num">05</span><h2>Golem</h2></div>
       <p class="section-dek">Teman batu yang hanya membuatmu lebih kuat.</p>
       <ul>
@@ -674,8 +250,7 @@
           <li>Golem tidak pernah direset - tidak oleh Kebangkitan, tidak juga oleh Pendakian.</li>
         </ul>
     </section>
-
-    <section id="temperature">
+    <section class="guide-section" id="temperature">
       <div class="section-head"><span class="section-num">06</span><h2>Panas</h2></div>
       <p class="section-dek">Semakin dalam semakin panas, dan panas diam-diam memangkas damage-mu.</p>
       <p>Jika ketahanan panasmu tidak mengejar suhu lantai, damage-mu mulai meleleh. Di panel zirah ada sakelar pembelian otomatis untuk ketahanan. Panas hanya ada di tambang utama, dan beberapa peristiwa cuaca mengubahnya untuk sementara.</p>
@@ -684,8 +259,7 @@
           Tembok tempat bijih tiba-tiba tidak mau pecah biasanya adalah panas. Lihat meteran panas sebelum menghabiskan emas di tempat lain.
         </div>
     </section>
-
-    <section id="workers">
+    <section class="guide-section" id="workers">
       <div class="section-head"><span class="section-num">07</span><h2>Pekerja</h2></div>
       <p class="section-dek">Pembantu yang menggali untukmu selama game terbuka.</p>
       <ul>
@@ -698,8 +272,7 @@
           Pekerja hanya menghasilkan saat game terbuka. Kebangkitan menyimpan level mereka tetapi menghapus pendapatan yang belum diambil.
         </div>
     </section>
-
-    <section id="enchantments">
+    <section class="guide-section" id="enchantments">
       <div class="section-head"><span class="section-num">08</span><h2>Mantra</h2></div>
       <p class="section-dek">Buat mantra dari hasil galianmu dan pasang di beliung, zirah, dan pet.</p>
       <ul>
@@ -713,8 +286,7 @@
           Kebangkitan tidak pernah menghapus mantra; yang ada di item yang terkunci lagi kembali ke Inventaris.
         </div>
     </section>
-
-    <section id="floors">
+    <section class="guide-section" id="floors">
       <div class="section-head"><span class="section-num">09</span><h2>Lantai dan Bijih</h2></div>
       <p class="section-dek">Setiap lantai sedikit lebih sulit dan sedikit lebih menguntungkan dari sebelumnya.</p>
       <ul>
@@ -731,14 +303,12 @@
           Debu dan serpihan paling sering jatuh di dekat lantai terdalam yang pernah kamu capai; berdiam jauh di bawahnya menurunkan peluangnya secara nyata.
         </div>
     </section>
-
-    <section id="weather">
+    <section class="guide-section" id="weather">
       <div class="section-head"><span class="section-num">10</span><h2>Cuaca</h2></div>
       <p class="section-dek">Tambang punya suasana hatinya sendiri.</p>
       <p>Seiring kamu menggali lebih dalam, peristiwa cuaca terbuka di tambang utama. Masing-masing berlangsung beberapa saat dan membawa efek sampingnya sendiri; beberapa juga mengubah suhu lantai. Peristiwa tidak pernah tumpang tindih, dan selalu ada jeda tenang di antara dua peristiwa.</p>
     </section>
-
-    <section id="skills">
+    <section class="guide-section" id="skills">
       <div class="section-head"><span class="section-num">11</span><h2>Skill dan Gelar</h2></div>
       <p class="section-dek">Penguatan berjangka dan bonus yang datang sendiri saat kamu menggali.</p>
       <ul>
@@ -750,8 +320,7 @@
           Muatan Berlebih dulu, lalu skill yang ingin kamu perbesar - misalnya Gila Emas. Setelah itu Pembalik Waktu memperpendek waktu tunggu skill terakhirmu.
         </div>
     </section>
-
-    <section id="character">
+    <section class="guide-section" id="character">
       <div class="section-head"><span class="section-num">12</span><h2>Karakter dan Perlengkapan</h2></div>
       <p class="section-dek">Jalur kemajuan kedua, dibangun untuk Arena.</p>
       <ul>
@@ -766,8 +335,7 @@
           Karakter, perlengkapan, dan rating Arena-mu bertahan melewati Kebangkitan maupun Pendakian.
         </div>
     </section>
-
-    <section id="arena">
+    <section class="guide-section" id="arena">
       <div class="section-head"><span class="section-num">13</span><h2>Arena</h2></div>
       <p class="section-dek">Serang kristal pemain lain dan naiki peringkat musim.</p>
       <ul>
@@ -779,8 +347,7 @@
           <li>Musim berlangsung sebulan. Di akhir musim rating direset, pemain teratas mendapat berlian, tiga teratas memenangkan medali permanen, dan pemenangnya mendapat gelar juara musim.</li>
         </ul>
     </section>
-
-    <section id="tasks">
+    <section class="guide-section" id="tasks">
       <div class="section-head"><span class="section-num">14</span><h2>Tugas</h2></div>
       <p class="section-dek">Jalur sampingan yang mengubah klikmu jadi pendapatan kedua.</p>
       <ul>
@@ -788,14 +355,12 @@
           <li><strong>Misi Harian</strong> diperbarui setiap hari dan memberi penguatan singkat saat kamu menyelesaikannya. Jangan lupa mengambil hadiahnya di panel.</li>
         </ul>
     </section>
-
-    <section id="trade">
+    <section class="guide-section" id="trade">
       <div class="section-head"><span class="section-num">15</span><h2>Pedagang</h2></div>
       <p class="section-dek">Tempat sumber daya berlebih berubah jadi sesuatu yang berguna.</p>
       <p>Kamu bisa mengubah Batu Bijih menjadi Esensi, Batu Skill, atau Elementium, mengubah elemen yang kamu kumpulkan menjadi Elementium, menukar material mantra dan Batu Penguat naik satu tingkat, dan membongkar mantra yang tidak kamu inginkan. Biaya konversi dibayar dengan Batu Bijih. Penukaran Batu Skill adalah cara memperkuat skill tanpa membeli apa pun di toko.</p>
     </section>
-
-    <section id="extras">
+    <section class="guide-section" id="extras">
       <div class="section-head"><span class="section-num">16</span><h2>Hadiah Gratis</h2></div>
       <p class="section-dek">Sumber daya yang hanya minta kamu mampir.</p>
       <ul>
@@ -810,8 +375,7 @@
           <li><strong>Kode Promo</strong> - kode yang kami bagikan di pengumuman bisa ditukar dari menu Pengaturan.</li>
         </ul>
     </section>
-
-    <section id="awakening">
+    <section class="guide-section" id="awakening">
       <div class="section-head"><span class="section-num">17</span><h2>Kebangkitan</h2></div>
       <p class="section-dek">Ubah kemajuan sesi ini menjadi kekuatan permanen.</p>
       <ul>
@@ -831,8 +395,7 @@
           Mendapat beberapa lantai lagi sebelum Kebangkitan biasanya lebih berharga daripada langsung melakukan Kebangkitan berikutnya.
         </div>
     </section>
-
-    <section id="ascension">
+    <section class="guide-section" id="ascension">
       <div class="section-head"><span class="section-num">18</span><h2>Pendakian</h2></div>
       <p class="section-dek">Lapisan kedua yang bertumpu di atas Kebangkitan.</p>
       <ul>
@@ -847,8 +410,7 @@
           Pendakian mempercepat bukan satu sesi, melainkan seluruh siklus. Ia sepadan begitu parameter Esensi jadi mahal dan Kebangkitan berikutnya hanya menambah sedikit.
         </div>
     </section>
-
-    <section id="dungeons">
+    <section class="guide-section" id="dungeons">
       <div class="section-head"><span class="section-num">19</span><h2>Bos dan Jurang</h2></div>
       <p class="section-dek">Dua tantangan berwaktu di luar tambang utama.</p>
       <ul>
@@ -864,8 +426,7 @@
           Jika waktu habis sebelum bos tumbang, kamu tidak mendapat hadiah dan kunci yang dipakai tidak kembali.
         </div>
     </section>
-
-    <section id="store">
+    <section class="guide-section" id="store">
       <div class="section-head"><span class="section-num">20</span><h2>Toko dan Pencapaian</h2></div>
       <p class="section-dek">Berlian, kunci, paket, premium, lompat waktu, peti, golem, dan item Infinity permanen.</p>
       <ul>
@@ -879,8 +440,7 @@
           <li><strong>Pencapaian</strong> memberi hadiah yang harus kamu ambil sendiri.</li>
         </ul>
     </section>
-
-    <section id="progress">
+    <section class="guide-section" id="progress">
       <div class="section-head"><span class="section-num">21</span><h2>Kemajuan dan Komunitas</h2></div>
       <p class="section-dek">Tempat kamu memantau sesimu, bagaimana kemajuanmu dijaga, dan bagaimana kamu membagikannya.</p>
       <ul>
@@ -893,10 +453,15 @@
           <li>Di komputer yang lebih lemah, mematikan <strong>Gunakan bayangan</strong> di pengaturan meningkatkan performa.</li>
         </ul>
     </section>
-
-    <footer class="doc-footer">Game berubah seiring pembaruan; panduan ini memberi gambaran umum. Harga barang yang dijual dengan uang asli ditampilkan Steam dalam mata uangmu sendiri.</footer>
-  </main>
+    <p class="guide-note">Game berubah seiring pembaruan; panduan ini memberi gambaran umum. Harga barang yang dijual dengan uang asli ditampilkan Steam dalam mata uangmu sendiri.</p>
+  </div>
 </div>
-
+</main>
+<div class="wrap">
+  <footer class="site">
+    <span>© 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> · <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html" hreflang="en">Kebijakan Privasi</a> · <a href="terms-of-service.html" hreflang="en">Ketentuan Layanan</a></span>
+  </footer>
+</div>
 </body>
 </html>

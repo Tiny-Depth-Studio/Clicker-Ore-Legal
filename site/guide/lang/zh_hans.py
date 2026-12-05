@@ -1,13 +1,8 @@
 LANG = {
     "code": "zh_hans",
-    "name": "简体中文",
-    "html_lang": "zh-Hans",
     "locale": {"group": ",", "decimal": ".", "percent": "{0}%"},
     "title": "Clicker Ore Game - 玩家指南",
     "description": "矿井是怎么运作的：十字镐、宠物、魔像、工人、附魔、技能、角色与装备、竞技场、觉醒、升华、首领、深渊和商店，简明扼要。",
-    "brand": "Clicker Ore Game",
-    "brand_sub": "玩家指南",
-    "eyebrow": "玩家指南 - {date}",
     "headline": "整座矿井，<br>一文讲完",
     "subtitle": "每个系统有什么用，时间该花在哪里。没有数字和公式，只讲你需要知道的。",
     "footer": "游戏会随更新变化；本指南提供整体概览。以真实货币出售的商品，价格由 Steam 以你所在地区的货币显示。",

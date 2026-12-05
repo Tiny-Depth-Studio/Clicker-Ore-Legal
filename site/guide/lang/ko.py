@@ -1,13 +1,8 @@
 LANG = {
     "code": "ko",
-    "name": "한국어",
-    "html_lang": "ko",
     "locale": {"group": ",", "decimal": ".", "percent": "{0}%"},
     "title": "Clicker Ore Game - 플레이어 가이드",
     "description": "광산이 돌아가는 방식: 곡괭이, 펫, 골렘, 작업자, 인챈트, 스킬, 캐릭터와 장비, 아레나, 각성, 승화, 보스, 심연, 상점을 짧게 정리했습니다.",
-    "brand": "Clicker Ore Game",
-    "brand_sub": "플레이어 가이드",
-    "eyebrow": "플레이어 가이드 - {date}",
     "headline": "광산 전체를,<br>짧게",
     "subtitle": "어떤 시스템이 무엇을 하고 시간을 어디에 써야 하는지. 숫자도 공식도 없이 꼭 알아야 할 것만 담았습니다.",
     "footer": "게임은 업데이트로 달라집니다. 이 가이드는 전체 흐름을 보여 줍니다. 실제 결제 상품의 가격은 Steam이 여러분의 통화로 표시합니다.",

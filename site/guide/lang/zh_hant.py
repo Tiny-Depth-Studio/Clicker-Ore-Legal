@@ -1,13 +1,8 @@
 LANG = {
     "code": "zh_hant",
-    "name": "繁體中文",
-    "html_lang": "zh-Hant",
     "locale": {"group": ",", "decimal": ".", "percent": "{0}%"},
     "title": "Clicker Ore Game - 玩家指南",
     "description": "礦坑是怎麼運作的：十字鎬、寵物、魔像、工人、附魔、技能、角色與裝備、競技場、覺醒、昇華、首領、深淵和商店，簡明扼要。",
-    "brand": "Clicker Ore Game",
-    "brand_sub": "玩家指南",
-    "eyebrow": "玩家指南 - {date}",
     "headline": "整座礦坑，<br>一文講完",
     "subtitle": "每個系統有什麼用，時間該花在哪裡。沒有數字和公式，只講你需要知道的。",
     "footer": "遊戲會隨更新變化；本指南提供整體概覽。以真實貨幣販售的商品，價格由 Steam 以你所在地區的貨幣顯示。",

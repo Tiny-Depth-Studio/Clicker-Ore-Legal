@@ -1,13 +1,8 @@
 LANG = {
     "code": "it",
-    "name": "Italiano",
-    "html_lang": "it",
     "locale": {"group": ".", "decimal": ",", "percent": "{0}%"},
     "title": "Clicker Ore Game - Guida del giocatore",
     "description": "Come funziona la miniera: picconi, compagni, golem, lavoratori, incantesimi, abilità, personaggio ed equipaggiamento, Arena, Risveglio, Ascensione, boss, Abisso e negozio - in breve.",
-    "brand": "Clicker Ore Game",
-    "brand_sub": "Guida del giocatore",
-    "eyebrow": "Guida del giocatore - {date}",
     "headline": "Tutta la miniera,<br>in breve",
     "subtitle": "A cosa serve ogni sistema e dove conviene spendere il tuo tempo. Niente numeri né formule: solo quello che ti serve sapere.",
     "footer": "Il gioco cambia con gli aggiornamenti; questa guida è una panoramica. I prezzi degli oggetti venduti con denaro reale li mostra Steam nella tua valuta.",

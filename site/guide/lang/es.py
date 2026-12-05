@@ -1,13 +1,8 @@
 LANG = {
     "code": "es",
-    "name": "Español",
-    "html_lang": "es",
     "locale": {"group": ".", "decimal": ",", "percent": "{0} %"},
     "title": "Clicker Ore Game - Guía del jugador",
     "description": "Cómo funciona la mina: picos, mascotas, gólems, trabajadores, encantamientos, habilidades, el personaje y el equipo, la Arena, Despertar, Ascensión, jefes, el Abismo y la tienda - en breve.",
-    "brand": "Clicker Ore Game",
-    "brand_sub": "Guía del jugador",
-    "eyebrow": "Guía del jugador - {date}",
     "headline": "Toda la mina,<br>en breve",
     "subtitle": "Para qué sirve cada sistema y dónde merece la pena invertir tu tiempo. Sin números ni fórmulas: solo lo que necesitas saber.",
     "footer": "El juego cambia con las actualizaciones; esta guía es una visión general. Los precios de los artículos de dinero real los muestra Steam en tu propia moneda.",

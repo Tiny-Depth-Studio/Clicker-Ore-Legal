@@ -1,0 +1,1594 @@
+{
+ "clicker-ore": {
+  "en": {
+   "short": "Grab your pickaxe, descend into the depths, and become the master of wealth! 45 pickaxes, 270 skills, bosses, the Abyss, the Arena, weather events and blessings. Your mine keeps working even while you're away.",
+   "features": [
+    {
+     "title": "45 Pickaxes, 270 Skills",
+     "text": "Every pickaxe has its own skill line and mastery"
+    },
+    {
+     "title": "8 Active Skills",
+     "text": "Branch them in the Skill Tree, build your own style"
+    },
+    {
+     "title": "Weak Spot",
+     "text": "Hit the glowing spot, multiply your damage"
+    },
+    {
+     "title": "Weather Events",
+     "text": "Four weather events that unlock in the depths and bring timed effects"
+    },
+    {
+     "title": "Awakening, Ascension and Blessings",
+     "text": "Two prestige layers, choices that change every run"
+    },
+    {
+     "title": "10 Bosses",
+     "text": "Enter with a Dungeon Key, win before time runs out"
+    },
+    {
+     "title": "The Abyss",
+     "text": "A timed chain of stones, rewards that grow as you go deeper"
+    },
+    {
+     "title": "Arena",
+     "text": "Fight other players, monthly seasons"
+    },
+    {
+     "title": "Golems",
+     "text": "Hatch them from Golem Eggs; every golem you own stands in the mine and powers you up with its skills"
+    },
+    {
+     "title": "Nightmare Tiers",
+     "text": "Beat a boss to open its endless Nightmare tiers, with a stronger boss and bigger rewards each time"
+    },
+    {
+     "title": "Contracts",
+     "text": "Make your next run harder on purpose and earn more Essence and Pure Essence"
+    },
+    {
+     "title": "Wall Inscriptions",
+     "text": "Riddles on the cave wall point to a floor where a gold crystal waits"
+    }
+   ]
+  },
+  "tr": {
+   "short": "Kazmanı kap, derinlere in, servetin efendisi ol! 45 kazma, 270 beceri, bosslar, Uçurum, Arena, hava olayları ve kutsamalar. Sen yokken bile madenin çalışır.",
+   "features": [
+    {
+     "title": "45 Kazma, 270 Beceri",
+     "text": "Her kazmanın kendi beceri dizisi ve ustalığı var"
+    },
+    {
+     "title": "8 Aktif Beceri",
+     "text": "Beceri Ağacında dallandır, kendi tarzını kur"
+    },
+    {
+     "title": "Zayıf Nokta",
+     "text": "Parlak noktayı vur, hasarını katla"
+    },
+    {
+     "title": "Hava Olayları",
+     "text": "Derinlerde açılan, süreli etkiler getiren dört hava olayı"
+    },
+    {
+     "title": "Uyanış, Yükseliş ve Kutsamalar",
+     "text": "İki prestij katmanı, her koşuyu değiştiren seçimler"
+    },
+    {
+     "title": "10 Boss",
+     "text": "Zindan anahtarıyla gir, süre dolmadan yen"
+    },
+    {
+     "title": "Uçurum",
+     "text": "Süreli taş zinciri, derinleştikçe büyüyen ödüller"
+    },
+    {
+     "title": "Arena",
+     "text": "Oyunculara karşı dövüş, aylık sezonlar"
+    },
+    {
+     "title": "Golemler",
+     "text": "Golem Yumurtası'ndan çıkar; sahip olduğun her golem madende yanında durur ve yetenekleriyle seni güçlendirir"
+    },
+    {
+     "title": "Kâbus Kademeleri",
+     "text": "Bir boss'u yen, sonsuz Kâbus kademeleri açılsın; her kademede boss güçlenir, ödül büyür"
+    },
+    {
+     "title": "Kontratlar",
+     "text": "Sonraki turu bilerek zorlaştır, daha fazla Öz ve Saf Öz kazan"
+    },
+    {
+     "title": "Duvar Yazıtları",
+     "text": "Mağara duvarındaki bilmeceler seni bir altın kristalinin beklediği kata götürür"
+    }
+   ]
+  },
+  "fr": {
+   "short": "Prends ta pioche, descends dans les profondeurs et deviens le maître de la fortune ! 45 pioches, 270 compétences, des boss, l'Abîme, l'Arène, des événements météo et des bénédictions. Ta mine continue de travailler même en ton absence.",
+   "features": [
+    {
+     "title": "45 pioches, 270 compétences",
+     "text": "Chaque pioche a sa propre série de compétences et sa maîtrise"
+    },
+    {
+     "title": "8 compétences actives",
+     "text": "Fais-les évoluer dans l'Arbre de compétences, construis ton style"
+    },
+    {
+     "title": "Point faible",
+     "text": "Frappe le point lumineux, multiplie tes dégâts"
+    },
+    {
+     "title": "Événements météo",
+     "text": "Quatre événements qui se débloquent dans les profondeurs et apportent des effets temporaires"
+    },
+    {
+     "title": "Éveil, Ascension et bénédictions",
+     "text": "Deux couches de prestige, des choix qui changent chaque partie"
+    },
+    {
+     "title": "10 boss",
+     "text": "Entre avec une clé de donjon, gagne avant la fin du temps"
+    },
+    {
+     "title": "L'Abîme",
+     "text": "Une chaîne de pierres chronométrée, des récompenses qui grandissent avec la profondeur"
+    },
+    {
+     "title": "Arène",
+     "text": "Affronte d'autres joueurs, saisons mensuelles"
+    },
+    {
+     "title": "Golems",
+     "text": "Ils éclosent des Œufs de golem ; chaque golem possédé se tient dans la mine et vous renforce avec ses compétences"
+    },
+    {
+     "title": "Paliers de Cauchemar",
+     "text": "Battez un boss pour ouvrir ses paliers de Cauchemar infinis, avec un boss plus fort et de plus grosses récompenses"
+    },
+    {
+     "title": "Contrats",
+     "text": "Rendez volontairement la partie suivante plus dure et gagnez plus d'Essence et d'Essence pure"
+    },
+    {
+     "title": "Inscriptions murales",
+     "text": "Des énigmes sur la paroi de la grotte mènent à un étage où attend un cristal d'or"
+    }
+   ]
+  },
+  "it": {
+   "short": "Prendi il piccone, scendi nelle profondità e diventa il signore della ricchezza! 45 picconi, 270 abilità, boss, l'Abisso, l'Arena, eventi meteo e benedizioni. La tua miniera lavora anche quando non ci sei.",
+   "features": [
+    {
+     "title": "45 picconi, 270 abilità",
+     "text": "Ogni piccone ha la sua serie di abilità e la sua maestria"
+    },
+    {
+     "title": "8 abilità attive",
+     "text": "Ramificale nell'Albero delle abilità, crea il tuo stile"
+    },
+    {
+     "title": "Punto debole",
+     "text": "Colpisci il punto luminoso, moltiplica i danni"
+    },
+    {
+     "title": "Eventi meteo",
+     "text": "Quattro eventi che si sbloccano in profondità e portano effetti a tempo"
+    },
+    {
+     "title": "Risveglio, Ascensione e benedizioni",
+     "text": "Due livelli di prestigio, scelte che cambiano ogni partita"
+    },
+    {
+     "title": "10 boss",
+     "text": "Entra con una chiave del dungeon, vinci prima che scada il tempo"
+    },
+    {
+     "title": "L'Abisso",
+     "text": "Una catena di pietre a tempo, ricompense che crescono con la profondità"
+    },
+    {
+     "title": "Arena",
+     "text": "Combatti contro altri giocatori, stagioni mensili"
+    },
+    {
+     "title": "Golem",
+     "text": "Nascono dalle Uova di golem; ogni golem che possiedi sta nella miniera e ti potenzia con le sue abilità"
+    },
+    {
+     "title": "Livelli Incubo",
+     "text": "Sconfiggi un boss per aprire i suoi livelli Incubo infiniti, con un boss più forte e ricompense più grandi"
+    },
+    {
+     "title": "Contratti",
+     "text": "Rendi apposta più difficile la partita successiva e guadagna più Essenza ed Essenza pura"
+    },
+    {
+     "title": "Iscrizioni sui muri",
+     "text": "Gli enigmi sulla parete della grotta indicano un piano dove ti aspetta un cristallo d'oro"
+    }
+   ]
+  },
+  "de": {
+   "short": "Schnapp dir deine Spitzhacke, steig in die Tiefe hinab und werde zum Herrn des Reichtums! 45 Spitzhacken, 270 Fertigkeiten, Bosse, der Abgrund, die Arena, Wetterereignisse und Segen. Deine Mine arbeitet sogar, wenn du nicht da bist.",
+   "features": [
+    {
+     "title": "45 Spitzhacken, 270 Fertigkeiten",
+     "text": "Jede Spitzhacke hat ihre eigene Fertigkeitenreihe und Meisterschaft"
+    },
+    {
+     "title": "8 aktive Fertigkeiten",
+     "text": "Verzweige sie im Fertigkeitsbaum, finde deinen eigenen Stil"
+    },
+    {
+     "title": "Schwachstelle",
+     "text": "Triff den leuchtenden Punkt, vervielfache deinen Schaden"
+    },
+    {
+     "title": "Wetterereignisse",
+     "text": "Vier Wetterereignisse, die sich in der Tiefe freischalten und zeitlich begrenzte Effekte bringen"
+    },
+    {
+     "title": "Erwachen, Aufstieg und Segen",
+     "text": "Zwei Prestige-Stufen, Entscheidungen, die jeden Durchlauf verändern"
+    },
+    {
+     "title": "10 Bosse",
+     "text": "Mit dem Verliesschlüssel hinein, gewinnen, bevor die Zeit abläuft"
+    },
+    {
+     "title": "Der Abgrund",
+     "text": "Eine zeitlich begrenzte Steinkette, Belohnungen, die mit der Tiefe wachsen"
+    },
+    {
+     "title": "Arena",
+     "text": "Kämpfe gegen andere Spieler, monatliche Saisons"
+    },
+    {
+     "title": "Golems",
+     "text": "Schlüpfen aus Golem-Eiern; jeder Golem steht im Bergwerk an deiner Seite und stärkt dich mit seinen Fähigkeiten"
+    },
+    {
+     "title": "Albtraum-Stufen",
+     "text": "Besiege einen Boss und öffne seine endlosen Albtraum-Stufen, mit stärkerem Boss und größeren Belohnungen"
+    },
+    {
+     "title": "Verträge",
+     "text": "Mach den nächsten Durchlauf absichtlich schwerer und verdiene mehr Essenz und reine Essenz"
+    },
+    {
+     "title": "Wandinschriften",
+     "text": "Rätsel an der Höhlenwand führen zu einer Etage, auf der ein Goldkristall wartet"
+    }
+   ]
+  },
+  "es": {
+   "short": "¡Coge tu pico, desciende a las profundidades y conviértete en el amo de la riqueza! 45 picos, 270 habilidades, jefes, el Abismo, la Arena, eventos de clima y bendiciones. Tu mina sigue trabajando incluso cuando no estás.",
+   "features": [
+    {
+     "title": "45 picos, 270 habilidades",
+     "text": "Cada pico tiene su propia línea de habilidades y su maestría"
+    },
+    {
+     "title": "8 habilidades activas",
+     "text": "Ramifícalas en el Árbol de habilidades, crea tu propio estilo"
+    },
+    {
+     "title": "Punto débil",
+     "text": "Golpea el punto brillante, multiplica tu daño"
+    },
+    {
+     "title": "Eventos de clima",
+     "text": "Cuatro eventos que se desbloquean en las profundidades y traen efectos temporales"
+    },
+    {
+     "title": "Despertar, Ascensión y bendiciones",
+     "text": "Dos capas de prestigio, decisiones que cambian cada partida"
+    },
+    {
+     "title": "10 jefes",
+     "text": "Entra con una llave de mazmorra, gana antes de que se acabe el tiempo"
+    },
+    {
+     "title": "El Abismo",
+     "text": "Una cadena de piedras contrarreloj, recompensas que crecen con la profundidad"
+    },
+    {
+     "title": "Arena",
+     "text": "Lucha contra otros jugadores, temporadas mensuales"
+    },
+    {
+     "title": "Gólems",
+     "text": "Salen de Huevos de gólem; cada gólem que tienes se queda en la mina y te potencia con sus habilidades"
+    },
+    {
+     "title": "Niveles de Pesadilla",
+     "text": "Vence a un jefe para abrir sus niveles de Pesadilla infinitos, con un jefe más fuerte y mejores recompensas"
+    },
+    {
+     "title": "Contratos",
+     "text": "Haz a propósito más difícil la siguiente partida y gana más Esencia y Esencia pura"
+    },
+    {
+     "title": "Inscripciones en la pared",
+     "text": "Los acertijos de la pared de la cueva llevan a un piso donde espera un cristal de oro"
+    }
+   ]
+  },
+  "es_la": {
+   "short": "¡Toma tu pico, desciende a las profundidades y conviértete en el amo de la riqueza! 45 picos, 270 habilidades, jefes, el Abismo, la Arena, eventos de clima y bendiciones. Tu mina sigue trabajando incluso cuando no estás.",
+   "features": [
+    {
+     "title": "45 picos, 270 habilidades",
+     "text": "Cada pico tiene su propia línea de habilidades y su maestría"
+    },
+    {
+     "title": "8 habilidades activas",
+     "text": "Ramifícalas en el Árbol de habilidades, crea tu propio estilo"
+    },
+    {
+     "title": "Punto débil",
+     "text": "Golpea el punto brillante, multiplica tu daño"
+    },
+    {
+     "title": "Eventos de clima",
+     "text": "Cuatro eventos que se desbloquean en las profundidades y traen efectos temporales"
+    },
+    {
+     "title": "Despertar, Ascensión y bendiciones",
+     "text": "Dos capas de prestigio, decisiones que cambian cada partida"
+    },
+    {
+     "title": "10 jefes",
+     "text": "Entra con una llave de mazmorra, gana antes de que se acabe el tiempo"
+    },
+    {
+     "title": "El Abismo",
+     "text": "Una cadena de piedras contra reloj, recompensas que crecen con la profundidad"
+    },
+    {
+     "title": "Arena",
+     "text": "Pelea contra otros jugadores, temporadas mensuales"
+    },
+    {
+     "title": "Gólems",
+     "text": "Salen de Huevos de gólem; cada gólem que tienes se queda en la mina y te potencia con sus habilidades"
+    },
+    {
+     "title": "Niveles de Pesadilla",
+     "text": "Vence a un jefe para abrir sus niveles de Pesadilla infinitos, con un jefe más fuerte y mejores recompensas"
+    },
+    {
+     "title": "Contratos",
+     "text": "Haz a propósito más difícil la siguiente partida y gana más Esencia y Esencia pura"
+    },
+    {
+     "title": "Inscripciones en la pared",
+     "text": "Los acertijos de la pared de la cueva llevan a un piso donde espera un cristal de oro"
+    }
+   ]
+  },
+  "pt": {
+   "short": "Pega na tua picareta, desce às profundezas e torna-te o mestre da riqueza! 45 picaretas, 270 habilidades, chefes, o Abismo, a Arena, eventos de clima e bênçãos. A tua mina continua a trabalhar mesmo quando não estás.",
+   "features": [
+    {
+     "title": "45 picaretas, 270 habilidades",
+     "text": "Cada picareta tem a sua própria linha de habilidades e mestria"
+    },
+    {
+     "title": "8 habilidades ativas",
+     "text": "Ramifica-as na Árvore de habilidades, cria o teu estilo"
+    },
+    {
+     "title": "Ponto fraco",
+     "text": "Acerta no ponto brilhante, multiplica o teu dano"
+    },
+    {
+     "title": "Eventos de clima",
+     "text": "Quatro eventos que se desbloqueiam nas profundezas e trazem efeitos temporários"
+    },
+    {
+     "title": "Despertar, Ascensão e bênçãos",
+     "text": "Duas camadas de prestígio, escolhas que mudam cada partida"
+    },
+    {
+     "title": "10 chefes",
+     "text": "Entra com uma chave de masmorra, vence antes de o tempo acabar"
+    },
+    {
+     "title": "O Abismo",
+     "text": "Uma cadeia de pedras contra o relógio, recompensas que crescem com a profundidade"
+    },
+    {
+     "title": "Arena",
+     "text": "Luta contra outros jogadores, temporadas mensais"
+    },
+    {
+     "title": "Golens",
+     "text": "Nascem de Ovos de golem; cada golem que tens fica na mina e reforça-te com as suas habilidades"
+    },
+    {
+     "title": "Níveis de Pesadelo",
+     "text": "Derrota um chefe para abrir os seus níveis de Pesadelo infinitos, com chefe mais forte e recompensas maiores"
+    },
+    {
+     "title": "Contratos",
+     "text": "Torna de propósito a partida seguinte mais difícil e ganha mais Essência e Essência pura"
+    },
+    {
+     "title": "Inscrições na parede",
+     "text": "Enigmas na parede da caverna levam a um piso onde espera um cristal de ouro"
+    }
+   ]
+  },
+  "pt_br": {
+   "short": "Pegue sua picareta, desça às profundezas e torne-se o mestre da riqueza! 45 picaretas, 270 habilidades, chefes, o Abismo, a Arena, eventos climáticos e bênçãos. Sua mina continua trabalhando mesmo quando você não está.",
+   "features": [
+    {
+     "title": "45 picaretas, 270 habilidades",
+     "text": "Cada picareta tem sua própria linha de habilidades e maestria"
+    },
+    {
+     "title": "8 habilidades ativas",
+     "text": "Ramifique-as na Árvore de habilidades, crie seu estilo"
+    },
+    {
+     "title": "Ponto fraco",
+     "text": "Acerte o ponto brilhante, multiplique seu dano"
+    },
+    {
+     "title": "Eventos climáticos",
+     "text": "Quatro eventos que se desbloqueiam nas profundezas e trazem efeitos temporários"
+    },
+    {
+     "title": "Despertar, Ascensão e bênçãos",
+     "text": "Duas camadas de prestígio, escolhas que mudam cada partida"
+    },
+    {
+     "title": "10 chefes",
+     "text": "Entre com uma chave de masmorra, vença antes que o tempo acabe"
+    },
+    {
+     "title": "O Abismo",
+     "text": "Uma corrente de pedras contra o relógio, recompensas que crescem com a profundidade"
+    },
+    {
+     "title": "Arena",
+     "text": "Lute contra outros jogadores, temporadas mensais"
+    },
+    {
+     "title": "Golens",
+     "text": "Nascem de Ovos de golem; cada golem que você tem fica na mina e te fortalece com suas habilidades"
+    },
+    {
+     "title": "Níveis de Pesadelo",
+     "text": "Derrote um chefe para abrir seus níveis de Pesadelo infinitos, com chefe mais forte e recompensas maiores"
+    },
+    {
+     "title": "Contratos",
+     "text": "Deixe a próxima partida mais difícil de propósito e ganhe mais Essência e Essência pura"
+    },
+    {
+     "title": "Inscrições na parede",
+     "text": "Enigmas na parede da caverna levam a um andar onde um cristal de ouro espera"
+    }
+   ]
+  },
+  "nl": {
+   "short": "Pak je houweel, daal af in de diepte en word de meester van de rijkdom! 45 houwelen, 270 vaardigheden, bazen, de Afgrond, de Arena, weersgebeurtenissen en zegeningen. Je mijn blijft werken, zelfs als je er niet bent.",
+   "features": [
+    {
+     "title": "45 houwelen, 270 vaardigheden",
+     "text": "Elk houweel heeft een eigen reeks vaardigheden en meesterschap"
+    },
+    {
+     "title": "8 actieve vaardigheden",
+     "text": "Vertak ze in de vaardighedenboom, bouw je eigen stijl"
+    },
+    {
+     "title": "Zwakke plek",
+     "text": "Raak de gloeiende plek, vermenigvuldig je schade"
+    },
+    {
+     "title": "Weersgebeurtenissen",
+     "text": "Vier gebeurtenissen die in de diepte vrijkomen en tijdelijke effecten brengen"
+    },
+    {
+     "title": "Ontwaken, Verheffing en zegeningen",
+     "text": "Twee prestige-lagen, keuzes die elke run veranderen"
+    },
+    {
+     "title": "10 bazen",
+     "text": "Ga naar binnen met een kerkersleutel, win voordat de tijd om is"
+    },
+    {
+     "title": "De Afgrond",
+     "text": "Een ketting van stenen tegen de klok, beloningen die groeien met de diepte"
+    },
+    {
+     "title": "Arena",
+     "text": "Vecht tegen andere spelers, maandelijkse seizoenen"
+    },
+    {
+     "title": "Golems",
+     "text": "Komen uit Golemeieren; elke golem die je hebt staat in de mijn en versterkt je met zijn vaardigheden"
+    },
+    {
+     "title": "Nachtmerrieniveaus",
+     "text": "Versla een baas om zijn eindeloze Nachtmerrieniveaus te openen, met een sterkere baas en grotere beloningen"
+    },
+    {
+     "title": "Contracten",
+     "text": "Maak de volgende run met opzet zwaarder en verdien meer essentie en pure essentie"
+    },
+    {
+     "title": "Muurinscripties",
+     "text": "Raadsels op de grotwand wijzen naar een verdieping waar een goudkristal wacht"
+    }
+   ]
+  },
+  "da": {
+   "short": "Grib din hakke, stig ned i dybet, og bliv rigdommens herre! 45 hakker, 270 færdigheder, bosser, Afgrunden, Arenaen, vejrbegivenheder og velsignelser. Din mine arbejder, selv når du ikke er der.",
+   "features": [
+    {
+     "title": "45 hakker, 270 færdigheder",
+     "text": "Hver hakke har sin egen række af færdigheder og sit mesterskab"
+    },
+    {
+     "title": "8 aktive færdigheder",
+     "text": "Forgren dem i færdighedstræet, byg din egen stil"
+    },
+    {
+     "title": "Svagt punkt",
+     "text": "Ram det lysende punkt, mangedobl din skade"
+    },
+    {
+     "title": "Vejrbegivenheder",
+     "text": "Fire begivenheder, der låses op i dybet og bringer tidsbegrænsede effekter"
+    },
+    {
+     "title": "Opvågnen, Opstigning og velsignelser",
+     "text": "To prestige-lag, valg der ændrer hvert løb"
+    },
+    {
+     "title": "10 bosser",
+     "text": "Gå ind med en fangekældernøgle, vind før tiden løber ud"
+    },
+    {
+     "title": "Afgrunden",
+     "text": "En kæde af sten på tid, belønninger der vokser med dybden"
+    },
+    {
+     "title": "Arena",
+     "text": "Kæmp mod andre spillere, månedlige sæsoner"
+    },
+    {
+     "title": "Golemmer",
+     "text": "Klækkes af Golem-æg; hver golem du ejer står i minen og styrker dig med sine evner"
+    },
+    {
+     "title": "Mareridtstrin",
+     "text": "Besejr en boss for at åbne dens endeløse Mareridtstrin med stærkere boss og større belønninger"
+    },
+    {
+     "title": "Kontrakter",
+     "text": "Gør næste runde sværere med vilje og tjen mere essens og ren essens"
+    },
+    {
+     "title": "Vægindskrifter",
+     "text": "Gåder på hulevæggen peger på en etage, hvor en guldkrystal venter"
+    }
+   ]
+  },
+  "no": {
+   "short": "Grip hakka, gå ned i dypet og bli rikdommens herre! 45 hakker, 270 ferdigheter, bosser, Avgrunnen, Arenaen, værhendelser og velsignelser. Gruven din jobber selv når du ikke er der.",
+   "features": [
+    {
+     "title": "45 hakker, 270 ferdigheter",
+     "text": "Hver hakke har sin egen rekke ferdigheter og sitt mesterskap"
+    },
+    {
+     "title": "8 aktive ferdigheter",
+     "text": "Forgren dem i ferdighetstreet, bygg din egen stil"
+    },
+    {
+     "title": "Svakt punkt",
+     "text": "Treff det lysende punktet, mangedobl skaden"
+    },
+    {
+     "title": "Værhendelser",
+     "text": "Fire hendelser som låses opp i dypet og gir tidsbegrensede effekter"
+    },
+    {
+     "title": "Oppvåkning, Oppstigning og velsignelser",
+     "text": "To prestisjelag, valg som endrer hver runde"
+    },
+    {
+     "title": "10 bosser",
+     "text": "Gå inn med en fangehullsnøkkel, vinn før tiden renner ut"
+    },
+    {
+     "title": "Avgrunnen",
+     "text": "En kjede av steiner på tid, belønninger som vokser med dybden"
+    },
+    {
+     "title": "Arena",
+     "text": "Kjemp mot andre spillere, månedlige sesonger"
+    },
+    {
+     "title": "Golemer",
+     "text": "Klekkes fra Golemegg; hver golem du eier står i gruven og styrker deg med evnene sine"
+    },
+    {
+     "title": "Marerittnivåer",
+     "text": "Beseire en boss for å åpne dens endeløse Marerittnivåer med sterkere boss og større belønninger"
+    },
+    {
+     "title": "Kontrakter",
+     "text": "Gjør neste runde vanskeligere med vilje og tjen mer essens og ren essens"
+    },
+    {
+     "title": "Veggskrift",
+     "text": "Gåter på huleveggen peker mot en etasje der en gullkrystall venter"
+    }
+   ]
+  },
+  "sv": {
+   "short": "Ta din hacka, gå ner i djupet och bli rikedomens herre! 45 hackor, 270 färdigheter, bossar, Avgrunden, Arenan, väderhändelser och välsignelser. Din gruva arbetar även när du inte är där.",
+   "features": [
+    {
+     "title": "45 hackor, 270 färdigheter",
+     "text": "Varje hacka har sin egen rad av färdigheter och sitt mästerskap"
+    },
+    {
+     "title": "8 aktiva färdigheter",
+     "text": "Förgrena dem i färdighetsträdet, bygg din egen stil"
+    },
+    {
+     "title": "Svag punkt",
+     "text": "Träffa den lysande punkten, mångdubbla din skada"
+    },
+    {
+     "title": "Väderhändelser",
+     "text": "Fyra händelser som låses upp i djupet och ger tidsbegränsade effekter"
+    },
+    {
+     "title": "Uppvaknande, Uppstigning och välsignelser",
+     "text": "Två prestigelager, val som förändrar varje runda"
+    },
+    {
+     "title": "10 bossar",
+     "text": "Gå in med en fängelsehålsnyckel, vinn innan tiden tar slut"
+    },
+    {
+     "title": "Avgrunden",
+     "text": "En kedja av stenar på tid, belöningar som växer med djupet"
+    },
+    {
+     "title": "Arena",
+     "text": "Slåss mot andra spelare, månatliga säsonger"
+    },
+    {
+     "title": "Golemer",
+     "text": "Kläcks ur Golemägg; varje golem du äger står i gruvan och stärker dig med sina förmågor"
+    },
+    {
+     "title": "Mardrömsnivåer",
+     "text": "Besegra en boss för att öppna dess oändliga Mardrömsnivåer med starkare boss och större belöningar"
+    },
+    {
+     "title": "Kontrakt",
+     "text": "Gör nästa runda svårare med flit och tjäna mer essens och ren essens"
+    },
+    {
+     "title": "Väggskrifter",
+     "text": "Gåtor på grottväggen pekar mot en våning där en guldkristall väntar"
+    }
+   ]
+  },
+  "fi": {
+   "short": "Tartu hakkuun, laskeudu syvyyksiin ja ryhdy rikkauksien herraksi! 45 hakkua, 270 taitoa, pomoja, Syvyys, Areena, sääilmiöitä ja siunauksia. Kaivoksesi tekee töitä silloinkin, kun et ole paikalla.",
+   "features": [
+    {
+     "title": "45 hakkua, 270 taitoa",
+     "text": "Jokaisella hakulla on oma taitosarjansa ja mestaruutensa"
+    },
+    {
+     "title": "8 aktiivista taitoa",
+     "text": "Haarauta ne taitopuussa, rakenna oma tyylisi"
+    },
+    {
+     "title": "Heikko kohta",
+     "text": "Osu hehkuvaan pisteeseen, moninkertaista vahinkosi"
+    },
+    {
+     "title": "Sääilmiöt",
+     "text": "Neljä syvyyksissä avautuvaa ilmiötä, jotka tuovat määräaikaisia vaikutuksia"
+    },
+    {
+     "title": "Herääminen, Kohoaminen ja siunaukset",
+     "text": "Kaksi prestiisitasoa ja valintoja, jotka muuttavat jokaisen kierroksen"
+    },
+    {
+     "title": "10 pomoa",
+     "text": "Astu sisään tyrmän avaimella, voita ennen kuin aika loppuu"
+    },
+    {
+     "title": "Syvyys",
+     "text": "Aikaa vastaan kulkeva kiviketju, syvyyden mukana kasvavat palkinnot"
+    },
+    {
+     "title": "Areena",
+     "text": "Taistele muita pelaajia vastaan, kuukausittaiset kaudet"
+    },
+    {
+     "title": "Golemit",
+     "text": "Kuoriutuvat Golemmunista; jokainen omistamasi golem seisoo kaivoksessa ja vahvistaa sinua taidoillaan"
+    },
+    {
+     "title": "Painajaistasot",
+     "text": "Voita pomo avataksesi sen loputtomat Painajaistasot: vahvempi pomo ja isommat palkinnot"
+    },
+    {
+     "title": "Sopimukset",
+     "text": "Tee seuraavasta kierroksesta tahallaan vaikeampi ja ansaitse enemmän essenssiä ja puhdasta essenssiä"
+    },
+    {
+     "title": "Seinäkirjoitukset",
+     "text": "Luolan seinän arvoitukset vievät kerrokseen, jossa kultakristalli odottaa"
+    }
+   ]
+  },
+  "pl": {
+   "short": "Chwyć kilof, zejdź w głąb i zostań panem bogactwa! 45 kilofów, 270 umiejętności, bossowie, Otchłań, Arena, zjawiska pogodowe i błogosławieństwa. Twoja kopalnia pracuje nawet wtedy, gdy cię nie ma.",
+   "features": [
+    {
+     "title": "45 kilofów, 270 umiejętności",
+     "text": "Każdy kilof ma własną linię umiejętności i mistrzostwo"
+    },
+    {
+     "title": "8 aktywnych umiejętności",
+     "text": "Rozwijaj je w Drzewku umiejętności, stwórz swój styl"
+    },
+    {
+     "title": "Słaby punkt",
+     "text": "Traf w świecący punkt, pomnóż obrażenia"
+    },
+    {
+     "title": "Zjawiska pogodowe",
+     "text": "Cztery zjawiska odblokowywane w głębinach, z czasowymi efektami"
+    },
+    {
+     "title": "Przebudzenie, Wzniesienie i błogosławieństwa",
+     "text": "Dwie warstwy prestiżu, wybory zmieniające każdą rozgrywkę"
+    },
+    {
+     "title": "10 bossów",
+     "text": "Wejdź z kluczem do lochu, wygraj przed końcem czasu"
+    },
+    {
+     "title": "Otchłań",
+     "text": "Łańcuch kamieni na czas, nagrody rosnące z głębokością"
+    },
+    {
+     "title": "Arena",
+     "text": "Walki z innymi graczami, comiesięczne sezony"
+    },
+    {
+     "title": "Golemy",
+     "text": "Wykluwają się z Jaj golema; każdy posiadany golem stoi w kopalni i wzmacnia cię swoimi umiejętnościami"
+    },
+    {
+     "title": "Poziomy Koszmaru",
+     "text": "Pokonaj bossa, by otworzyć jego nieskończone poziomy Koszmaru z silniejszym bossem i większymi nagrodami"
+    },
+    {
+     "title": "Kontrakty",
+     "text": "Celowo utrudnij następne podejście i zdobywaj więcej Esencji i Czystej Esencji"
+    },
+    {
+     "title": "Napisy na ścianach",
+     "text": "Zagadki na ścianie jaskini wskazują piętro, na którym czeka złoty kryształ"
+    }
+   ]
+  },
+  "cs": {
+   "short": "Popadni krumpáč, sestup do hlubin a staň se pánem bohatství! 45 krumpáčů, 270 dovedností, bossové, Propast, Aréna, počasí a požehnání. Tvůj důl pracuje, i když nejsi u hry.",
+   "features": [
+    {
+     "title": "45 krumpáčů, 270 dovedností",
+     "text": "Každý krumpáč má vlastní řadu dovedností a mistrovství"
+    },
+    {
+     "title": "8 aktivních dovedností",
+     "text": "Rozvětvuj je ve stromu dovedností, vytvoř si vlastní styl"
+    },
+    {
+     "title": "Slabé místo",
+     "text": "Zasáhni zářící bod, znásob poškození"
+    },
+    {
+     "title": "Počasí",
+     "text": "Čtyři povětrnostní jevy, které se odemykají v hlubinách a přinášejí dočasné efekty"
+    },
+    {
+     "title": "Probuzení, Vzestup a požehnání",
+     "text": "Dvě vrstvy prestiže a volby, které mění každou hru"
+    },
+    {
+     "title": "10 bossů",
+     "text": "Vstup s klíčem od kobky, vyhraj dřív, než vyprší čas"
+    },
+    {
+     "title": "Propast",
+     "text": "Řetěz kamenů na čas, odměny rostoucí s hloubkou"
+    },
+    {
+     "title": "Aréna",
+     "text": "Souboje s ostatními hráči, měsíční sezóny"
+    },
+    {
+     "title": "Golemové",
+     "text": "Líhnou se z Golemích vajec; každý tvůj golem stojí v dole a posiluje tě svými schopnostmi"
+    },
+    {
+     "title": "Stupně Noční můry",
+     "text": "Poraz bosse a otevři jeho nekonečné stupně Noční můry se silnějším bossem a většími odměnami"
+    },
+    {
+     "title": "Smlouvy",
+     "text": "Schválně si ztiž další běh a získej víc esence a čisté esence"
+    },
+    {
+     "title": "Nápisy na stěnách",
+     "text": "Hádanky na stěně jeskyně ukazují na patro, kde čeká zlatý krystal"
+    }
+   ]
+  },
+  "hu": {
+   "short": "Ragadd meg a csákányt, ereszkedj a mélybe, és légy a gazdagság ura! 45 csákány, 270 képesség, főellenségek, a Szakadék, az Aréna, időjárási események és áldások. A bányád akkor is dolgozik, amikor nem vagy ott.",
+   "features": [
+    {
+     "title": "45 csákány, 270 képesség",
+     "text": "Minden csákánynak saját képességsora és mestersége van"
+    },
+    {
+     "title": "8 aktív képesség",
+     "text": "Ágaztasd el őket a képességfában, alakítsd ki a saját stílusod"
+    },
+    {
+     "title": "Gyenge pont",
+     "text": "Találd el az izzó pontot, sokszorozd meg a sebzésed"
+    },
+    {
+     "title": "Időjárási események",
+     "text": "Négy esemény, amely a mélyben nyílik meg és időzített hatásokat hoz"
+    },
+    {
+     "title": "Ébredés, Felemelkedés és áldások",
+     "text": "Két presztízsréteg, minden futást megváltoztató döntések"
+    },
+    {
+     "title": "10 főellenség",
+     "text": "Lépj be tömlöckulccsal, győzz, mielőtt lejár az idő"
+    },
+    {
+     "title": "A Szakadék",
+     "text": "Időre szóló kőlánc, a mélységgel növekvő jutalmak"
+    },
+    {
+     "title": "Aréna",
+     "text": "Harc más játékosok ellen, havi szezonok"
+    },
+    {
+     "title": "Gólemek",
+     "text": "Gólemtojásból kelnek ki; minden gólemed ott áll a bányában, és a képességeivel erősít"
+    },
+    {
+     "title": "Rémálom-fokozatok",
+     "text": "Győzz le egy bosst, és megnyílnak a végtelen Rémálom-fokozatai erősebb bosszal és nagyobb jutalommal"
+    },
+    {
+     "title": "Szerződések",
+     "text": "Nehezítsd meg szándékosan a következő kört, és szerezz több esszenciát és tiszta esszenciát"
+    },
+    {
+     "title": "Falfeliratok",
+     "text": "A barlang falán lévő rejtvények egy emeletre vezetnek, ahol aranykristály vár"
+    }
+   ]
+  },
+  "ro": {
+   "short": "Ia-ți târnăcopul, coboară în adâncuri și devino stăpânul bogăției! 45 de târnăcoape, 270 de abilități, boși, Abisul, Arena, fenomene meteo și binecuvântări. Mina ta lucrează chiar și când nu ești acolo.",
+   "features": [
+    {
+     "title": "45 de târnăcoape, 270 de abilități",
+     "text": "Fiecare târnăcop are propria serie de abilități și măiestrie"
+    },
+    {
+     "title": "8 abilități active",
+     "text": "Ramifică-le în arborele de abilități, creează-ți stilul"
+    },
+    {
+     "title": "Punctul slab",
+     "text": "Lovește punctul strălucitor, multiplică daunele"
+    },
+    {
+     "title": "Fenomene meteo",
+     "text": "Patru fenomene care se deblochează în adâncuri și aduc efecte temporare"
+    },
+    {
+     "title": "Trezire, Înălțare și binecuvântări",
+     "text": "Două straturi de prestigiu, alegeri care schimbă fiecare joc"
+    },
+    {
+     "title": "10 boși",
+     "text": "Intră cu o cheie de temniță, câștigă înainte să expire timpul"
+    },
+    {
+     "title": "Abisul",
+     "text": "Un lanț de pietre contra cronometru, recompense care cresc cu adâncimea"
+    },
+    {
+     "title": "Arena",
+     "text": "Lupte cu alți jucători, sezoane lunare"
+    },
+    {
+     "title": "Golemi",
+     "text": "Ies din Ouă de golem; fiecare golem pe care îl ai stă în mină și te întărește cu abilitățile sale"
+    },
+    {
+     "title": "Treptele Coșmar",
+     "text": "Învinge un boss ca să-i deschizi treptele Coșmar nesfârșite, cu boss mai puternic și recompense mai mari"
+    },
+    {
+     "title": "Contracte",
+     "text": "Fă intenționat următoarea tură mai grea și câștigă mai multă esență și esență pură"
+    },
+    {
+     "title": "Inscripții pe pereți",
+     "text": "Ghicitorile de pe peretele peșterii arată un etaj unde te așteaptă un cristal de aur"
+    }
+   ]
+  },
+  "bg": {
+   "short": "Грабни кирката, слез в дълбините и стани господар на богатството! 45 кирки, 270 умения, босове, Бездната, Арената, метеорологични явления и благословии. Мината ти работи дори когато те няма.",
+   "features": [
+    {
+     "title": "45 кирки, 270 умения",
+     "text": "Всяка кирка има своя линия умения и майсторство"
+    },
+    {
+     "title": "8 активни умения",
+     "text": "Разклонявай ги в дървото на уменията, създай свой стил"
+    },
+    {
+     "title": "Слабо място",
+     "text": "Уцели светещата точка, умножи щетите"
+    },
+    {
+     "title": "Метеорологични явления",
+     "text": "Четири явления, които се отключват в дълбините и носят временни ефекти"
+    },
+    {
+     "title": "Пробуждане, Възнесение и благословии",
+     "text": "Два слоя престиж и избори, които променят всяка игра"
+    },
+    {
+     "title": "10 боса",
+     "text": "Влез с ключ за тъмницата, победи преди времето да изтече"
+    },
+    {
+     "title": "Бездната",
+     "text": "Верига от камъни срещу времето, награди, които растат с дълбочината"
+    },
+    {
+     "title": "Арена",
+     "text": "Битки срещу други играчи, месечни сезони"
+    },
+    {
+     "title": "Големи",
+     "text": "Излюпват се от Яйца на голем; всеки твой голем стои в мината и те подсилва с уменията си"
+    },
+    {
+     "title": "Нива на Кошмара",
+     "text": "Победи бос, за да отключиш безкрайните му нива на Кошмара с по-силен бос и по-големи награди"
+    },
+    {
+     "title": "Договори",
+     "text": "Направи нарочно следващия рунд по-труден и печели повече есенция и чиста есенция"
+    },
+    {
+     "title": "Надписи по стените",
+     "text": "Гатанки по стената на пещерата сочат етаж, където те чака златен кристал"
+    }
+   ]
+  },
+  "el": {
+   "short": "Πιάσε την αξίνα σου, κατέβα στα βάθη και γίνε ο άρχοντας του πλούτου! 45 αξίνες, 270 ικανότητες, αρχηγοί, η Άβυσσος, η Αρένα, καιρικά φαινόμενα και ευλογίες. Το ορυχείο σου δουλεύει ακόμη κι όταν λείπεις.",
+   "features": [
+    {
+     "title": "45 αξίνες, 270 ικανότητες",
+     "text": "Κάθε αξίνα έχει τη δική της σειρά ικανοτήτων και μαεστρία"
+    },
+    {
+     "title": "8 ενεργές ικανότητες",
+     "text": "Διακλάδωσέ τες στο δέντρο ικανοτήτων, φτιάξε το δικό σου στυλ"
+    },
+    {
+     "title": "Αδύναμο σημείο",
+     "text": "Χτύπα το φωτεινό σημείο, πολλαπλασίασε τη ζημιά σου"
+    },
+    {
+     "title": "Καιρικά φαινόμενα",
+     "text": "Τέσσερα φαινόμενα που ξεκλειδώνονται στα βάθη και φέρνουν προσωρινά εφέ"
+    },
+    {
+     "title": "Αφύπνιση, Ανάληψη και ευλογίες",
+     "text": "Δύο επίπεδα prestige, επιλογές που αλλάζουν κάθε παιχνίδι"
+    },
+    {
+     "title": "10 αρχηγοί",
+     "text": "Μπες με κλειδί μπουντρουμιού, νίκησε πριν τελειώσει ο χρόνος"
+    },
+    {
+     "title": "Η Άβυσσος",
+     "text": "Αλυσίδα από πέτρες με χρονόμετρο, ανταμοιβές που μεγαλώνουν με το βάθος"
+    },
+    {
+     "title": "Αρένα",
+     "text": "Μάχες με άλλους παίκτες, μηνιαίες σεζόν"
+    },
+    {
+     "title": "Γκόλεμ",
+     "text": "Εκκολάπτονται από Αυγά γκόλεμ· κάθε γκόλεμ που έχεις στέκεται στο ορυχείο και σε δυναμώνει με τις ικανότητές του"
+    },
+    {
+     "title": "Βαθμίδες Εφιάλτη",
+     "text": "Νίκησε ένα αφεντικό για να ανοίξεις τις ατελείωτες βαθμίδες Εφιάλτη του, με δυνατότερο αφεντικό και μεγαλύτερες ανταμοιβές"
+    },
+    {
+     "title": "Συμβόλαια",
+     "text": "Κάνε επίτηδες τον επόμενο γύρο πιο δύσκολο και κέρδισε περισσότερη Ουσία και Καθαρή Ουσία"
+    },
+    {
+     "title": "Επιγραφές στους τοίχους",
+     "text": "Γρίφοι στον τοίχο της σπηλιάς δείχνουν έναν όροφο όπου περιμένει ένας χρυσός κρύσταλλος"
+    }
+   ]
+  },
+  "ru": {
+   "short": "Хватай кирку, спускайся в глубины и стань повелителем богатства! 45 кирок, 270 навыков, боссы, Бездна, Арена, погодные явления и благословения. Твоя шахта работает, даже когда тебя нет.",
+   "features": [
+    {
+     "title": "45 кирок, 270 навыков",
+     "text": "У каждой кирки своя линейка навыков и мастерство"
+    },
+    {
+     "title": "8 активных навыков",
+     "text": "Развивай их в Дереве навыков, создай свой стиль"
+    },
+    {
+     "title": "Слабое место",
+     "text": "Попади в светящуюся точку, умножь урон"
+    },
+    {
+     "title": "Погодные явления",
+     "text": "Четыре явления, которые открываются в глубинах и приносят временные эффекты"
+    },
+    {
+     "title": "Пробуждение, Вознесение и благословения",
+     "text": "Два слоя престижа и выбор, меняющий каждый забег"
+    },
+    {
+     "title": "10 боссов",
+     "text": "Войди с ключом подземелья, победи, пока не вышло время"
+    },
+    {
+     "title": "Бездна",
+     "text": "Цепочка камней на время, награды растут с глубиной"
+    },
+    {
+     "title": "Арена",
+     "text": "Сражения с другими игроками, ежемесячные сезоны"
+    },
+    {
+     "title": "Големы",
+     "text": "Вылупляются из Яиц голема; каждый ваш голем стоит в шахте и усиливает вас своими умениями"
+    },
+    {
+     "title": "Уровни Кошмара",
+     "text": "Победите босса, чтобы открыть его бесконечные уровни Кошмара с более сильным боссом и крупными наградами"
+    },
+    {
+     "title": "Контракты",
+     "text": "Нарочно усложните следующий забег и получайте больше Эссенции и Чистой эссенции"
+    },
+    {
+     "title": "Надписи на стенах",
+     "text": "Загадки на стене пещеры указывают на этаж, где ждёт золотой кристалл"
+    }
+   ]
+  },
+  "uk": {
+   "short": "Хапай кирку, спускайся в глибини й стань володарем багатства! 45 кирок, 270 навичок, боси, Безодня, Арена, погодні явища та благословення. Твоя шахта працює, навіть коли тебе немає.",
+   "features": [
+    {
+     "title": "45 кирок, 270 навичок",
+     "text": "Кожна кирка має власну лінійку навичок і майстерність"
+    },
+    {
+     "title": "8 активних навичок",
+     "text": "Розвивай їх у Дереві умінь, створи свій стиль"
+    },
+    {
+     "title": "Слабке місце",
+     "text": "Влуч у сяйливу точку, примнож шкоду"
+    },
+    {
+     "title": "Погодні явища",
+     "text": "Чотири явища, що відкриваються в глибинах і приносять тимчасові ефекти"
+    },
+    {
+     "title": "Пробудження, Піднесення та благословення",
+     "text": "Два шари престижу й вибір, що змінює кожен забіг"
+    },
+    {
+     "title": "10 босів",
+     "text": "Увійди з ключем підземелля, переможи, доки не скінчився час"
+    },
+    {
+     "title": "Безодня",
+     "text": "Ланцюг каменів на час, нагороди ростуть із глибиною"
+    },
+    {
+     "title": "Арена",
+     "text": "Бої з іншими гравцями, щомісячні сезони"
+    },
+    {
+     "title": "Големи",
+     "text": "Вилуплюються з Яєць голема; кожен ваш голем стоїть у шахті й посилює вас своїми вміннями"
+    },
+    {
+     "title": "Рівні Кошмару",
+     "text": "Переможіть боса, щоб відкрити його нескінченні рівні Кошмару з сильнішим босом і більшими нагородами"
+    },
+    {
+     "title": "Контракти",
+     "text": "Навмисно ускладніть наступний забіг і отримуйте більше Есенції та Чистої есенції"
+    },
+    {
+     "title": "Написи на стінах",
+     "text": "Загадки на стіні печери вказують на поверх, де чекає золотий кристал"
+    }
+   ]
+  },
+  "zh_hans": {
+   "short": "拿起镐子，深入地底，成为财富的主宰！45 把镐子、270 个技能、首领、深渊、竞技场、天气事件和祝福。即使你不在，矿山也会继续运作。",
+   "features": [
+    {
+     "title": "45 把镐子、270 个技能",
+     "text": "每把镐子都有自己的技能系列与精通"
+    },
+    {
+     "title": "8 个主动技能",
+     "text": "在技能树中分支发展，打造自己的风格"
+    },
+    {
+     "title": "弱点",
+     "text": "击中发光的亮点，让伤害成倍增长"
+    },
+    {
+     "title": "天气事件",
+     "text": "在深处解锁、带来限时效果的四种天气"
+    },
+    {
+     "title": "觉醒、飞升与祝福",
+     "text": "两层声望系统，每局都不同的选择"
+    },
+    {
+     "title": "10 位首领",
+     "text": "用地下城钥匙进入，在时间耗尽前取胜"
+    },
+    {
+     "title": "深渊",
+     "text": "限时岩石链，奖励随深度增长"
+    },
+    {
+     "title": "竞技场",
+     "text": "与其他玩家对战，月度赛季"
+    },
+    {
+     "title": "魔像",
+     "text": "从魔像蛋中孵化；你拥有的每个魔像都会站在矿井里，用技能为你增益"
+    },
+    {
+     "title": "噩梦层级",
+     "text": "击败首领即可开启它无尽的噩梦层级，首领更强，奖励更丰厚"
+    },
+    {
+     "title": "契约",
+     "text": "主动让下一轮更难，赚取更多精华和纯净精华"
+    },
+    {
+     "title": "墙上铭文",
+     "text": "洞壁上的谜题会指向一个藏着金水晶的楼层"
+    }
+   ]
+  },
+  "zh_hant": {
+   "short": "拿起鎬子，深入地底，成為財富的主宰！45 把鎬子、270 個技能、首領、深淵、競技場、天氣事件和祝福。即使你不在，礦山也會繼續運作。",
+   "features": [
+    {
+     "title": "45 把鎬子、270 個技能",
+     "text": "每把鎬子都有自己的技能系列與精通"
+    },
+    {
+     "title": "8 個主動技能",
+     "text": "在技能樹中分支發展，打造自己的風格"
+    },
+    {
+     "title": "弱點",
+     "text": "擊中發光的亮點，讓傷害成倍成長"
+    },
+    {
+     "title": "天氣事件",
+     "text": "在深處解鎖、帶來限時效果的四種天氣"
+    },
+    {
+     "title": "覺醒、飛升與祝福",
+     "text": "兩層聲望系統，每局都不同的選擇"
+    },
+    {
+     "title": "10 位首領",
+     "text": "用地城鑰匙進入，在時間耗盡前取勝"
+    },
+    {
+     "title": "深淵",
+     "text": "限時岩石鏈，獎勵隨深度成長"
+    },
+    {
+     "title": "競技場",
+     "text": "與其他玩家對戰，每月賽季"
+    },
+    {
+     "title": "魔像",
+     "text": "從魔像蛋中孵化；你擁有的每個魔像都會站在礦坑裡，用技能為你增益"
+    },
+    {
+     "title": "噩夢層級",
+     "text": "擊敗首領即可開啟它無盡的噩夢層級，首領更強，獎勵更豐厚"
+    },
+    {
+     "title": "契約",
+     "text": "主動讓下一輪更難，賺取更多精華與純淨精華"
+    },
+    {
+     "title": "牆上銘文",
+     "text": "洞壁上的謎題會指向一個藏著金水晶的樓層"
+    }
+   ]
+  },
+  "ja": {
+   "short": "ツルハシを手に深層へ潜り、富の支配者になろう！45本のツルハシ、270のスキル、ボス、深淵、アリーナ、天候イベント、そして祝福。あなたがいない間も鉱山は働き続けます。",
+   "features": [
+    {
+     "title": "45本のツルハシ、270のスキル",
+     "text": "ツルハシごとに独自のスキル系統と熟練があります"
+    },
+    {
+     "title": "8つのアクティブスキル",
+     "text": "スキルツリーで分岐させ、自分だけのスタイルを作りましょう"
+    },
+    {
+     "title": "弱点",
+     "text": "光る点を叩いて、ダメージを何倍にも"
+    },
+    {
+     "title": "天候イベント",
+     "text": "深層で解放され、時間制限つきの効果をもたらす4つの天候"
+    },
+    {
+     "title": "覚醒、昇華、祝福",
+     "text": "2層のプレステージと、毎回の展開を変える選択"
+    },
+    {
+     "title": "10体のボス",
+     "text": "ダンジョンキーで挑み、制限時間内に勝利"
+    },
+    {
+     "title": "深淵",
+     "text": "時間制限つきの岩の連鎖、深さに応じて増える報酬"
+    },
+    {
+     "title": "アリーナ",
+     "text": "他のプレイヤーとの対戦、月間シーズン"
+    },
+    {
+     "title": "ゴーレム",
+     "text": "ゴーレムの卵から誕生。所持しているゴーレムはすべて鉱山に並び、スキルであなたを強化します"
+    },
+    {
+     "title": "悪夢段階",
+     "text": "ボスを倒すと終わりのない悪夢段階が開放。段階ごとにボスは強く、報酬は大きくなります"
+    },
+    {
+     "title": "契約",
+     "text": "次の周回をあえて難しくして、より多くのエッセンスと純粋なエッセンスを獲得"
+    },
+    {
+     "title": "壁の碑文",
+     "text": "洞窟の壁の謎が、金のクリスタルが待つ階層を指し示します"
+    }
+   ]
+  },
+  "ko": {
+   "short": "곡괭이를 들고 깊은 곳으로 내려가 부의 지배자가 되세요! 곡괭이 45개, 스킬 270개, 보스, 심연, 아레나, 날씨 이벤트와 축복. 당신이 없는 동안에도 광산은 계속 일합니다.",
+   "features": [
+    {
+     "title": "곡괭이 45개, 스킬 270개",
+     "text": "곡괭이마다 고유한 스킬 계열과 숙련이 있습니다"
+    },
+    {
+     "title": "액티브 스킬 8개",
+     "text": "스킬 트리에서 분기시켜 나만의 스타일을 만드세요"
+    },
+    {
+     "title": "약점",
+     "text": "빛나는 지점을 맞혀 피해를 몇 배로"
+    },
+    {
+     "title": "날씨 이벤트",
+     "text": "깊은 곳에서 해금되어 시간제한 효과를 주는 4가지 날씨"
+    },
+    {
+     "title": "각성, 승천, 축복",
+     "text": "2단계 프레스티지와 매번 판을 바꾸는 선택"
+    },
+    {
+     "title": "보스 10명",
+     "text": "던전 열쇠로 입장해 제한 시간 안에 승리"
+    },
+    {
+     "title": "심연",
+     "text": "시간제한 바위 사슬, 깊이에 따라 커지는 보상"
+    },
+    {
+     "title": "아레나",
+     "text": "다른 플레이어와의 대결, 월간 시즌"
+    },
+    {
+     "title": "골렘",
+     "text": "골렘 알에서 부화합니다. 보유한 모든 골렘이 광산에 서서 스킬로 당신을 강화합니다"
+    },
+    {
+     "title": "악몽 단계",
+     "text": "보스를 처치하면 끝없는 악몽 단계가 열립니다. 단계마다 보스는 강해지고 보상은 커집니다"
+    },
+    {
+     "title": "계약",
+     "text": "다음 회차를 일부러 어렵게 만들고 더 많은 정수와 순수한 정수를 얻으세요"
+    },
+    {
+     "title": "벽의 비문",
+     "text": "동굴 벽의 수수께끼가 금 수정이 기다리는 층을 가리킵니다"
+    }
+   ]
+  },
+  "th": {
+   "short": "คว้าอีเต้อ ลงไปในส่วนลึก แล้วกลายเป็นเจ้าแห่งความมั่งคั่ง! อีเต้อ 45 อัน สกิล 270 อย่าง บอส เหวลึก อารีน่า ปรากฏการณ์สภาพอากาศ และพร เหมืองของคุณทำงานต่อแม้คุณไม่อยู่",
+   "features": [
+    {
+     "title": "อีเต้อ 45 อัน สกิล 270 อย่าง",
+     "text": "อีเต้อแต่ละอันมีสายสกิลและความชำนาญของตัวเอง"
+    },
+    {
+     "title": "สกิลแอคทีฟ 8 อย่าง",
+     "text": "แตกแขนงในผังสกิล สร้างสไตล์ของคุณเอง"
+    },
+    {
+     "title": "จุดอ่อน",
+     "text": "ทุบจุดเรืองแสง เพิ่มความเสียหายหลายเท่า"
+    },
+    {
+     "title": "ปรากฏการณ์สภาพอากาศ",
+     "text": "สภาพอากาศสี่แบบที่ปลดล็อกในส่วนลึกและให้ผลแบบจับเวลา"
+    },
+    {
+     "title": "การตื่นรู้ การยกระดับ และพร",
+     "text": "ระบบเพรสทีจสองชั้น และตัวเลือกที่เปลี่ยนทุกรอบ"
+    },
+    {
+     "title": "บอส 10 ตัว",
+     "text": "เข้าด้วยกุญแจดันเจี้ยน ชนะให้ได้ก่อนหมดเวลา"
+    },
+    {
+     "title": "เหวลึก",
+     "text": "สายโซ่หินแบบจับเวลา รางวัลเพิ่มตามความลึก"
+    },
+    {
+     "title": "อารีน่า",
+     "text": "สู้กับผู้เล่นคนอื่น ซีซันรายเดือน"
+    },
+    {
+     "title": "โกเลม",
+     "text": "ฟักออกจากไข่โกเลม โกเลมทุกตัวที่คุณมีจะยืนอยู่ในเหมืองและเสริมพลังให้คุณด้วยสกิลของมัน"
+    },
+    {
+     "title": "ระดับฝันร้าย",
+     "text": "เอาชนะบอสเพื่อเปิดระดับฝันร้ายไม่สิ้นสุด บอสแข็งแกร่งขึ้นและรางวัลใหญ่ขึ้นทุกระดับ"
+    },
+    {
+     "title": "สัญญา",
+     "text": "ตั้งใจทำให้รอบถัดไปยากขึ้น เพื่อรับเอสเซนซ์และเอสเซนซ์บริสุทธิ์มากขึ้น"
+    },
+    {
+     "title": "จารึกบนผนัง",
+     "text": "ปริศนาบนผนังถ้ำจะชี้ไปยังชั้นที่มีคริสตัลทองรออยู่"
+    }
+   ]
+  },
+  "vi": {
+   "short": "Cầm cuốc lên, xuống tận lòng đất và trở thành chúa tể của sự giàu có! 45 cây cuốc, 270 kỹ năng, trùm, Vực thẳm, Đấu trường, sự kiện thời tiết và phước lành. Khu mỏ vẫn làm việc ngay cả khi bạn vắng mặt.",
+   "features": [
+    {
+     "title": "45 cây cuốc, 270 kỹ năng",
+     "text": "Mỗi cây cuốc có dòng kỹ năng và tinh thông riêng"
+    },
+    {
+     "title": "8 kỹ năng chủ động",
+     "text": "Phân nhánh trong Cây kỹ năng, tạo phong cách riêng"
+    },
+    {
+     "title": "Điểm yếu",
+     "text": "Đánh trúng điểm phát sáng, nhân sát thương lên nhiều lần"
+    },
+    {
+     "title": "Sự kiện thời tiết",
+     "text": "Bốn kiểu thời tiết mở khóa ở tầng sâu và mang hiệu ứng có thời hạn"
+    },
+    {
+     "title": "Thức tỉnh, Thăng hoa và phước lành",
+     "text": "Hai tầng danh vọng, lựa chọn thay đổi mỗi lượt chơi"
+    },
+    {
+     "title": "10 trùm",
+     "text": "Vào bằng Chìa Khóa Hầm Ngục, chiến thắng trước khi hết giờ"
+    },
+    {
+     "title": "Vực thẳm",
+     "text": "Chuỗi đá tính giờ, phần thưởng tăng theo độ sâu"
+    },
+    {
+     "title": "Đấu trường",
+     "text": "Đấu với người chơi khác, mùa giải hằng tháng"
+    },
+    {
+     "title": "Golem",
+     "text": "Nở ra từ Trứng golem; mỗi golem bạn sở hữu đứng trong mỏ và tăng sức mạnh cho bạn bằng kỹ năng của nó"
+    },
+    {
+     "title": "Bậc Ác mộng",
+     "text": "Đánh bại trùm để mở các bậc Ác mộng vô tận, trùm mạnh hơn và phần thưởng lớn hơn"
+    },
+    {
+     "title": "Hợp đồng",
+     "text": "Cố ý làm lượt chơi sau khó hơn để nhận thêm Tinh chất và Tinh chất thuần"
+    },
+    {
+     "title": "Chữ khắc trên tường",
+     "text": "Câu đố trên vách hang chỉ đến một tầng có tinh thể vàng đang chờ"
+    }
+   ]
+  },
+  "id": {
+   "short": "Ambil beliungmu, turun ke kedalaman, dan jadilah penguasa kekayaan! 45 beliung, 270 skill, bos, Jurang, Arena, peristiwa cuaca, dan berkat. Tambangmu tetap bekerja bahkan saat kamu tidak ada.",
+   "features": [
+    {
+     "title": "45 beliung, 270 skill",
+     "text": "Setiap beliung punya rangkaian skill dan penguasaannya sendiri"
+    },
+    {
+     "title": "8 skill aktif",
+     "text": "Kembangkan cabangnya di Pohon Skill, bangun gayamu sendiri"
+    },
+    {
+     "title": "Titik lemah",
+     "text": "Pukul titik bercahaya, lipat gandakan kerusakanmu"
+    },
+    {
+     "title": "Peristiwa cuaca",
+     "text": "Empat peristiwa yang terbuka di kedalaman dan membawa efek berbatas waktu"
+    },
+    {
+     "title": "Kebangkitan, Kenaikan, dan berkat",
+     "text": "Dua lapisan prestise, pilihan yang mengubah setiap permainan"
+    },
+    {
+     "title": "10 bos",
+     "text": "Masuk dengan Kunci Dungeon, menang sebelum waktu habis"
+    },
+    {
+     "title": "Jurang",
+     "text": "Rantai batu berbatas waktu, hadiah yang tumbuh seiring kedalaman"
+    },
+    {
+     "title": "Arena",
+     "text": "Bertarung melawan pemain lain, musim bulanan"
+    },
+    {
+     "title": "Golem",
+     "text": "Menetas dari Telur golem; setiap golem yang kamu miliki berdiri di tambang dan memperkuatmu dengan skill-nya"
+    },
+    {
+     "title": "Tingkat Mimpi Buruk",
+     "text": "Kalahkan bos untuk membuka tingkat Mimpi Buruk tanpa akhir, dengan bos lebih kuat dan hadiah lebih besar"
+    },
+    {
+     "title": "Kontrak",
+     "text": "Sengaja buat run berikutnya lebih sulit dan dapatkan lebih banyak Esensi dan Esensi Murni"
+    },
+    {
+     "title": "Prasasti di dinding",
+     "text": "Teka-teki di dinding gua menunjuk ke lantai tempat kristal emas menunggu"
+    }
+   ]
+  },
+  "ms": {
+   "short": "Capai beliung anda, turun ke kedalaman dan jadilah tuan kekayaan! 45 beliung, 270 kemahiran, bos, Jurang, Arena, peristiwa cuaca dan rahmat. Lombong anda terus bekerja walaupun anda tiada.",
+   "features": [
+    {
+     "title": "45 beliung, 270 kemahiran",
+     "text": "Setiap beliung ada rangkaian kemahiran dan penguasaan sendiri"
+    },
+    {
+     "title": "8 kemahiran aktif",
+     "text": "Cabangkan dalam Pokok Kemahiran, bina gaya anda sendiri"
+    },
+    {
+     "title": "Titik lemah",
+     "text": "Pukul titik bercahaya, gandakan kerosakan anda"
+    },
+    {
+     "title": "Peristiwa cuaca",
+     "text": "Empat peristiwa yang dibuka di kedalaman dan membawa kesan bermasa"
+    },
+    {
+     "title": "Kebangkitan, Keangkatan dan rahmat",
+     "text": "Dua lapisan prestij, pilihan yang mengubah setiap pusingan"
+    },
+    {
+     "title": "10 bos",
+     "text": "Masuk dengan kunci kurungan bawah tanah, menang sebelum masa tamat"
+    },
+    {
+     "title": "Jurang",
+     "text": "Rantaian batu bermasa, ganjaran yang meningkat dengan kedalaman"
+    },
+    {
+     "title": "Arena",
+     "text": "Bertarung dengan pemain lain, musim bulanan"
+    },
+    {
+     "title": "Golem",
+     "text": "Menetas daripada Telur golem; setiap golem yang anda miliki berdiri di lombong dan menguatkan anda dengan kemahirannya"
+    },
+    {
+     "title": "Peringkat Mimpi Ngeri",
+     "text": "Kalahkan bos untuk membuka peringkat Mimpi Ngeri tanpa penghujung, dengan bos lebih kuat dan ganjaran lebih besar"
+    },
+    {
+     "title": "Kontrak",
+     "text": "Sengaja jadikan pusingan seterusnya lebih sukar dan dapatkan lebih banyak Esens dan Esens Tulen"
+    },
+    {
+     "title": "Inskripsi di dinding",
+     "text": "Teka-teki di dinding gua menunjuk ke tingkat tempat kristal emas menanti"
+    }
+   ]
+  }
+ }
+}

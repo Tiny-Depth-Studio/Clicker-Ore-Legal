@@ -1,13 +1,8 @@
 LANG = {
     "code": "pl",
-    "name": "Polski",
-    "html_lang": "pl",
     "locale": {"group": " ", "decimal": ",", "percent": "{0}%"},
     "title": "Clicker Ore Game - Poradnik gracza",
     "description": "Jak działa kopalnia: kilofy, pupile, golemy, robotnicy, zaklęcia, umiejętności, postać i wyposażenie, Arena, Przebudzenie, Wzniesienie, bossowie, Otchłań i sklep - w skrócie.",
-    "brand": "Clicker Ore Game",
-    "brand_sub": "Poradnik gracza",
-    "eyebrow": "Poradnik gracza - {date}",
     "headline": "Cała kopalnia,<br>w skrócie",
     "subtitle": "Do czego służy każdy system i gdzie warto poświęcić czas. Bez liczb i wzorów - tylko to, co trzeba wiedzieć.",
     "footer": "Gra zmienia się wraz z aktualizacjami; ten poradnik to ogólny przegląd. Ceny przedmiotów za prawdziwe pieniądze pokazuje Steam w twojej walucie.",

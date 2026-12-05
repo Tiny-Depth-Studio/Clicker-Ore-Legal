@@ -1,13 +1,8 @@
 LANG = {
     "code": "pt_br",
-    "name": "Português (Brasil)",
-    "html_lang": "pt-BR",
     "locale": {"group": ".", "decimal": ",", "percent": "{0}%"},
     "title": "Clicker Ore Game - Guia do jogador",
     "description": "Como a mina funciona: picaretas, mascotes, golens, trabalhadores, encantamentos, habilidades, o personagem e o equipamento, a Arena, Despertar, Ascensão, chefes, o Abismo e a loja - em resumo.",
-    "brand": "Clicker Ore Game",
-    "brand_sub": "Guia do jogador",
-    "eyebrow": "Guia do jogador - {date}",
     "headline": "A mina inteira,<br>em resumo",
     "subtitle": "Para que serve cada sistema e onde vale a pena gastar seu tempo. Sem números nem fórmulas - só o que você precisa saber.",
     "footer": "O jogo muda com as atualizações; este guia é uma visão geral. Os preços dos itens vendidos com dinheiro real são exibidos pela Steam na sua própria moeda.",

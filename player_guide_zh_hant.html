@@ -2,526 +2,106 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://shared.akamai.steamstatic.com https://cdn.akamai.steamstatic.com https://shared.fastly.steamstatic.com https://shared.cloudflare.steamstatic.com; style-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Clicker Ore Game - 玩家指南</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clicker Ore Game - 玩家指南</title>
 <meta name="description" content="礦坑是怎麼運作的：十字鎬、寵物、魔像、工人、附魔、技能、角色與裝備、競技場、覺醒、昇華、首領、深淵和商店，簡明扼要。">
-<style>
-  :root {
-    --bg: #14110d;
-    --bg-elevated: #1d1811;
-    --bg-card: #211b13;
-    --text: #ede6d8;
-    --text-dim: #a89a82;
-    --text-faint: #766a55;
-    --accent: #e0a752;
-    --accent-strong: #f2bd6e;
-    --accent-2: #7fb8ad;
-    --border: #3a2f22;
-    --border-soft: #2a2318;
-    --danger: #cf7a5a;
-    --shadow: 0 8px 24px rgba(0,0,0,0.35);
-
-    --cur-gold: #e0a752;
-    --cur-diamond: #7fd1e0;
-    --cur-essence: #b79ef0;
-    --cur-taskium: #93a8d6;
-    --cur-key: #d98a63;
-    --cur-skillstone: #7fc9a0;
-    --cur-orestone: #b5a68c;
-    --cur-abysskey: #8f7fd6;
-    --cur-pureessence: #d7bff5;
-    --cur-elementium: #e07f9e;
-
-    --font-display: "Bahnschrift", "Segoe UI Semibold", "Arial Narrow Bold", "Arial Narrow", sans-serif;
-    --font-body: "Sitka Text", "Iowan Old Style", Georgia, "Times New Roman", serif;
-    --font-mono: "Cascadia Mono", "Consolas", "SF Mono", ui-monospace, monospace;
-  }
-
-  :root[data-theme="light"] {
-    --bg: #efe9da;
-    --bg-elevated: #e6ddc8;
-    --bg-card: #f3ede0;
-    --text: #241d14;
-    --text-dim: #5c5138;
-    --text-faint: #857656;
-    --accent: #a8621a;
-    --accent-strong: #8a4e12;
-    --accent-2: #2f7a70;
-    --border: #d3c5a4;
-    --border-soft: #ddd0b1;
-    --danger: #a3492c;
-    --shadow: 0 8px 20px rgba(90,70,30,0.12);
-  }
-
-  @media (prefers-color-scheme: light) {
-    :root:not([data-theme="dark"]) {
-      --bg: #efe9da;
-      --bg-elevated: #e6ddc8;
-      --bg-card: #f3ede0;
-      --text: #241d14;
-      --text-dim: #5c5138;
-      --text-faint: #857656;
-      --accent: #a8621a;
-      --accent-strong: #8a4e12;
-      --accent-2: #2f7a70;
-      --border: #d3c5a4;
-      --border-soft: #ddd0b1;
-      --danger: #a3492c;
-      --shadow: 0 8px 20px rgba(90,70,30,0.12);
-    }
-  }
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--font-body);
-    font-size: 17px;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  ::selection { background: var(--accent); color: #14110d; }
-
-  a { color: var(--accent-strong); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  a:focus-visible, button:focus-visible, summary:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-
-  h1, h2, h3, h4 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    text-wrap: balance;
-    letter-spacing: 0.01em;
-    color: var(--text);
-  }
-
-  p { max-width: 68ch; }
-  ul, ol { max-width: 68ch; }
-
-  .shell {
-    display: grid;
-    grid-template-columns: 260px minmax(0, 1fr);
-    min-height: 100vh;
-  }
-
-  .topbar {
-    display: none;
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    background: var(--bg-elevated);
-    border-bottom: 1px solid var(--border);
-    padding: 0.7rem 1rem;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .topbar-title {
-    font-family: var(--font-display);
-    font-size: 0.95rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: var(--accent-strong);
-  }
-  #nav-toggle { display: none; }
-  .nav-toggle-btn {
-    font-family: var(--font-display);
-    background: transparent;
-    border: 1px solid var(--border);
-    color: var(--text);
-    padding: 0.4rem 0.7rem;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 0.85rem;
-  }
-
-  nav.toc {
-    position: sticky;
-    top: 0;
-    align-self: start;
-    height: 100vh;
-    overflow-y: auto;
-    padding: 2rem 1.4rem 3rem;
-    background: var(--bg-elevated);
-    border-right: 1px solid var(--border);
-  }
-  .toc-home {
-    display: inline-block;
-    font-family: var(--font-display);
-    font-size: 0.8rem;
-    color: var(--text-dim);
-    margin-bottom: 1.1rem;
-  }
-  .toc-home:hover { color: var(--accent-strong); text-decoration: none; }
-
-  .toc-brand {
-    font-family: var(--font-display);
-    font-size: 1.05rem;
-    letter-spacing: 0.03em;
-    color: var(--accent-strong);
-    margin-bottom: 0.15rem;
-  }
-  .toc-brand small {
-    display: block;
-    font-family: var(--font-body);
-    font-style: italic;
-    font-size: 0.78rem;
-    color: var(--text-faint);
-    letter-spacing: 0;
-    margin-top: 0.25rem;
-  }
-  .toc-list {
-    list-style: none;
-    margin: 1.6rem 0 0;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 0.15rem;
-  }
-  .toc-list a {
-    display: block;
-    color: var(--text-dim);
-    font-size: 0.88rem;
-    padding: 0.32rem 0.5rem;
-    border-radius: 4px;
-    border-left: 2px solid transparent;
-  }
-  .toc-list a:hover {
-    color: var(--text);
-    text-decoration: none;
-    background: rgba(224,167,82,0.08);
-    border-left-color: var(--accent);
-  }
-  .toc-num {
-    font-family: var(--font-mono);
-    color: var(--text-faint);
-    font-size: 0.78rem;
-    margin-right: 0.45rem;
-  }
-
-  main {
-    padding: 3.2rem clamp(1.2rem, 4vw, 4rem) 6rem;
-    max-width: 900px;
-  }
-
-  header.hero {
-    margin-bottom: 3rem;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid var(--border);
-  }
-  .strata {
-    height: 10px;
-    width: 100%;
-    border-radius: 3px;
-    margin-bottom: 1.6rem;
-    background: repeating-linear-gradient(
-      90deg,
-      var(--accent) 0 6%,
-      var(--accent-2) 6% 11%,
-      var(--border-soft) 11% 18%,
-      var(--accent) 18% 24%,
-      var(--border-soft) 24% 34%,
-      var(--accent-2) 34% 40%,
-      var(--accent) 40% 48%,
-      var(--border-soft) 48% 58%,
-      var(--accent-2) 58% 63%,
-      var(--accent) 63% 72%,
-      var(--border-soft) 72% 82%,
-      var(--accent-2) 82% 90%,
-      var(--accent) 90% 100%
-    );
-    opacity: 0.85;
-  }
-  .eyebrow {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.14em;
-    font-size: 0.72rem;
-    color: var(--accent);
-    margin-bottom: 0.6rem;
-  }
-  h1.title {
-    font-size: clamp(2rem, 4.2vw, 2.9rem);
-    margin: 0 0 0.7rem;
-    line-height: 1.1;
-  }
-  .subtitle {
-    color: var(--text-dim);
-    font-size: 1.08rem;
-    max-width: 62ch;
-    margin: 0;
-  }
-
-  .langbar {
-    margin: 1.8rem 0 0;
-    padding-top: 1.2rem;
-    border-top: 1px solid var(--border-soft);
-  }
-  .langbar-label {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    font-size: 0.68rem;
-    color: var(--text-faint);
-    margin-bottom: 0.55rem;
-  }
-  .langbar-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem 0.4rem;
-  }
-  .langbar-list a, .langbar-list span {
-    font-family: var(--font-display);
-    font-size: 0.78rem;
-    padding: 0.18rem 0.55rem;
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    color: var(--text-dim);
-    background: var(--bg-card);
-  }
-  .langbar-list a:hover {
-    text-decoration: none;
-    color: var(--text);
-    border-color: var(--accent);
-  }
-  .langbar-list span {
-    color: #14110d;
-    background: var(--accent);
-    border-color: var(--accent);
-  }
-  :root[data-theme="light"] .langbar-list span { color: #efe9da; }
-
-  section {
-    margin-bottom: 3.6rem;
-    scroll-margin-top: 1.5rem;
-  }
-  .section-head {
-    display: flex;
-    align-items: baseline;
-    gap: 0.7rem;
-    margin-bottom: 0.3rem;
-  }
-  .section-num {
-    font-family: var(--font-mono);
-    color: var(--accent);
-    font-size: 0.95rem;
-  }
-  h2 {
-    font-size: 1.55rem;
-    margin: 0;
-  }
-  .section-dek {
-    color: var(--text-dim);
-    font-size: 0.98rem;
-    margin: 0.3rem 0 1.5rem;
-    max-width: 62ch;
-  }
-
-  .callout {
-    border-left: 3px solid var(--accent);
-    background: var(--bg-card);
-    padding: 0.95rem 1.2rem;
-    border-radius: 0 6px 6px 0;
-    margin: 1.2rem 0;
-    font-size: 0.95rem;
-  }
-  .callout strong { color: var(--accent-strong); }
-  .callout.warn { border-left-color: var(--danger); }
-  .callout-label {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    font-size: 0.72rem;
-    color: var(--accent);
-    margin-bottom: 0.35rem;
-  }
-  .callout.warn .callout-label { color: var(--danger); }
-
-  .currency-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 0.9rem;
-    margin: 1.4rem 0;
-  }
-  .cur-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-top: 3px solid var(--dot);
-    border-radius: 6px;
-    padding: 0.95rem 1rem 1.05rem;
-  }
-  .cur-card h4 {
-    margin: 0 0 0.5rem;
-    font-size: 0.98rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-  .dot {
-    width: 9px; height: 9px; border-radius: 50%;
-    background: var(--dot);
-    flex: none;
-    box-shadow: 0 0 0 3px color-mix(in srgb, var(--dot) 20%, transparent);
-  }
-  .cur-card p {
-    margin: 0.15rem 0;
-    font-size: 0.84rem;
-    color: var(--text-dim);
-    max-width: none;
-  }
-  .cur-card p b { color: var(--text); font-weight: 600; }
-
-  .table-wrap {
-    overflow-x: auto;
-    margin: 1.2rem 0;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-  }
-  table {
-    border-collapse: collapse;
-    width: 100%;
-    min-width: 460px;
-    font-size: 0.9rem;
-  }
-  thead th {
-    text-align: left;
-    font-family: var(--font-display);
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
-    font-size: 0.72rem;
-    color: var(--text-dim);
-    background: var(--bg-elevated);
-    padding: 0.6rem 0.85rem;
-    border-bottom: 1px solid var(--border);
-    white-space: nowrap;
-  }
-  tbody td {
-    padding: 0.55rem 0.85rem;
-    border-bottom: 1px solid var(--border-soft);
-    font-variant-numeric: tabular-nums;
-    color: var(--text);
-  }
-  tbody tr:last-child td { border-bottom: none; }
-  tbody tr:nth-child(even) { background: color-mix(in srgb, var(--accent) 3%, transparent); }
-  td.num, th.num { font-family: var(--font-mono); }
-  td.strong { color: var(--accent-strong); font-weight: 600; }
-
-  .strategy-track {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 1px;
-    background: var(--border);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    margin: 1.4rem 0;
-  }
-  .strategy-stage {
-    background: var(--bg-card);
-    padding: 1rem 1.1rem;
-  }
-  .strategy-stage .stage-label {
-    font-family: var(--font-display);
-    font-size: 0.72rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--accent);
-    margin-bottom: 0.4rem;
-  }
-  .strategy-stage ul {
-    margin: 0;
-    padding-left: 1.1rem;
-    font-size: 0.86rem;
-    color: var(--text-dim);
-  }
-  .strategy-stage li { margin-bottom: 0.25rem; }
-
-  footer.doc-footer {
-    margin-top: 4rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--border);
-    color: var(--text-faint);
-    font-size: 0.8rem;
-  }
-
-  @media (max-width: 880px) {
-    .shell { grid-template-columns: 1fr; }
-    .topbar { display: flex; }
-    nav.toc {
-      position: fixed;
-      inset: 0 20% 0 0;
-      top: 52px;
-      height: calc(100vh - 52px);
-      transform: translateX(-100%);
-      transition: transform 0.22s ease;
-      z-index: 15;
-      box-shadow: var(--shadow);
-    }
-    #nav-toggle:checked ~ .shell nav.toc {
-      transform: translateX(0);
-    }
-    main { padding: 2rem 1.2rem 5rem; }
-  }
-</style>
+<meta property="og:title" content="Clicker Ore Game - 玩家指南">
+<meta property="og:description" content="礦坑是怎麼運作的：十字鎬、寵物、魔像、工人、附魔、技能、角色與裝備、競技場、覺醒、昇華、首領、深淵和商店，簡明扼要。">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810540/eb2e374e04f82369c54742fa6ed9213c8594e4ec/header.jpg">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_zh_hant.html">
+<link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_en.html">
+<link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_tr.html">
+<link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_fr.html">
+<link rel="alternate" hreflang="it" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_it.html">
+<link rel="alternate" hreflang="de" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_de.html">
+<link rel="alternate" hreflang="es" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_es.html">
+<link rel="alternate" hreflang="es-419" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_es_la.html">
+<link rel="alternate" hreflang="pt-BR" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_pt_br.html">
+<link rel="alternate" hreflang="pl" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_pl.html">
+<link rel="alternate" hreflang="ru" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ru.html">
+<link rel="alternate" hreflang="uk" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_uk.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_zh_hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_zh_hant.html">
+<link rel="alternate" hreflang="ja" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ja.html">
+<link rel="alternate" hreflang="ko" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ko.html">
+<link rel="alternate" hreflang="th" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_th.html">
+<link rel="alternate" hreflang="vi" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_vi.html">
+<link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_id.html">
+<link rel="alternate" hreflang="x-default" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_en.html">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
-<input type="checkbox" id="nav-toggle">
-
 <div class="topbar">
-  <a class="topbar-title" href="index.html">&#9935; Clicker Ore Game</a>
-  <label class="nav-toggle-btn" for="nav-toggle">目錄</label>
+  <div class="topbar-inner">
+    <a class="topbar-brand" href="zh_hant/"><span lang="en" translate="no">Clicker Ore</span></a>
+    <nav class="topbar-nav" aria-label="Clicker Ore"><a href="zh_hant/">首頁</a><a href="zh_hant/#guide">指南</a><a href="zh_hant/#legal">法律資訊</a></nav>
+    <div class="topbar-end"><a class="btn sm topbar-cta" href="https://store.steampowered.com/app/3810540/">Steam</a><details class="lang-menu"><summary aria-label="語言: 繁體中文"><img src="/assets/flags/zh_hant.svg" alt="" width="24" height="16"><span>ZH</span></summary><ul class="lang-list"><li><a href="player_guide_en.html" hreflang="en" lang="en"><img src="/assets/flags/en.svg" alt="" width="24" height="16" loading="lazy"><span>English</span></a></li><li><a href="player_guide_tr.html" hreflang="tr" lang="tr"><img src="/assets/flags/tr.svg" alt="" width="24" height="16" loading="lazy"><span>Türkçe</span></a></li><li><a href="player_guide_fr.html" hreflang="fr" lang="fr"><img src="/assets/flags/fr.svg" alt="" width="24" height="16" loading="lazy"><span>Français</span></a></li><li><a href="player_guide_it.html" hreflang="it" lang="it"><img src="/assets/flags/it.svg" alt="" width="24" height="16" loading="lazy"><span>Italiano</span></a></li><li><a href="player_guide_de.html" hreflang="de" lang="de"><img src="/assets/flags/de.svg" alt="" width="24" height="16" loading="lazy"><span>Deutsch</span></a></li><li><a href="player_guide_es.html" hreflang="es" lang="es"><img src="/assets/flags/es.svg" alt="" width="24" height="16" loading="lazy"><span>Español (España)</span></a></li><li><a href="player_guide_es_la.html" hreflang="es-419" lang="es-419"><img src="/assets/flags/es_la.svg" alt="" width="24" height="16" loading="lazy"><span>Español (Latinoamérica)</span></a></li><li><a href="player_guide_pt_br.html" hreflang="pt-BR" lang="pt-BR"><img src="/assets/flags/pt_br.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Brasil)</span></a></li><li><a href="player_guide_pl.html" hreflang="pl" lang="pl"><img src="/assets/flags/pl.svg" alt="" width="24" height="16" loading="lazy"><span>Polski</span></a></li><li><a href="player_guide_ru.html" hreflang="ru" lang="ru"><img src="/assets/flags/ru.svg" alt="" width="24" height="16" loading="lazy"><span>Русский</span></a></li><li><a href="player_guide_uk.html" hreflang="uk" lang="uk"><img src="/assets/flags/uk.svg" alt="" width="24" height="16" loading="lazy"><span>Українська</span></a></li><li><a href="player_guide_zh_hans.html" hreflang="zh-Hans" lang="zh-Hans"><img src="/assets/flags/zh_hans.svg" alt="" width="24" height="16" loading="lazy"><span>简体中文</span></a></li><li><a href="player_guide_zh_hant.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="page"><img src="/assets/flags/zh_hant.svg" alt="" width="24" height="16" loading="lazy"><span>繁體中文</span></a></li><li><a href="player_guide_ja.html" hreflang="ja" lang="ja"><img src="/assets/flags/ja.svg" alt="" width="24" height="16" loading="lazy"><span>日本語</span></a></li><li><a href="player_guide_ko.html" hreflang="ko" lang="ko"><img src="/assets/flags/ko.svg" alt="" width="24" height="16" loading="lazy"><span>한국어</span></a></li><li><a href="player_guide_th.html" hreflang="th" lang="th"><img src="/assets/flags/th.svg" alt="" width="24" height="16" loading="lazy"><span>ไทย</span></a></li><li><a href="player_guide_vi.html" hreflang="vi" lang="vi"><img src="/assets/flags/vi.svg" alt="" width="24" height="16" loading="lazy"><span>Tiếng Việt</span></a></li><li><a href="player_guide_id.html" hreflang="id" lang="id"><img src="/assets/flags/id.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Indonesia</span></a></li></ul></details></div>
+  </div>
 </div>
-
-<div class="shell">
-  <nav class="toc" aria-label="目錄">
-    <a class="toc-home" href="index.html">← 首頁</a>
-    <div class="toc-brand">Clicker Ore Game<small>玩家指南</small></div>
-    <ul class="toc-list">
-      <li><a href="#start"><span class="toc-num">01</span>從哪裡開始</a></li>
-      <li><a href="#currencies"><span class="toc-num">02</span>貨幣</a></li>
-      <li><a href="#damage"><span class="toc-num">03</span>傷害與爆擊</a></li>
-      <li><a href="#equipment"><span class="toc-num">04</span>十字鎬、護甲與寵物</a></li>
-      <li><a href="#golems"><span class="toc-num">05</span>魔像</a></li>
-      <li><a href="#temperature"><span class="toc-num">06</span>熱度</a></li>
-      <li><a href="#workers"><span class="toc-num">07</span>工人</a></li>
-      <li><a href="#enchantments"><span class="toc-num">08</span>附魔</a></li>
-      <li><a href="#floors"><span class="toc-num">09</span>樓層與礦石</a></li>
-      <li><a href="#weather"><span class="toc-num">10</span>天氣</a></li>
-      <li><a href="#skills"><span class="toc-num">11</span>技能與稱號</a></li>
-      <li><a href="#character"><span class="toc-num">12</span>角色與裝備</a></li>
-      <li><a href="#arena"><span class="toc-num">13</span>競技場</a></li>
-      <li><a href="#tasks"><span class="toc-num">14</span>任務</a></li>
-      <li><a href="#trade"><span class="toc-num">15</span>商人</a></li>
-      <li><a href="#extras"><span class="toc-num">16</span>免費獎勵</a></li>
-      <li><a href="#awakening"><span class="toc-num">17</span>覺醒</a></li>
-      <li><a href="#ascension"><span class="toc-num">18</span>昇華</a></li>
-      <li><a href="#dungeons"><span class="toc-num">19</span>首領與深淵</a></li>
-      <li><a href="#store"><span class="toc-num">20</span>商店與成就</a></li>
-      <li><a href="#progress"><span class="toc-num">21</span>進度與社群</a></li>
-    </ul>
+<main class="wrap" id="top">
+<div class="guide">
+  <nav class="guide-toc" aria-label="目錄">
+    <p class="toc-label">目錄</p>
+    <ol>
+      <li><a href="#start"><span class="toc-num">01</span><span>從哪裡開始</span></a></li>
+      <li><a href="#currencies"><span class="toc-num">02</span><span>貨幣</span></a></li>
+      <li><a href="#damage"><span class="toc-num">03</span><span>傷害與爆擊</span></a></li>
+      <li><a href="#equipment"><span class="toc-num">04</span><span>十字鎬、護甲與寵物</span></a></li>
+      <li><a href="#golems"><span class="toc-num">05</span><span>魔像</span></a></li>
+      <li><a href="#temperature"><span class="toc-num">06</span><span>熱度</span></a></li>
+      <li><a href="#workers"><span class="toc-num">07</span><span>工人</span></a></li>
+      <li><a href="#enchantments"><span class="toc-num">08</span><span>附魔</span></a></li>
+      <li><a href="#floors"><span class="toc-num">09</span><span>樓層與礦石</span></a></li>
+      <li><a href="#weather"><span class="toc-num">10</span><span>天氣</span></a></li>
+      <li><a href="#skills"><span class="toc-num">11</span><span>技能與稱號</span></a></li>
+      <li><a href="#character"><span class="toc-num">12</span><span>角色與裝備</span></a></li>
+      <li><a href="#arena"><span class="toc-num">13</span><span>競技場</span></a></li>
+      <li><a href="#tasks"><span class="toc-num">14</span><span>任務</span></a></li>
+      <li><a href="#trade"><span class="toc-num">15</span><span>商人</span></a></li>
+      <li><a href="#extras"><span class="toc-num">16</span><span>免費獎勵</span></a></li>
+      <li><a href="#awakening"><span class="toc-num">17</span><span>覺醒</span></a></li>
+      <li><a href="#ascension"><span class="toc-num">18</span><span>昇華</span></a></li>
+      <li><a href="#dungeons"><span class="toc-num">19</span><span>首領與深淵</span></a></li>
+      <li><a href="#store"><span class="toc-num">20</span><span>商店與成就</span></a></li>
+      <li><a href="#progress"><span class="toc-num">21</span><span>進度與社群</span></a></li>
+    </ol>
   </nav>
-
-  <main>
-    <header class="hero">
-      <div class="strata" role="presentation"></div>
-      <div class="eyebrow">玩家指南 - 2026-10-28</div>
-      <h1 class="title">整座礦坑，<br>一文講完</h1>
-      <p class="subtitle">每個系統有什麼用，時間該花在哪裡。沒有數字和公式，只講你需要知道的。</p>
-      <div class="langbar">
-        <div class="langbar-label">語言</div>
-        <div class="langbar-list"><a href="player_guide_en.html" hreflang="en">English</a><a href="player_guide_tr.html" hreflang="tr">Türkçe</a><a href="player_guide_de.html" hreflang="de">Deutsch</a><a href="player_guide_fr.html" hreflang="fr">Français</a><a href="player_guide_es.html" hreflang="es">Español</a><a href="player_guide_es_la.html" hreflang="es-419">Español (Latinoamérica)</a><a href="player_guide_it.html" hreflang="it">Italiano</a><a href="player_guide_pl.html" hreflang="pl">Polski</a><a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a><a href="player_guide_ru.html" hreflang="ru">Русский</a><a href="player_guide_uk.html" hreflang="uk">Українська</a><a href="player_guide_ja.html" hreflang="ja">日本語</a><a href="player_guide_ko.html" hreflang="ko">한국어</a><a href="player_guide_zh_hans.html" hreflang="zh-Hans">简体中文</a><span>繁體中文</span><a href="player_guide_th.html" hreflang="th">ไทย</a><a href="player_guide_id.html" hreflang="id">Bahasa Indonesia</a><a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a></div>
-      </div>
+  <div class="guide-main">
+    <header class="guide-head">
+      <a class="kicker" href="zh_hant/" lang="en" translate="no">Clicker Ore</a>
+      <h1>整座礦坑，<br>一文講完</h1>
+      <p class="lede">每個系統有什麼用，時間該花在哪裡。沒有數字和公式，只講你需要知道的。</p>
     </header>
-
-    <section id="start">
+    <details class="guide-toc-mobile">
+      <summary>目錄</summary>
+      <ol>
+      <li><a href="#start"><span class="toc-num">01</span><span>從哪裡開始</span></a></li>
+      <li><a href="#currencies"><span class="toc-num">02</span><span>貨幣</span></a></li>
+      <li><a href="#damage"><span class="toc-num">03</span><span>傷害與爆擊</span></a></li>
+      <li><a href="#equipment"><span class="toc-num">04</span><span>十字鎬、護甲與寵物</span></a></li>
+      <li><a href="#golems"><span class="toc-num">05</span><span>魔像</span></a></li>
+      <li><a href="#temperature"><span class="toc-num">06</span><span>熱度</span></a></li>
+      <li><a href="#workers"><span class="toc-num">07</span><span>工人</span></a></li>
+      <li><a href="#enchantments"><span class="toc-num">08</span><span>附魔</span></a></li>
+      <li><a href="#floors"><span class="toc-num">09</span><span>樓層與礦石</span></a></li>
+      <li><a href="#weather"><span class="toc-num">10</span><span>天氣</span></a></li>
+      <li><a href="#skills"><span class="toc-num">11</span><span>技能與稱號</span></a></li>
+      <li><a href="#character"><span class="toc-num">12</span><span>角色與裝備</span></a></li>
+      <li><a href="#arena"><span class="toc-num">13</span><span>競技場</span></a></li>
+      <li><a href="#tasks"><span class="toc-num">14</span><span>任務</span></a></li>
+      <li><a href="#trade"><span class="toc-num">15</span><span>商人</span></a></li>
+      <li><a href="#extras"><span class="toc-num">16</span><span>免費獎勵</span></a></li>
+      <li><a href="#awakening"><span class="toc-num">17</span><span>覺醒</span></a></li>
+      <li><a href="#ascension"><span class="toc-num">18</span><span>昇華</span></a></li>
+      <li><a href="#dungeons"><span class="toc-num">19</span><span>首領與深淵</span></a></li>
+      <li><a href="#store"><span class="toc-num">20</span><span>商店與成就</span></a></li>
+      <li><a href="#progress"><span class="toc-num">21</span><span>進度與社群</span></a></li>
+      </ol>
+    </details>
+    <section class="guide-section" id="start">
       <div class="section-head"><span class="section-num">01</span><h2>從哪裡開始</h2></div>
       <p class="section-dek">你挖得越深，遊戲就越會一點一點打開它的系統。</p>
       <div class="strategy-track">
@@ -569,57 +149,56 @@
           每個新系統第一次開放時，都會有一段簡短教學來介紹。會讓畫面變暗的步驟都有跳過按鈕。
         </div>
     </section>
-
-    <section id="currencies">
+    <section class="guide-section" id="currencies">
       <div class="section-head"><span class="section-num">02</span><h2>貨幣</h2></div>
       <p class="section-dek">每一種都支撐著不同的系統。</p>
       <div class="currency-grid">
-        <div class="cur-card" style="--dot:var(--cur-gold)">
+        <div class="cur-card cur-gold">
           <h4><span class="dot"></span>金幣</h4>
           <p>靠<b>敲碎礦石</b>取得；工人、離線時間、每小時免費金幣、任務、黃金氣球、時間跳躍和幸運轉盤也會帶來金幣。</p>
           <p>用於十字鎬、升級和物品技能。</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-diamond)">
+        <div class="cur-card cur-diamond">
           <h4><span class="dot"></span>鑽石</h4>
           <p>來自<b>商店</b>、促銷兌換碼、競技場賽季獎勵和幸運轉盤。</p>
           <p>用於寵物、魔像、無限物品、時間跳躍、寶箱、鑰匙禮包、競技場額外進攻和市集刷新。</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-essence)">
+        <div class="cur-card cur-essence">
           <h4><span class="dot"></span>精華</h4>
           <p>是<b>覺醒</b>的獎勵；首領、任務、商人、商店禮包和幸運轉盤也會給一些。</p>
           <p>用於永久的覺醒屬性。</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-taskium)">
+        <div class="cur-card cur-taskium">
           <h4><span class="dot"></span>Taskium</h4>
           <p>每次點擊礦石都會攢下一點，幸運轉盤也會給一些。</p>
           <p>用於接受任務和重新刷新任務。</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-key)">
+        <div class="cur-card cur-key">
           <h4><span class="dot"></span>地城鑰匙</h4>
           <p>商店每天一把免費，此外來自鑽石、商店禮包和幸運轉盤。</p>
           <p>用於進入首領戰。</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-skillstone)">
+        <div class="cur-card cur-skillstone">
           <h4><span class="dot"></span>技能石</h4>
           <p>來自商人、商店禮包和幸運轉盤。</p>
           <p>用於強化主動技能。</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-orestone)">
+        <div class="cur-card cur-orestone">
           <h4><span class="dot"></span>礦石結晶</h4>
           <p>每塊敲碎的礦石都會掉落，成就、首領、深淵挑戰、時間跳躍和幸運轉盤也會給。</p>
           <p>用於兌換及其手續費、製作附魔和升級工人。</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-abysskey)">
+        <div class="cur-card cur-abysskey">
           <h4><span class="dot"></span>深淵鑰匙</h4>
           <p>商店每天一把免費，此外來自鑽石和商店禮包。</p>
           <p>用於進入深淵挑戰。</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-pureessence)">
+        <div class="cur-card cur-pureessence">
           <h4><span class="dot"></span>純淨精華</h4>
           <p>是<b>昇華</b>的獎勵，別處拿不到。</p>
           <p>只用於昇華屬性。</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-elementium)">
+        <div class="cur-card cur-elementium">
           <h4><span class="dot"></span>Elementium</h4>
           <p>在商人處用收集到的元素或礦石結晶製成；在鐵匠出售裝備也能獲得。</p>
           <p>用於角色和水晶的屬性，以及市集裡的物品。</p>
@@ -630,8 +209,7 @@
           鑽石、地城鑰匙和深淵鑰匙保存在伺服器上；要花掉它們需要連線。
         </div>
     </section>
-
-    <section id="damage">
+    <section class="guide-section" id="damage">
       <div class="section-head"><span class="section-num">03</span><h2>傷害與爆擊</h2></div>
       <p class="section-dek">兩條獨立的傷害來源，以及把它們成倍放大的爆擊。</p>
       <ul>
@@ -643,8 +221,7 @@
           <li>魔像、祝福和每日加成還會在此之上疊加各自的增益。效果狀態面板會列出所有生效中的效果及其來源。</li>
         </ul>
     </section>
-
-    <section id="equipment">
+    <section class="guide-section" id="equipment">
       <div class="section-head"><span class="section-num">04</span><h2>十字鎬、護甲與寵物</h2></div>
       <p class="section-dek">你的傷害和生存能力的基礎。</p>
       <ul>
@@ -663,8 +240,7 @@
           覺醒會重新鎖住十字鎬，並重置護甲和寵物的升級以及十字鎬精通。寵物本身仍然屬於你。
         </div>
     </section>
-
-    <section id="golems">
+    <section class="guide-section" id="golems">
       <div class="section-head"><span class="section-num">05</span><h2>魔像</h2></div>
       <p class="section-dek">只會讓你變得更強的石頭夥伴。</p>
       <ul>
@@ -674,8 +250,7 @@
           <li>魔像永遠不會被重置：覺醒不會，昇華也不會。</li>
         </ul>
     </section>
-
-    <section id="temperature">
+    <section class="guide-section" id="temperature">
       <div class="section-head"><span class="section-num">06</span><h2>熱度</h2></div>
       <p class="section-dek">越往深處越熱，而熱度會悄悄削掉你的傷害。</p>
       <p>如果耐熱跟不上樓層溫度，你的傷害就會像被融掉一樣下降。護甲面板裡有耐熱的自動購買開關。熱度只存在於主礦坑，部分天氣事件會暫時改變它。</p>
@@ -684,8 +259,7 @@
           礦石突然敲不動的那堵牆，多半就是熱度。在把錢花到別處之前，先看一眼熱度條。
         </div>
     </section>
-
-    <section id="workers">
+    <section class="guide-section" id="workers">
       <div class="section-head"><span class="section-num">07</span><h2>工人</h2></div>
       <p class="section-dek">在遊戲開著時替你挖礦的幫手。</p>
       <ul>
@@ -698,8 +272,7 @@
           工人只在遊戲開著時賺取收益。覺醒會保留他們的等級，但會清空未領取的收益。
         </div>
     </section>
-
-    <section id="enchantments">
+    <section class="guide-section" id="enchantments">
       <div class="section-head"><span class="section-num">08</span><h2>附魔</h2></div>
       <p class="section-dek">用挖到的材料製作附魔，裝到十字鎬、護甲和寵物上。</p>
       <ul>
@@ -713,8 +286,7 @@
           覺醒絕不會刪除附魔；被重新鎖住的物品上的附魔會回到背包。
         </div>
     </section>
-
-    <section id="floors">
+    <section class="guide-section" id="floors">
       <div class="section-head"><span class="section-num">09</span><h2>樓層與礦石</h2></div>
       <p class="section-dek">每一層都比上一層難一點，也更划算一點。</p>
       <ul>
@@ -731,14 +303,12 @@
           粉塵和碎片在你到達過的最深樓層附近掉得最好；待在低得多的地方，機率會明顯下降。
         </div>
     </section>
-
-    <section id="weather">
+    <section class="guide-section" id="weather">
       <div class="section-head"><span class="section-num">10</span><h2>天氣</h2></div>
       <p class="section-dek">礦坑也有自己的脾氣。</p>
       <p>越往深處挖，主礦坑裡就會解鎖天氣事件。每個事件會持續一段時間，並帶來各自的附加效果；有些還會改變樓層溫度。事件不會重疊，兩次事件之間總會有一段平靜期。</p>
     </section>
-
-    <section id="skills">
+    <section class="guide-section" id="skills">
       <div class="section-head"><span class="section-num">11</span><h2>技能與稱號</h2></div>
       <p class="section-dek">限時強化，以及往下挖就會自己到手的加成。</p>
       <ul>
@@ -750,8 +320,7 @@
           先用超載，再用你想放大的技能，例如黃金狂熱。之後時光倒流會縮短上一個技能的冷卻。
         </div>
     </section>
-
-    <section id="character">
+    <section class="guide-section" id="character">
       <div class="section-head"><span class="section-num">12</span><h2>角色與裝備</h2></div>
       <p class="section-dek">第二條成長路線，為競技場而生。</p>
       <ul>
@@ -766,8 +335,7 @@
           角色、裝備和你的競技場積分，在覺醒和昇華之後都會保留。
         </div>
     </section>
-
-    <section id="arena">
+    <section class="guide-section" id="arena">
       <div class="section-head"><span class="section-num">13</span><h2>競技場</h2></div>
       <p class="section-dek">進攻其他玩家的水晶，在賽季排名中往上爬。</p>
       <ul>
@@ -779,8 +347,7 @@
           <li>每個賽季為期一個月。賽季結束時積分重置，排名靠前的玩家獲得鑽石，前三名贏得永久獎章，第一名還會得到賽季冠軍稱號。</li>
         </ul>
     </section>
-
-    <section id="tasks">
+    <section class="guide-section" id="tasks">
       <div class="section-head"><span class="section-num">14</span><h2>任務</h2></div>
       <p class="section-dek">把點擊變成第二份收入的支線。</p>
       <ul>
@@ -788,14 +355,12 @@
           <li><strong>每日任務</strong>每天刷新，完成時會給短時強化。別忘了在面板裡領取獎勵。</li>
         </ul>
     </section>
-
-    <section id="trade">
+    <section class="guide-section" id="trade">
       <div class="section-head"><span class="section-num">15</span><h2>商人</h2></div>
       <p class="section-dek">把多餘資源換成有用東西的地方。</p>
       <p>你可以把礦石結晶換成精華、技能石或Elementium，把收集到的元素變成Elementium，把附魔材料和強化石向上兌換一檔，也能分解不想要的附魔。兌換手續費用礦石結晶支付。換技能石是不在商店花錢也能強化技能的途徑。</p>
     </section>
-
-    <section id="extras">
+    <section class="guide-section" id="extras">
       <div class="section-head"><span class="section-num">16</span><h2>免費獎勵</h2></div>
       <p class="section-dek">只要你露個面就能拿到的資源。</p>
       <ul>
@@ -810,8 +375,7 @@
           <li><strong>優惠碼</strong> - 我們在公告裡發布的兌換碼可以在設定選單中使用。</li>
         </ul>
     </section>
-
-    <section id="awakening">
+    <section class="guide-section" id="awakening">
       <div class="section-head"><span class="section-num">17</span><h2>覺醒</h2></div>
       <p class="section-dek">把這一輪的進度換成永久的力量。</p>
       <ul>
@@ -831,8 +395,7 @@
           在覺醒之前多打下幾層，通常比馬上接著再做一次覺醒更划算。
         </div>
     </section>
-
-    <section id="ascension">
+    <section class="guide-section" id="ascension">
       <div class="section-head"><span class="section-num">18</span><h2>昇華</h2></div>
       <p class="section-dek">疊在覺醒之上的第二層。</p>
       <ul>
@@ -847,8 +410,7 @@
           昇華加速的不是單獨一輪，而是整個循環。當精華屬性變貴、再做一次覺醒也提升不大時，就值得了。
         </div>
     </section>
-
-    <section id="dungeons">
+    <section class="guide-section" id="dungeons">
       <div class="section-head"><span class="section-num">19</span><h2>首領與深淵</h2></div>
       <p class="section-dek">主礦坑之外的兩種限時挑戰。</p>
       <ul>
@@ -864,8 +426,7 @@
           如果首領倒下之前時間就到了，你拿不到獎勵，鑰匙也沒了。
         </div>
     </section>
-
-    <section id="store">
+    <section class="guide-section" id="store">
       <div class="section-head"><span class="section-num">20</span><h2>商店與成就</h2></div>
       <p class="section-dek">鑽石、鑰匙、禮包、尊爵、時間跳躍、寶箱、魔像，以及永久的無限物品。</p>
       <ul>
@@ -879,8 +440,7 @@
           <li><strong>成就</strong>給出的獎勵需要你自己領取。</li>
         </ul>
     </section>
-
-    <section id="progress">
+    <section class="guide-section" id="progress">
       <div class="section-head"><span class="section-num">21</span><h2>進度與社群</h2></div>
       <p class="section-dek">在哪裡查看這一輪、進度如何被保住，以及如何分享它。</p>
       <ul>
@@ -893,10 +453,15 @@
           <li>在效能較弱的電腦上，於設定中關閉<strong>使用陰影</strong>可以提升效能。</li>
         </ul>
     </section>
-
-    <footer class="doc-footer">遊戲會隨更新變化；本指南提供整體概覽。以真實貨幣販售的商品，價格由 Steam 以你所在地區的貨幣顯示。</footer>
-  </main>
+    <p class="guide-note">遊戲會隨更新變化；本指南提供整體概覽。以真實貨幣販售的商品，價格由 Steam 以你所在地區的貨幣顯示。</p>
+  </div>
 </div>
-
+</main>
+<div class="wrap">
+  <footer class="site">
+    <span>© 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> · <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html" hreflang="en">隱私權政策</a> · <a href="terms-of-service.html" hreflang="en">服務條款</a></span>
+  </footer>
+</div>
 </body>
 </html>

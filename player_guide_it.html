@@ -2,526 +2,106 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://shared.akamai.steamstatic.com https://cdn.akamai.steamstatic.com https://shared.fastly.steamstatic.com https://shared.cloudflare.steamstatic.com; style-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Clicker Ore Game - Guida del giocatore</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clicker Ore Game - Guida del giocatore</title>
 <meta name="description" content="Come funziona la miniera: picconi, compagni, golem, lavoratori, incantesimi, abilità, personaggio ed equipaggiamento, Arena, Risveglio, Ascensione, boss, Abisso e negozio - in breve.">
-<style>
-  :root {
-    --bg: #14110d;
-    --bg-elevated: #1d1811;
-    --bg-card: #211b13;
-    --text: #ede6d8;
-    --text-dim: #a89a82;
-    --text-faint: #766a55;
-    --accent: #e0a752;
-    --accent-strong: #f2bd6e;
-    --accent-2: #7fb8ad;
-    --border: #3a2f22;
-    --border-soft: #2a2318;
-    --danger: #cf7a5a;
-    --shadow: 0 8px 24px rgba(0,0,0,0.35);
-
-    --cur-gold: #e0a752;
-    --cur-diamond: #7fd1e0;
-    --cur-essence: #b79ef0;
-    --cur-taskium: #93a8d6;
-    --cur-key: #d98a63;
-    --cur-skillstone: #7fc9a0;
-    --cur-orestone: #b5a68c;
-    --cur-abysskey: #8f7fd6;
-    --cur-pureessence: #d7bff5;
-    --cur-elementium: #e07f9e;
-
-    --font-display: "Bahnschrift", "Segoe UI Semibold", "Arial Narrow Bold", "Arial Narrow", sans-serif;
-    --font-body: "Sitka Text", "Iowan Old Style", Georgia, "Times New Roman", serif;
-    --font-mono: "Cascadia Mono", "Consolas", "SF Mono", ui-monospace, monospace;
-  }
-
-  :root[data-theme="light"] {
-    --bg: #efe9da;
-    --bg-elevated: #e6ddc8;
-    --bg-card: #f3ede0;
-    --text: #241d14;
-    --text-dim: #5c5138;
-    --text-faint: #857656;
-    --accent: #a8621a;
-    --accent-strong: #8a4e12;
-    --accent-2: #2f7a70;
-    --border: #d3c5a4;
-    --border-soft: #ddd0b1;
-    --danger: #a3492c;
-    --shadow: 0 8px 20px rgba(90,70,30,0.12);
-  }
-
-  @media (prefers-color-scheme: light) {
-    :root:not([data-theme="dark"]) {
-      --bg: #efe9da;
-      --bg-elevated: #e6ddc8;
-      --bg-card: #f3ede0;
-      --text: #241d14;
-      --text-dim: #5c5138;
-      --text-faint: #857656;
-      --accent: #a8621a;
-      --accent-strong: #8a4e12;
-      --accent-2: #2f7a70;
-      --border: #d3c5a4;
-      --border-soft: #ddd0b1;
-      --danger: #a3492c;
-      --shadow: 0 8px 20px rgba(90,70,30,0.12);
-    }
-  }
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--font-body);
-    font-size: 17px;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  ::selection { background: var(--accent); color: #14110d; }
-
-  a { color: var(--accent-strong); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  a:focus-visible, button:focus-visible, summary:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-
-  h1, h2, h3, h4 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    text-wrap: balance;
-    letter-spacing: 0.01em;
-    color: var(--text);
-  }
-
-  p { max-width: 68ch; }
-  ul, ol { max-width: 68ch; }
-
-  .shell {
-    display: grid;
-    grid-template-columns: 260px minmax(0, 1fr);
-    min-height: 100vh;
-  }
-
-  .topbar {
-    display: none;
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    background: var(--bg-elevated);
-    border-bottom: 1px solid var(--border);
-    padding: 0.7rem 1rem;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .topbar-title {
-    font-family: var(--font-display);
-    font-size: 0.95rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: var(--accent-strong);
-  }
-  #nav-toggle { display: none; }
-  .nav-toggle-btn {
-    font-family: var(--font-display);
-    background: transparent;
-    border: 1px solid var(--border);
-    color: var(--text);
-    padding: 0.4rem 0.7rem;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 0.85rem;
-  }
-
-  nav.toc {
-    position: sticky;
-    top: 0;
-    align-self: start;
-    height: 100vh;
-    overflow-y: auto;
-    padding: 2rem 1.4rem 3rem;
-    background: var(--bg-elevated);
-    border-right: 1px solid var(--border);
-  }
-  .toc-home {
-    display: inline-block;
-    font-family: var(--font-display);
-    font-size: 0.8rem;
-    color: var(--text-dim);
-    margin-bottom: 1.1rem;
-  }
-  .toc-home:hover { color: var(--accent-strong); text-decoration: none; }
-
-  .toc-brand {
-    font-family: var(--font-display);
-    font-size: 1.05rem;
-    letter-spacing: 0.03em;
-    color: var(--accent-strong);
-    margin-bottom: 0.15rem;
-  }
-  .toc-brand small {
-    display: block;
-    font-family: var(--font-body);
-    font-style: italic;
-    font-size: 0.78rem;
-    color: var(--text-faint);
-    letter-spacing: 0;
-    margin-top: 0.25rem;
-  }
-  .toc-list {
-    list-style: none;
-    margin: 1.6rem 0 0;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 0.15rem;
-  }
-  .toc-list a {
-    display: block;
-    color: var(--text-dim);
-    font-size: 0.88rem;
-    padding: 0.32rem 0.5rem;
-    border-radius: 4px;
-    border-left: 2px solid transparent;
-  }
-  .toc-list a:hover {
-    color: var(--text);
-    text-decoration: none;
-    background: rgba(224,167,82,0.08);
-    border-left-color: var(--accent);
-  }
-  .toc-num {
-    font-family: var(--font-mono);
-    color: var(--text-faint);
-    font-size: 0.78rem;
-    margin-right: 0.45rem;
-  }
-
-  main {
-    padding: 3.2rem clamp(1.2rem, 4vw, 4rem) 6rem;
-    max-width: 900px;
-  }
-
-  header.hero {
-    margin-bottom: 3rem;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid var(--border);
-  }
-  .strata {
-    height: 10px;
-    width: 100%;
-    border-radius: 3px;
-    margin-bottom: 1.6rem;
-    background: repeating-linear-gradient(
-      90deg,
-      var(--accent) 0 6%,
-      var(--accent-2) 6% 11%,
-      var(--border-soft) 11% 18%,
-      var(--accent) 18% 24%,
-      var(--border-soft) 24% 34%,
-      var(--accent-2) 34% 40%,
-      var(--accent) 40% 48%,
-      var(--border-soft) 48% 58%,
-      var(--accent-2) 58% 63%,
-      var(--accent) 63% 72%,
-      var(--border-soft) 72% 82%,
-      var(--accent-2) 82% 90%,
-      var(--accent) 90% 100%
-    );
-    opacity: 0.85;
-  }
-  .eyebrow {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.14em;
-    font-size: 0.72rem;
-    color: var(--accent);
-    margin-bottom: 0.6rem;
-  }
-  h1.title {
-    font-size: clamp(2rem, 4.2vw, 2.9rem);
-    margin: 0 0 0.7rem;
-    line-height: 1.1;
-  }
-  .subtitle {
-    color: var(--text-dim);
-    font-size: 1.08rem;
-    max-width: 62ch;
-    margin: 0;
-  }
-
-  .langbar {
-    margin: 1.8rem 0 0;
-    padding-top: 1.2rem;
-    border-top: 1px solid var(--border-soft);
-  }
-  .langbar-label {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    font-size: 0.68rem;
-    color: var(--text-faint);
-    margin-bottom: 0.55rem;
-  }
-  .langbar-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem 0.4rem;
-  }
-  .langbar-list a, .langbar-list span {
-    font-family: var(--font-display);
-    font-size: 0.78rem;
-    padding: 0.18rem 0.55rem;
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    color: var(--text-dim);
-    background: var(--bg-card);
-  }
-  .langbar-list a:hover {
-    text-decoration: none;
-    color: var(--text);
-    border-color: var(--accent);
-  }
-  .langbar-list span {
-    color: #14110d;
-    background: var(--accent);
-    border-color: var(--accent);
-  }
-  :root[data-theme="light"] .langbar-list span { color: #efe9da; }
-
-  section {
-    margin-bottom: 3.6rem;
-    scroll-margin-top: 1.5rem;
-  }
-  .section-head {
-    display: flex;
-    align-items: baseline;
-    gap: 0.7rem;
-    margin-bottom: 0.3rem;
-  }
-  .section-num {
-    font-family: var(--font-mono);
-    color: var(--accent);
-    font-size: 0.95rem;
-  }
-  h2 {
-    font-size: 1.55rem;
-    margin: 0;
-  }
-  .section-dek {
-    color: var(--text-dim);
-    font-size: 0.98rem;
-    margin: 0.3rem 0 1.5rem;
-    max-width: 62ch;
-  }
-
-  .callout {
-    border-left: 3px solid var(--accent);
-    background: var(--bg-card);
-    padding: 0.95rem 1.2rem;
-    border-radius: 0 6px 6px 0;
-    margin: 1.2rem 0;
-    font-size: 0.95rem;
-  }
-  .callout strong { color: var(--accent-strong); }
-  .callout.warn { border-left-color: var(--danger); }
-  .callout-label {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    font-size: 0.72rem;
-    color: var(--accent);
-    margin-bottom: 0.35rem;
-  }
-  .callout.warn .callout-label { color: var(--danger); }
-
-  .currency-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 0.9rem;
-    margin: 1.4rem 0;
-  }
-  .cur-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-top: 3px solid var(--dot);
-    border-radius: 6px;
-    padding: 0.95rem 1rem 1.05rem;
-  }
-  .cur-card h4 {
-    margin: 0 0 0.5rem;
-    font-size: 0.98rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-  .dot {
-    width: 9px; height: 9px; border-radius: 50%;
-    background: var(--dot);
-    flex: none;
-    box-shadow: 0 0 0 3px color-mix(in srgb, var(--dot) 20%, transparent);
-  }
-  .cur-card p {
-    margin: 0.15rem 0;
-    font-size: 0.84rem;
-    color: var(--text-dim);
-    max-width: none;
-  }
-  .cur-card p b { color: var(--text); font-weight: 600; }
-
-  .table-wrap {
-    overflow-x: auto;
-    margin: 1.2rem 0;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-  }
-  table {
-    border-collapse: collapse;
-    width: 100%;
-    min-width: 460px;
-    font-size: 0.9rem;
-  }
-  thead th {
-    text-align: left;
-    font-family: var(--font-display);
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
-    font-size: 0.72rem;
-    color: var(--text-dim);
-    background: var(--bg-elevated);
-    padding: 0.6rem 0.85rem;
-    border-bottom: 1px solid var(--border);
-    white-space: nowrap;
-  }
-  tbody td {
-    padding: 0.55rem 0.85rem;
-    border-bottom: 1px solid var(--border-soft);
-    font-variant-numeric: tabular-nums;
-    color: var(--text);
-  }
-  tbody tr:last-child td { border-bottom: none; }
-  tbody tr:nth-child(even) { background: color-mix(in srgb, var(--accent) 3%, transparent); }
-  td.num, th.num { font-family: var(--font-mono); }
-  td.strong { color: var(--accent-strong); font-weight: 600; }
-
-  .strategy-track {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 1px;
-    background: var(--border);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    margin: 1.4rem 0;
-  }
-  .strategy-stage {
-    background: var(--bg-card);
-    padding: 1rem 1.1rem;
-  }
-  .strategy-stage .stage-label {
-    font-family: var(--font-display);
-    font-size: 0.72rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--accent);
-    margin-bottom: 0.4rem;
-  }
-  .strategy-stage ul {
-    margin: 0;
-    padding-left: 1.1rem;
-    font-size: 0.86rem;
-    color: var(--text-dim);
-  }
-  .strategy-stage li { margin-bottom: 0.25rem; }
-
-  footer.doc-footer {
-    margin-top: 4rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--border);
-    color: var(--text-faint);
-    font-size: 0.8rem;
-  }
-
-  @media (max-width: 880px) {
-    .shell { grid-template-columns: 1fr; }
-    .topbar { display: flex; }
-    nav.toc {
-      position: fixed;
-      inset: 0 20% 0 0;
-      top: 52px;
-      height: calc(100vh - 52px);
-      transform: translateX(-100%);
-      transition: transform 0.22s ease;
-      z-index: 15;
-      box-shadow: var(--shadow);
-    }
-    #nav-toggle:checked ~ .shell nav.toc {
-      transform: translateX(0);
-    }
-    main { padding: 2rem 1.2rem 5rem; }
-  }
-</style>
+<meta property="og:title" content="Clicker Ore Game - Guida del giocatore">
+<meta property="og:description" content="Come funziona la miniera: picconi, compagni, golem, lavoratori, incantesimi, abilità, personaggio ed equipaggiamento, Arena, Risveglio, Ascensione, boss, Abisso e negozio - in breve.">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810540/eb2e374e04f82369c54742fa6ed9213c8594e4ec/header.jpg">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_it.html">
+<link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_en.html">
+<link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_tr.html">
+<link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_fr.html">
+<link rel="alternate" hreflang="it" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_it.html">
+<link rel="alternate" hreflang="de" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_de.html">
+<link rel="alternate" hreflang="es" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_es.html">
+<link rel="alternate" hreflang="es-419" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_es_la.html">
+<link rel="alternate" hreflang="pt-BR" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_pt_br.html">
+<link rel="alternate" hreflang="pl" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_pl.html">
+<link rel="alternate" hreflang="ru" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ru.html">
+<link rel="alternate" hreflang="uk" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_uk.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_zh_hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_zh_hant.html">
+<link rel="alternate" hreflang="ja" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ja.html">
+<link rel="alternate" hreflang="ko" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ko.html">
+<link rel="alternate" hreflang="th" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_th.html">
+<link rel="alternate" hreflang="vi" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_vi.html">
+<link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_id.html">
+<link rel="alternate" hreflang="x-default" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_en.html">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
-<input type="checkbox" id="nav-toggle">
-
 <div class="topbar">
-  <a class="topbar-title" href="index.html">&#9935; Clicker Ore Game</a>
-  <label class="nav-toggle-btn" for="nav-toggle">Indice</label>
+  <div class="topbar-inner">
+    <a class="topbar-brand" href="it/"><span lang="en" translate="no">Clicker Ore</span></a>
+    <nav class="topbar-nav" aria-label="Clicker Ore"><a href="it/">Home</a><a href="it/#guide">Guida</a><a href="it/#legal">Note legali</a></nav>
+    <div class="topbar-end"><a class="btn sm topbar-cta" href="https://store.steampowered.com/app/3810540/">Steam</a><details class="lang-menu"><summary aria-label="Lingua: Italiano"><img src="/assets/flags/it.svg" alt="" width="24" height="16"><span>IT</span></summary><ul class="lang-list"><li><a href="player_guide_en.html" hreflang="en" lang="en"><img src="/assets/flags/en.svg" alt="" width="24" height="16" loading="lazy"><span>English</span></a></li><li><a href="player_guide_tr.html" hreflang="tr" lang="tr"><img src="/assets/flags/tr.svg" alt="" width="24" height="16" loading="lazy"><span>Türkçe</span></a></li><li><a href="player_guide_fr.html" hreflang="fr" lang="fr"><img src="/assets/flags/fr.svg" alt="" width="24" height="16" loading="lazy"><span>Français</span></a></li><li><a href="player_guide_it.html" hreflang="it" lang="it" aria-current="page"><img src="/assets/flags/it.svg" alt="" width="24" height="16" loading="lazy"><span>Italiano</span></a></li><li><a href="player_guide_de.html" hreflang="de" lang="de"><img src="/assets/flags/de.svg" alt="" width="24" height="16" loading="lazy"><span>Deutsch</span></a></li><li><a href="player_guide_es.html" hreflang="es" lang="es"><img src="/assets/flags/es.svg" alt="" width="24" height="16" loading="lazy"><span>Español (España)</span></a></li><li><a href="player_guide_es_la.html" hreflang="es-419" lang="es-419"><img src="/assets/flags/es_la.svg" alt="" width="24" height="16" loading="lazy"><span>Español (Latinoamérica)</span></a></li><li><a href="player_guide_pt_br.html" hreflang="pt-BR" lang="pt-BR"><img src="/assets/flags/pt_br.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Brasil)</span></a></li><li><a href="player_guide_pl.html" hreflang="pl" lang="pl"><img src="/assets/flags/pl.svg" alt="" width="24" height="16" loading="lazy"><span>Polski</span></a></li><li><a href="player_guide_ru.html" hreflang="ru" lang="ru"><img src="/assets/flags/ru.svg" alt="" width="24" height="16" loading="lazy"><span>Русский</span></a></li><li><a href="player_guide_uk.html" hreflang="uk" lang="uk"><img src="/assets/flags/uk.svg" alt="" width="24" height="16" loading="lazy"><span>Українська</span></a></li><li><a href="player_guide_zh_hans.html" hreflang="zh-Hans" lang="zh-Hans"><img src="/assets/flags/zh_hans.svg" alt="" width="24" height="16" loading="lazy"><span>简体中文</span></a></li><li><a href="player_guide_zh_hant.html" hreflang="zh-Hant" lang="zh-Hant"><img src="/assets/flags/zh_hant.svg" alt="" width="24" height="16" loading="lazy"><span>繁體中文</span></a></li><li><a href="player_guide_ja.html" hreflang="ja" lang="ja"><img src="/assets/flags/ja.svg" alt="" width="24" height="16" loading="lazy"><span>日本語</span></a></li><li><a href="player_guide_ko.html" hreflang="ko" lang="ko"><img src="/assets/flags/ko.svg" alt="" width="24" height="16" loading="lazy"><span>한국어</span></a></li><li><a href="player_guide_th.html" hreflang="th" lang="th"><img src="/assets/flags/th.svg" alt="" width="24" height="16" loading="lazy"><span>ไทย</span></a></li><li><a href="player_guide_vi.html" hreflang="vi" lang="vi"><img src="/assets/flags/vi.svg" alt="" width="24" height="16" loading="lazy"><span>Tiếng Việt</span></a></li><li><a href="player_guide_id.html" hreflang="id" lang="id"><img src="/assets/flags/id.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Indonesia</span></a></li></ul></details></div>
+  </div>
 </div>
-
-<div class="shell">
-  <nav class="toc" aria-label="Indice">
-    <a class="toc-home" href="index.html">← Home</a>
-    <div class="toc-brand">Clicker Ore Game<small>Guida del giocatore</small></div>
-    <ul class="toc-list">
-      <li><a href="#start"><span class="toc-num">01</span>Da dove iniziare</a></li>
-      <li><a href="#currencies"><span class="toc-num">02</span>Valute</a></li>
-      <li><a href="#damage"><span class="toc-num">03</span>Danno e colpi critici</a></li>
-      <li><a href="#equipment"><span class="toc-num">04</span>Picconi, armature e compagni</a></li>
-      <li><a href="#golems"><span class="toc-num">05</span>Golem</a></li>
-      <li><a href="#temperature"><span class="toc-num">06</span>Calore</a></li>
-      <li><a href="#workers"><span class="toc-num">07</span>Lavoratori</a></li>
-      <li><a href="#enchantments"><span class="toc-num">08</span>Incantesimi</a></li>
-      <li><a href="#floors"><span class="toc-num">09</span>Piani e minerali</a></li>
-      <li><a href="#weather"><span class="toc-num">10</span>Meteo</a></li>
-      <li><a href="#skills"><span class="toc-num">11</span>Abilità e titoli</a></li>
-      <li><a href="#character"><span class="toc-num">12</span>Personaggio e Equipaggiamento</a></li>
-      <li><a href="#arena"><span class="toc-num">13</span>Arena</a></li>
-      <li><a href="#tasks"><span class="toc-num">14</span>Incarichi</a></li>
-      <li><a href="#trade"><span class="toc-num">15</span>Mercante</a></li>
-      <li><a href="#extras"><span class="toc-num">16</span>Premi gratuiti</a></li>
-      <li><a href="#awakening"><span class="toc-num">17</span>Risveglio</a></li>
-      <li><a href="#ascension"><span class="toc-num">18</span>Ascensione</a></li>
-      <li><a href="#dungeons"><span class="toc-num">19</span>Boss e Abisso</a></li>
-      <li><a href="#store"><span class="toc-num">20</span>Negozio e obiettivi</a></li>
-      <li><a href="#progress"><span class="toc-num">21</span>Progressi e community</a></li>
-    </ul>
+<main class="wrap" id="top">
+<div class="guide">
+  <nav class="guide-toc" aria-label="Indice">
+    <p class="toc-label">Indice</p>
+    <ol>
+      <li><a href="#start"><span class="toc-num">01</span><span>Da dove iniziare</span></a></li>
+      <li><a href="#currencies"><span class="toc-num">02</span><span>Valute</span></a></li>
+      <li><a href="#damage"><span class="toc-num">03</span><span>Danno e colpi critici</span></a></li>
+      <li><a href="#equipment"><span class="toc-num">04</span><span>Picconi, armature e compagni</span></a></li>
+      <li><a href="#golems"><span class="toc-num">05</span><span>Golem</span></a></li>
+      <li><a href="#temperature"><span class="toc-num">06</span><span>Calore</span></a></li>
+      <li><a href="#workers"><span class="toc-num">07</span><span>Lavoratori</span></a></li>
+      <li><a href="#enchantments"><span class="toc-num">08</span><span>Incantesimi</span></a></li>
+      <li><a href="#floors"><span class="toc-num">09</span><span>Piani e minerali</span></a></li>
+      <li><a href="#weather"><span class="toc-num">10</span><span>Meteo</span></a></li>
+      <li><a href="#skills"><span class="toc-num">11</span><span>Abilità e titoli</span></a></li>
+      <li><a href="#character"><span class="toc-num">12</span><span>Personaggio e Equipaggiamento</span></a></li>
+      <li><a href="#arena"><span class="toc-num">13</span><span>Arena</span></a></li>
+      <li><a href="#tasks"><span class="toc-num">14</span><span>Incarichi</span></a></li>
+      <li><a href="#trade"><span class="toc-num">15</span><span>Mercante</span></a></li>
+      <li><a href="#extras"><span class="toc-num">16</span><span>Premi gratuiti</span></a></li>
+      <li><a href="#awakening"><span class="toc-num">17</span><span>Risveglio</span></a></li>
+      <li><a href="#ascension"><span class="toc-num">18</span><span>Ascensione</span></a></li>
+      <li><a href="#dungeons"><span class="toc-num">19</span><span>Boss e Abisso</span></a></li>
+      <li><a href="#store"><span class="toc-num">20</span><span>Negozio e obiettivi</span></a></li>
+      <li><a href="#progress"><span class="toc-num">21</span><span>Progressi e community</span></a></li>
+    </ol>
   </nav>
-
-  <main>
-    <header class="hero">
-      <div class="strata" role="presentation"></div>
-      <div class="eyebrow">Guida del giocatore - 2026-10-28</div>
-      <h1 class="title">Tutta la miniera,<br>in breve</h1>
-      <p class="subtitle">A cosa serve ogni sistema e dove conviene spendere il tuo tempo. Niente numeri né formule: solo quello che ti serve sapere.</p>
-      <div class="langbar">
-        <div class="langbar-label">Lingua</div>
-        <div class="langbar-list"><a href="player_guide_en.html" hreflang="en">English</a><a href="player_guide_tr.html" hreflang="tr">Türkçe</a><a href="player_guide_de.html" hreflang="de">Deutsch</a><a href="player_guide_fr.html" hreflang="fr">Français</a><a href="player_guide_es.html" hreflang="es">Español</a><a href="player_guide_es_la.html" hreflang="es-419">Español (Latinoamérica)</a><span>Italiano</span><a href="player_guide_pl.html" hreflang="pl">Polski</a><a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a><a href="player_guide_ru.html" hreflang="ru">Русский</a><a href="player_guide_uk.html" hreflang="uk">Українська</a><a href="player_guide_ja.html" hreflang="ja">日本語</a><a href="player_guide_ko.html" hreflang="ko">한국어</a><a href="player_guide_zh_hans.html" hreflang="zh-Hans">简体中文</a><a href="player_guide_zh_hant.html" hreflang="zh-Hant">繁體中文</a><a href="player_guide_th.html" hreflang="th">ไทย</a><a href="player_guide_id.html" hreflang="id">Bahasa Indonesia</a><a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a></div>
-      </div>
+  <div class="guide-main">
+    <header class="guide-head">
+      <a class="kicker" href="it/" lang="en" translate="no">Clicker Ore</a>
+      <h1>Tutta la miniera,<br>in breve</h1>
+      <p class="lede">A cosa serve ogni sistema e dove conviene spendere il tuo tempo. Niente numeri né formule: solo quello che ti serve sapere.</p>
     </header>
-
-    <section id="start">
+    <details class="guide-toc-mobile">
+      <summary>Indice</summary>
+      <ol>
+      <li><a href="#start"><span class="toc-num">01</span><span>Da dove iniziare</span></a></li>
+      <li><a href="#currencies"><span class="toc-num">02</span><span>Valute</span></a></li>
+      <li><a href="#damage"><span class="toc-num">03</span><span>Danno e colpi critici</span></a></li>
+      <li><a href="#equipment"><span class="toc-num">04</span><span>Picconi, armature e compagni</span></a></li>
+      <li><a href="#golems"><span class="toc-num">05</span><span>Golem</span></a></li>
+      <li><a href="#temperature"><span class="toc-num">06</span><span>Calore</span></a></li>
+      <li><a href="#workers"><span class="toc-num">07</span><span>Lavoratori</span></a></li>
+      <li><a href="#enchantments"><span class="toc-num">08</span><span>Incantesimi</span></a></li>
+      <li><a href="#floors"><span class="toc-num">09</span><span>Piani e minerali</span></a></li>
+      <li><a href="#weather"><span class="toc-num">10</span><span>Meteo</span></a></li>
+      <li><a href="#skills"><span class="toc-num">11</span><span>Abilità e titoli</span></a></li>
+      <li><a href="#character"><span class="toc-num">12</span><span>Personaggio e Equipaggiamento</span></a></li>
+      <li><a href="#arena"><span class="toc-num">13</span><span>Arena</span></a></li>
+      <li><a href="#tasks"><span class="toc-num">14</span><span>Incarichi</span></a></li>
+      <li><a href="#trade"><span class="toc-num">15</span><span>Mercante</span></a></li>
+      <li><a href="#extras"><span class="toc-num">16</span><span>Premi gratuiti</span></a></li>
+      <li><a href="#awakening"><span class="toc-num">17</span><span>Risveglio</span></a></li>
+      <li><a href="#ascension"><span class="toc-num">18</span><span>Ascensione</span></a></li>
+      <li><a href="#dungeons"><span class="toc-num">19</span><span>Boss e Abisso</span></a></li>
+      <li><a href="#store"><span class="toc-num">20</span><span>Negozio e obiettivi</span></a></li>
+      <li><a href="#progress"><span class="toc-num">21</span><span>Progressi e community</span></a></li>
+      </ol>
+    </details>
+    <section class="guide-section" id="start">
       <div class="section-head"><span class="section-num">01</span><h2>Da dove iniziare</h2></div>
       <p class="section-dek">Il gioco apre i suoi sistemi poco a poco, man mano che scendi.</p>
       <div class="strategy-track">
@@ -569,57 +149,56 @@
           Ogni nuovo sistema viene presentato da un breve tutorial la prima volta che si apre. I passaggi che oscurano lo schermo hanno un pulsante per saltarli.
         </div>
     </section>
-
-    <section id="currencies">
+    <section class="guide-section" id="currencies">
       <div class="section-head"><span class="section-num">02</span><h2>Valute</h2></div>
       <p class="section-dek">Ognuna alimenta un sistema diverso.</p>
       <div class="currency-grid">
-        <div class="cur-card" style="--dot:var(--cur-gold)">
+        <div class="cur-card cur-gold">
           <h4><span class="dot"></span>Oro</h4>
           <p>Si guadagna <b>spaccando minerale</b>; anche lavoratori, tempo offline, oro gratis orario, incarichi, palloncini dorati, salti temporali e Giro Fortunato portano oro.</p>
           <p>Serve per picconi, potenziamenti e abilità degli oggetti.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-diamond)">
+        <div class="cur-card cur-diamond">
           <h4><span class="dot"></span>Diamante</h4>
           <p>Arriva dal <b>Negozio</b>, dai codici promozionali, dai premi di stagione dell'Arena e dal Giro Fortunato.</p>
           <p>Serve per compagni, golem, oggetti Infinity, salti temporali, bauli, pacchetti di chiavi, attacchi extra nell'Arena e rinnovi della Bottega.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-essence)">
+        <div class="cur-card cur-essence">
           <h4><span class="dot"></span>Essenza</h4>
           <p>È la ricompensa del <b>Risveglio</b>; ne danno un po' anche boss, incarichi, Mercante, pacchetti del negozio e Giro Fortunato.</p>
           <p>Serve per i parametri permanenti del Risveglio.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-taskium)">
+        <div class="cur-card cur-taskium">
           <h4><span class="dot"></span>Taskium</h4>
           <p>Se ne guadagna un po' a ogni clic su un minerale, e anche il Giro Fortunato ne dà.</p>
           <p>Serve per accettare e rigenerare gli incarichi.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-key)">
+        <div class="cur-card cur-key">
           <h4><span class="dot"></span>Chiave del dungeon</h4>
           <p>Una chiave gratis al giorno nel negozio, più diamanti, pacchetti del negozio e Giro Fortunato.</p>
           <p>Serve per entrare in uno scontro con un boss.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-skillstone)">
+        <div class="cur-card cur-skillstone">
           <h4><span class="dot"></span>Pietra dell'abilità</h4>
           <p>Arriva dal Mercante, dai pacchetti del negozio e dal Giro Fortunato.</p>
           <p>Serve per rafforzare le abilità attive.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-orestone)">
+        <div class="cur-card cur-orestone">
           <h4><span class="dot"></span>Pietra di minerale</h4>
           <p>Cade da ogni minerale spaccato, oltre che da obiettivi, boss, discese nell'Abisso, salti temporali e Giro Fortunato.</p>
           <p>Serve per gli scambi e le loro commissioni, per creare incantesimi e per potenziare i lavoratori.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-abysskey)">
+        <div class="cur-card cur-abysskey">
           <h4><span class="dot"></span>Chiave dell'abisso</h4>
           <p>Una chiave gratis al giorno nel negozio, più diamanti e pacchetti del negozio.</p>
           <p>Serve per iniziare una discesa nell'Abisso.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-pureessence)">
+        <div class="cur-card cur-pureessence">
           <h4><span class="dot"></span>Essenza pura</h4>
           <p>È la ricompensa dell'<b>Ascensione</b>; non arriva da nessun'altra parte.</p>
           <p>Serve soltanto per i parametri dell'Ascensione.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-elementium)">
+        <div class="cur-card cur-elementium">
           <h4><span class="dot"></span>Elementium</h4>
           <p>Si crea dal Mercante con gli elementi che raccogli o con la Pietra di minerale; se ne ottiene anche vendendo equipaggiamento al Fabbro.</p>
           <p>Serve per le statistiche del Personaggio e del Cristallo e per gli oggetti della Bottega.</p>
@@ -630,8 +209,7 @@
           Diamanti, chiavi del dungeon e Chiave dell'abisso sono conservati sul server; per spenderli devi essere online.
         </div>
     </section>
-
-    <section id="damage">
+    <section class="guide-section" id="damage">
       <div class="section-head"><span class="section-num">03</span><h2>Danno e colpi critici</h2></div>
       <p class="section-dek">Due fonti di danno separate e i critici che le moltiplicano.</p>
       <ul>
@@ -643,8 +221,7 @@
           <li>Golem, benedizioni e il Bonus del giorno aggiungono in più i propri potenziamenti. Il pannello Stato degli effetti elenca ogni effetto attivo e da dove arriva.</li>
         </ul>
     </section>
-
-    <section id="equipment">
+    <section class="guide-section" id="equipment">
       <div class="section-head"><span class="section-num">04</span><h2>Picconi, armature e compagni</h2></div>
       <p class="section-dek">La base del tuo danno e della tua resistenza.</p>
       <ul>
@@ -663,8 +240,7 @@
           Il Risveglio riblocca i picconi e azzera i potenziamenti di armature e compagni e la maestria dei picconi. I compagni restano comunque tuoi.
         </div>
     </section>
-
-    <section id="golems">
+    <section class="guide-section" id="golems">
       <div class="section-head"><span class="section-num">05</span><h2>Golem</h2></div>
       <p class="section-dek">Alleati di pietra che ti rendono soltanto più forte.</p>
       <ul>
@@ -674,8 +250,7 @@
           <li>I golem non si azzerano mai: né con il Risveglio né con l'Ascensione.</li>
         </ul>
     </section>
-
-    <section id="temperature">
+    <section class="guide-section" id="temperature">
       <div class="section-head"><span class="section-num">06</span><h2>Calore</h2></div>
       <p class="section-dek">Più scendi, più fa caldo, e il calore taglia il tuo danno in silenzio.</p>
       <p>Se la resistenza al calore non tiene il passo con la temperatura del piano, il danno inizia a sciogliersi. Nel pannello delle armature c'è un interruttore per l'acquisto automatico della resistenza. Il calore esiste solo nella miniera principale, e alcuni eventi meteo lo modificano per un po'.</p>
@@ -684,8 +259,7 @@
           Il muro in cui il minerale smette improvvisamente di rompersi è quasi sempre il calore. Guarda l'indicatore prima di spendere altrove.
         </div>
     </section>
-
-    <section id="workers">
+    <section class="guide-section" id="workers">
       <div class="section-head"><span class="section-num">07</span><h2>Lavoratori</h2></div>
       <p class="section-dek">Aiutanti che scavano per te finché il gioco è aperto.</p>
       <ul>
@@ -698,8 +272,7 @@
           I lavoratori guadagnano solo mentre il gioco è aperto. Il Risveglio mantiene i loro livelli ma cancella il guadagno non raccolto.
         </div>
     </section>
-
-    <section id="enchantments">
+    <section class="guide-section" id="enchantments">
       <div class="section-head"><span class="section-num">08</span><h2>Incantesimi</h2></div>
       <p class="section-dek">Crea incantesimi con quello che estrai e montali su picconi, armature e compagni.</p>
       <ul>
@@ -713,8 +286,7 @@
           Il Risveglio non cancella mai gli incantesimi; quelli di un oggetto che si riblocca tornano nel tuo Inventario.
         </div>
     </section>
-
-    <section id="floors">
+    <section class="guide-section" id="floors">
       <div class="section-head"><span class="section-num">09</span><h2>Piani e minerali</h2></div>
       <p class="section-dek">Ogni piano è un po' più duro e un po' più redditizio del precedente.</p>
       <ul>
@@ -731,14 +303,12 @@
           Polvere e frammenti cadono soprattutto vicino al piano più profondo raggiunto; restare molto più in basso riduce nettamente la probabilità.
         </div>
     </section>
-
-    <section id="weather">
+    <section class="guide-section" id="weather">
       <div class="section-head"><span class="section-num">10</span><h2>Meteo</h2></div>
       <p class="section-dek">La miniera ha i suoi umori.</p>
       <p>Man mano che scendi, nella miniera principale si sbloccano gli eventi meteo. Ognuno dura per un po' e porta i propri effetti collaterali; alcuni cambiano anche la temperatura del piano. Gli eventi non si sovrappongono mai, e tra uno e l'altro c'è sempre una pausa di calma.</p>
     </section>
-
-    <section id="skills">
+    <section class="guide-section" id="skills">
       <div class="section-head"><span class="section-num">11</span><h2>Abilità e titoli</h2></div>
       <p class="section-dek">Potenziamenti a tempo e bonus che arrivano da soli mentre sali.</p>
       <ul>
@@ -750,8 +320,7 @@
           Prima Sovraccarico, poi l'abilità che vuoi amplificare, per esempio Frenesia Dorata. Subito dopo Inversione Temporale accorcia la ricarica dell'ultima abilità.
         </div>
     </section>
-
-    <section id="character">
+    <section class="guide-section" id="character">
       <div class="section-head"><span class="section-num">12</span><h2>Personaggio e Equipaggiamento</h2></div>
       <p class="section-dek">Una seconda linea di progresso, pensata per l'Arena.</p>
       <ul>
@@ -766,8 +335,7 @@
           Il Personaggio, l'equipaggiamento e il tuo punteggio dell'Arena sopravvivono sia al Risveglio sia all'Ascensione.
         </div>
     </section>
-
-    <section id="arena">
+    <section class="guide-section" id="arena">
       <div class="section-head"><span class="section-num">13</span><h2>Arena</h2></div>
       <p class="section-dek">Attacca i cristalli degli altri giocatori e scala la classifica della stagione.</p>
       <ul>
@@ -779,8 +347,7 @@
           <li>Le stagioni durano un mese. Alla fine il punteggio si azzera, i migliori giocatori ricevono diamanti, i primi tre vincono una medaglia permanente e il primo ottiene il titolo di campione della stagione.</li>
         </ul>
     </section>
-
-    <section id="tasks">
+    <section class="guide-section" id="tasks">
       <div class="section-head"><span class="section-num">14</span><h2>Incarichi</h2></div>
       <p class="section-dek">La via laterale che trasforma i tuoi clic in una seconda entrata.</p>
       <ul>
@@ -788,14 +355,12 @@
           <li>Le <strong>Missioni giornaliere</strong> si rinnovano ogni giorno e regalano brevi potenziamenti man mano che le completi. Ricordati di riscuotere i premi dal pannello.</li>
         </ul>
     </section>
-
-    <section id="trade">
+    <section class="guide-section" id="trade">
       <div class="section-head"><span class="section-num">15</span><h2>Mercante</h2></div>
       <p class="section-dek">Dove le risorse in eccesso diventano qualcosa di utile.</p>
       <p>Puoi convertire la Pietra di minerale in Essenza, Pietra dell'abilità o Elementium, trasformare gli elementi raccolti in Elementium, scambiare i materiali da incantesimo e la Pietra di rinforzo con il grado superiore e smontare gli incantesimi che non vuoi. Le commissioni di conversione si pagano in Pietra di minerale. Lo scambio in Pietra dell'abilità è il modo di rafforzare le abilità senza comprare nulla al negozio.</p>
     </section>
-
-    <section id="extras">
+    <section class="guide-section" id="extras">
       <div class="section-head"><span class="section-num">16</span><h2>Premi gratuiti</h2></div>
       <p class="section-dek">Risorse che chiedono solo di farsi vedere.</p>
       <ul>
@@ -810,8 +375,7 @@
           <li><strong>Codici promozionali</strong> - i codici che condividiamo negli annunci si riscattano dal menu Impostazioni.</li>
         </ul>
     </section>
-
-    <section id="awakening">
+    <section class="guide-section" id="awakening">
       <div class="section-head"><span class="section-num">17</span><h2>Risveglio</h2></div>
       <p class="section-dek">Trasforma il progresso di questa partita in potere permanente.</p>
       <ul>
@@ -831,8 +395,7 @@
           Guadagnare qualche piano prima del Risveglio vale di solito più che incatenare subito un altro Risveglio.
         </div>
     </section>
-
-    <section id="ascension">
+    <section class="guide-section" id="ascension">
       <div class="section-head"><span class="section-num">18</span><h2>Ascensione</h2></div>
       <p class="section-dek">Il secondo strato, poggiato sopra il Risveglio.</p>
       <ul>
@@ -847,8 +410,7 @@
           L'Ascensione non velocizza una singola partita ma l'intero ciclo. Conviene quando i parametri di Essenza sono diventati cari e un altro Risveglio aggiunge poco.
         </div>
     </section>
-
-    <section id="dungeons">
+    <section class="guide-section" id="dungeons">
       <div class="section-head"><span class="section-num">19</span><h2>Boss e Abisso</h2></div>
       <p class="section-dek">Le due sfide a tempo fuori dalla miniera principale.</p>
       <ul>
@@ -864,8 +426,7 @@
           Se il tempo finisce prima che il boss cada non ricevi ricompensa e la chiave è persa.
         </div>
     </section>
-
-    <section id="store">
+    <section class="guide-section" id="store">
       <div class="section-head"><span class="section-num">20</span><h2>Negozio e obiettivi</h2></div>
       <p class="section-dek">Diamanti, chiavi, pacchetti, premium, salti temporali, bauli, golem e oggetti Infinity permanenti.</p>
       <ul>
@@ -879,8 +440,7 @@
           <li>Gli <strong>obiettivi</strong> danno ricompense che devi riscuotere tu.</li>
         </ul>
     </section>
-
-    <section id="progress">
+    <section class="guide-section" id="progress">
       <div class="section-head"><span class="section-num">21</span><h2>Progressi e community</h2></div>
       <p class="section-dek">Dove segui la tua partita, come vengono custoditi i tuoi progressi e come li condividi.</p>
       <ul>
@@ -893,10 +453,15 @@
           <li>Su un computer meno potente, disattivare <strong>Usa le ombre</strong> nelle impostazioni migliora le prestazioni.</li>
         </ul>
     </section>
-
-    <footer class="doc-footer">Il gioco cambia con gli aggiornamenti; questa guida è una panoramica. I prezzi degli oggetti venduti con denaro reale li mostra Steam nella tua valuta.</footer>
-  </main>
+    <p class="guide-note">Il gioco cambia con gli aggiornamenti; questa guida è una panoramica. I prezzi degli oggetti venduti con denaro reale li mostra Steam nella tua valuta.</p>
+  </div>
 </div>
-
+</main>
+<div class="wrap">
+  <footer class="site">
+    <span>© 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> · <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html" hreflang="en">Informativa sulla privacy</a> · <a href="terms-of-service.html" hreflang="en">Termini di servizio</a></span>
+  </footer>
+</div>
 </body>
 </html>

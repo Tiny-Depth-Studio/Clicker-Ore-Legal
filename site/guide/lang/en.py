@@ -1,13 +1,8 @@
 LANG = {
     "code": "en",
-    "name": "English",
-    "html_lang": "en",
     "locale": {"group": ",", "decimal": ".", "percent": "{0}%"},
     "title": "Clicker Ore Game - Player Guide",
     "description": "How the mine works: pickaxes, pets, golems, workers, enchantments, skills, the character and equipment, the Arena, Awakening, Ascension, bosses, the Abyss and the store - in short.",
-    "brand": "Clicker Ore Game",
-    "brand_sub": "Player Guide",
-    "eyebrow": "Player Guide - {date}",
     "headline": "The Whole Mine,<br>In Short",
     "subtitle": "What each system does and where your time is worth spending. No numbers, no formulas - only what you need to know.",
     "footer": "The game changes with updates; this guide is an overview. Prices of items sold for real money are shown by Steam in your own currency.",

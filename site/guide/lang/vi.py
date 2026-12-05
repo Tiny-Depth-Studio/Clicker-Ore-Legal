@@ -1,13 +1,8 @@
 LANG = {
     "code": "vi",
-    "name": "Tiếng Việt",
-    "html_lang": "vi",
     "locale": {"group": ".", "decimal": ",", "percent": "{0}%"},
     "title": "Clicker Ore Game - Hướng dẫn người chơi",
     "description": "Mỏ vận hành thế nào: cuốc chim, thú cưng, golem, công nhân, phù phép, kỹ năng, nhân vật và trang bị, Đấu trường, Thức tỉnh, Thăng hoa, trùm, Vực thẳm và cửa hàng - ngắn gọn.",
-    "brand": "Clicker Ore Game",
-    "brand_sub": "Hướng dẫn người chơi",
-    "eyebrow": "Hướng dẫn người chơi - {date}",
     "headline": "Toàn bộ khu mỏ,<br>gói gọn",
     "subtitle": "Mỗi hệ thống dùng để làm gì và nên dồn thời gian vào đâu. Không con số, không công thức - chỉ những điều bạn cần biết.",
     "footer": "Trò chơi thay đổi theo bản cập nhật; hướng dẫn này chỉ đưa ra bức tranh chung. Giá các vật phẩm bán bằng tiền thật do Steam hiển thị theo tiền tệ của bạn.",

@@ -1,9 +1,8 @@
-"""Stylesheet for the generated landing page and 404 page.
+"""Stylesheet of every generated page (written to assets/site.css): landing pages, player guides, 404.
 
 The studio's shared base (base_style.py, the same file on every Tiny Depth Studio site) plus the Clicker Ore theme:
 warm mine colours (dark, light by prefers-color-scheme), gold gradient buttons with a glow, the store art blurred
-behind the hero. The guide pages keep their serif document look on purpose (site/guide/style.py): a long reference
-text and a game front page want different typography.
+behind the hero. The player guides use the same base and theme, plus the guide's currency cards.
 """
 
 from base_style import BASE_CSS
@@ -73,24 +72,32 @@ THEME = """
 
   .card-meta { font-family: var(--font-mono); font-size: 0.72rem; }
 
-  .lang-flag {
-    flex: none;
-    width: 2.5rem;
-    height: 2.5rem;
-    object-fit: contain;
-    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.35));
-    transition: transform 0.16s ease;
+  .lang-card:hover .lang-flag { transform: scale(1.06); }
+  .lang-flag { transition: transform 0.16s ease; }
+
+  /* ---------- player guide: currency cards ---------- */
+  .currency-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr)); gap: 0.8rem; margin: 1.4rem 0; }
+  .cur-card {
+    padding: 0.95rem 1rem 1.05rem;
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--dot);
+    border-radius: var(--radius-sm);
+    background: var(--card);
   }
-  .lang-card:hover .lang-flag { transform: scale(1.08); }
-  .lang-text { display: flex; flex-direction: column; min-width: 0; }
-  .lang-text strong { font-size: 0.96rem; font-weight: 600; color: var(--text); line-height: 1.25; }
-  .lang-text span {
-    font-size: 0.8rem;
-    color: var(--text-dim);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
+  .cur-card h4 { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.5rem; font-family: var(--font-display); font-size: 0.98rem; }
+  .cur-card .dot { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--dot); }
+  .cur-card p { margin: 0.15rem 0; font-size: 0.86rem; color: var(--text-dim); }
+  .cur-card p b { color: var(--text); font-weight: 600; }
+  .cur-gold { --dot: #e0a752; }
+  .cur-diamond { --dot: #7fd1e0; }
+  .cur-essence { --dot: #b79ef0; }
+  .cur-taskium { --dot: #93a8d6; }
+  .cur-key { --dot: #d98a63; }
+  .cur-skillstone { --dot: #7fc9a0; }
+  .cur-orestone { --dot: #b5a68c; }
+  .cur-abysskey { --dot: #8f7fd6; }
+  .cur-pureessence { --dot: #d7bff5; }
+  .cur-elementium { --dot: #e07f9e; }
 """
 
 CSS = BASE_CSS + THEME

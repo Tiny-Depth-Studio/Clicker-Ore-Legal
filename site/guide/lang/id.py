@@ -1,13 +1,8 @@
 LANG = {
     "code": "id",
-    "name": "Bahasa Indonesia",
-    "html_lang": "id",
     "locale": {"group": ".", "decimal": ",", "percent": "{0}%"},
     "title": "Clicker Ore Game - Panduan Pemain",
     "description": "Cara kerja tambang: beliung, pet, golem, pekerja, mantra, skill, karakter dan perlengkapan, Arena, Kebangkitan, Pendakian, bos, Jurang, dan toko - secara singkat.",
-    "brand": "Clicker Ore Game",
-    "brand_sub": "Panduan Pemain",
-    "eyebrow": "Panduan Pemain - {date}",
     "headline": "Seluruh tambang,<br>secara singkat",
     "subtitle": "Apa guna tiap sistem dan ke mana waktumu sebaiknya pergi. Tanpa angka, tanpa rumus - hanya yang perlu kamu tahu.",
     "footer": "Game berubah seiring pembaruan; panduan ini memberi gambaran umum. Harga barang yang dijual dengan uang asli ditampilkan Steam dalam mata uangmu sendiri.",

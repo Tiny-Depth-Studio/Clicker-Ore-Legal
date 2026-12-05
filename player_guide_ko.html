@@ -2,526 +2,106 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://shared.akamai.steamstatic.com https://cdn.akamai.steamstatic.com https://shared.fastly.steamstatic.com https://shared.cloudflare.steamstatic.com; style-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Clicker Ore Game - 플레이어 가이드</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clicker Ore Game - 플레이어 가이드</title>
 <meta name="description" content="광산이 돌아가는 방식: 곡괭이, 펫, 골렘, 작업자, 인챈트, 스킬, 캐릭터와 장비, 아레나, 각성, 승화, 보스, 심연, 상점을 짧게 정리했습니다.">
-<style>
-  :root {
-    --bg: #14110d;
-    --bg-elevated: #1d1811;
-    --bg-card: #211b13;
-    --text: #ede6d8;
-    --text-dim: #a89a82;
-    --text-faint: #766a55;
-    --accent: #e0a752;
-    --accent-strong: #f2bd6e;
-    --accent-2: #7fb8ad;
-    --border: #3a2f22;
-    --border-soft: #2a2318;
-    --danger: #cf7a5a;
-    --shadow: 0 8px 24px rgba(0,0,0,0.35);
-
-    --cur-gold: #e0a752;
-    --cur-diamond: #7fd1e0;
-    --cur-essence: #b79ef0;
-    --cur-taskium: #93a8d6;
-    --cur-key: #d98a63;
-    --cur-skillstone: #7fc9a0;
-    --cur-orestone: #b5a68c;
-    --cur-abysskey: #8f7fd6;
-    --cur-pureessence: #d7bff5;
-    --cur-elementium: #e07f9e;
-
-    --font-display: "Bahnschrift", "Segoe UI Semibold", "Arial Narrow Bold", "Arial Narrow", sans-serif;
-    --font-body: "Sitka Text", "Iowan Old Style", Georgia, "Times New Roman", serif;
-    --font-mono: "Cascadia Mono", "Consolas", "SF Mono", ui-monospace, monospace;
-  }
-
-  :root[data-theme="light"] {
-    --bg: #efe9da;
-    --bg-elevated: #e6ddc8;
-    --bg-card: #f3ede0;
-    --text: #241d14;
-    --text-dim: #5c5138;
-    --text-faint: #857656;
-    --accent: #a8621a;
-    --accent-strong: #8a4e12;
-    --accent-2: #2f7a70;
-    --border: #d3c5a4;
-    --border-soft: #ddd0b1;
-    --danger: #a3492c;
-    --shadow: 0 8px 20px rgba(90,70,30,0.12);
-  }
-
-  @media (prefers-color-scheme: light) {
-    :root:not([data-theme="dark"]) {
-      --bg: #efe9da;
-      --bg-elevated: #e6ddc8;
-      --bg-card: #f3ede0;
-      --text: #241d14;
-      --text-dim: #5c5138;
-      --text-faint: #857656;
-      --accent: #a8621a;
-      --accent-strong: #8a4e12;
-      --accent-2: #2f7a70;
-      --border: #d3c5a4;
-      --border-soft: #ddd0b1;
-      --danger: #a3492c;
-      --shadow: 0 8px 20px rgba(90,70,30,0.12);
-    }
-  }
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--font-body);
-    font-size: 17px;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  ::selection { background: var(--accent); color: #14110d; }
-
-  a { color: var(--accent-strong); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  a:focus-visible, button:focus-visible, summary:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-
-  h1, h2, h3, h4 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    text-wrap: balance;
-    letter-spacing: 0.01em;
-    color: var(--text);
-  }
-
-  p { max-width: 68ch; }
-  ul, ol { max-width: 68ch; }
-
-  .shell {
-    display: grid;
-    grid-template-columns: 260px minmax(0, 1fr);
-    min-height: 100vh;
-  }
-
-  .topbar {
-    display: none;
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    background: var(--bg-elevated);
-    border-bottom: 1px solid var(--border);
-    padding: 0.7rem 1rem;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .topbar-title {
-    font-family: var(--font-display);
-    font-size: 0.95rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: var(--accent-strong);
-  }
-  #nav-toggle { display: none; }
-  .nav-toggle-btn {
-    font-family: var(--font-display);
-    background: transparent;
-    border: 1px solid var(--border);
-    color: var(--text);
-    padding: 0.4rem 0.7rem;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 0.85rem;
-  }
-
-  nav.toc {
-    position: sticky;
-    top: 0;
-    align-self: start;
-    height: 100vh;
-    overflow-y: auto;
-    padding: 2rem 1.4rem 3rem;
-    background: var(--bg-elevated);
-    border-right: 1px solid var(--border);
-  }
-  .toc-home {
-    display: inline-block;
-    font-family: var(--font-display);
-    font-size: 0.8rem;
-    color: var(--text-dim);
-    margin-bottom: 1.1rem;
-  }
-  .toc-home:hover { color: var(--accent-strong); text-decoration: none; }
-
-  .toc-brand {
-    font-family: var(--font-display);
-    font-size: 1.05rem;
-    letter-spacing: 0.03em;
-    color: var(--accent-strong);
-    margin-bottom: 0.15rem;
-  }
-  .toc-brand small {
-    display: block;
-    font-family: var(--font-body);
-    font-style: italic;
-    font-size: 0.78rem;
-    color: var(--text-faint);
-    letter-spacing: 0;
-    margin-top: 0.25rem;
-  }
-  .toc-list {
-    list-style: none;
-    margin: 1.6rem 0 0;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 0.15rem;
-  }
-  .toc-list a {
-    display: block;
-    color: var(--text-dim);
-    font-size: 0.88rem;
-    padding: 0.32rem 0.5rem;
-    border-radius: 4px;
-    border-left: 2px solid transparent;
-  }
-  .toc-list a:hover {
-    color: var(--text);
-    text-decoration: none;
-    background: rgba(224,167,82,0.08);
-    border-left-color: var(--accent);
-  }
-  .toc-num {
-    font-family: var(--font-mono);
-    color: var(--text-faint);
-    font-size: 0.78rem;
-    margin-right: 0.45rem;
-  }
-
-  main {
-    padding: 3.2rem clamp(1.2rem, 4vw, 4rem) 6rem;
-    max-width: 900px;
-  }
-
-  header.hero {
-    margin-bottom: 3rem;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid var(--border);
-  }
-  .strata {
-    height: 10px;
-    width: 100%;
-    border-radius: 3px;
-    margin-bottom: 1.6rem;
-    background: repeating-linear-gradient(
-      90deg,
-      var(--accent) 0 6%,
-      var(--accent-2) 6% 11%,
-      var(--border-soft) 11% 18%,
-      var(--accent) 18% 24%,
-      var(--border-soft) 24% 34%,
-      var(--accent-2) 34% 40%,
-      var(--accent) 40% 48%,
-      var(--border-soft) 48% 58%,
-      var(--accent-2) 58% 63%,
-      var(--accent) 63% 72%,
-      var(--border-soft) 72% 82%,
-      var(--accent-2) 82% 90%,
-      var(--accent) 90% 100%
-    );
-    opacity: 0.85;
-  }
-  .eyebrow {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.14em;
-    font-size: 0.72rem;
-    color: var(--accent);
-    margin-bottom: 0.6rem;
-  }
-  h1.title {
-    font-size: clamp(2rem, 4.2vw, 2.9rem);
-    margin: 0 0 0.7rem;
-    line-height: 1.1;
-  }
-  .subtitle {
-    color: var(--text-dim);
-    font-size: 1.08rem;
-    max-width: 62ch;
-    margin: 0;
-  }
-
-  .langbar {
-    margin: 1.8rem 0 0;
-    padding-top: 1.2rem;
-    border-top: 1px solid var(--border-soft);
-  }
-  .langbar-label {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    font-size: 0.68rem;
-    color: var(--text-faint);
-    margin-bottom: 0.55rem;
-  }
-  .langbar-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem 0.4rem;
-  }
-  .langbar-list a, .langbar-list span {
-    font-family: var(--font-display);
-    font-size: 0.78rem;
-    padding: 0.18rem 0.55rem;
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    color: var(--text-dim);
-    background: var(--bg-card);
-  }
-  .langbar-list a:hover {
-    text-decoration: none;
-    color: var(--text);
-    border-color: var(--accent);
-  }
-  .langbar-list span {
-    color: #14110d;
-    background: var(--accent);
-    border-color: var(--accent);
-  }
-  :root[data-theme="light"] .langbar-list span { color: #efe9da; }
-
-  section {
-    margin-bottom: 3.6rem;
-    scroll-margin-top: 1.5rem;
-  }
-  .section-head {
-    display: flex;
-    align-items: baseline;
-    gap: 0.7rem;
-    margin-bottom: 0.3rem;
-  }
-  .section-num {
-    font-family: var(--font-mono);
-    color: var(--accent);
-    font-size: 0.95rem;
-  }
-  h2 {
-    font-size: 1.55rem;
-    margin: 0;
-  }
-  .section-dek {
-    color: var(--text-dim);
-    font-size: 0.98rem;
-    margin: 0.3rem 0 1.5rem;
-    max-width: 62ch;
-  }
-
-  .callout {
-    border-left: 3px solid var(--accent);
-    background: var(--bg-card);
-    padding: 0.95rem 1.2rem;
-    border-radius: 0 6px 6px 0;
-    margin: 1.2rem 0;
-    font-size: 0.95rem;
-  }
-  .callout strong { color: var(--accent-strong); }
-  .callout.warn { border-left-color: var(--danger); }
-  .callout-label {
-    font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    font-size: 0.72rem;
-    color: var(--accent);
-    margin-bottom: 0.35rem;
-  }
-  .callout.warn .callout-label { color: var(--danger); }
-
-  .currency-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 0.9rem;
-    margin: 1.4rem 0;
-  }
-  .cur-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-top: 3px solid var(--dot);
-    border-radius: 6px;
-    padding: 0.95rem 1rem 1.05rem;
-  }
-  .cur-card h4 {
-    margin: 0 0 0.5rem;
-    font-size: 0.98rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-  .dot {
-    width: 9px; height: 9px; border-radius: 50%;
-    background: var(--dot);
-    flex: none;
-    box-shadow: 0 0 0 3px color-mix(in srgb, var(--dot) 20%, transparent);
-  }
-  .cur-card p {
-    margin: 0.15rem 0;
-    font-size: 0.84rem;
-    color: var(--text-dim);
-    max-width: none;
-  }
-  .cur-card p b { color: var(--text); font-weight: 600; }
-
-  .table-wrap {
-    overflow-x: auto;
-    margin: 1.2rem 0;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-  }
-  table {
-    border-collapse: collapse;
-    width: 100%;
-    min-width: 460px;
-    font-size: 0.9rem;
-  }
-  thead th {
-    text-align: left;
-    font-family: var(--font-display);
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
-    font-size: 0.72rem;
-    color: var(--text-dim);
-    background: var(--bg-elevated);
-    padding: 0.6rem 0.85rem;
-    border-bottom: 1px solid var(--border);
-    white-space: nowrap;
-  }
-  tbody td {
-    padding: 0.55rem 0.85rem;
-    border-bottom: 1px solid var(--border-soft);
-    font-variant-numeric: tabular-nums;
-    color: var(--text);
-  }
-  tbody tr:last-child td { border-bottom: none; }
-  tbody tr:nth-child(even) { background: color-mix(in srgb, var(--accent) 3%, transparent); }
-  td.num, th.num { font-family: var(--font-mono); }
-  td.strong { color: var(--accent-strong); font-weight: 600; }
-
-  .strategy-track {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 1px;
-    background: var(--border);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    margin: 1.4rem 0;
-  }
-  .strategy-stage {
-    background: var(--bg-card);
-    padding: 1rem 1.1rem;
-  }
-  .strategy-stage .stage-label {
-    font-family: var(--font-display);
-    font-size: 0.72rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--accent);
-    margin-bottom: 0.4rem;
-  }
-  .strategy-stage ul {
-    margin: 0;
-    padding-left: 1.1rem;
-    font-size: 0.86rem;
-    color: var(--text-dim);
-  }
-  .strategy-stage li { margin-bottom: 0.25rem; }
-
-  footer.doc-footer {
-    margin-top: 4rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--border);
-    color: var(--text-faint);
-    font-size: 0.8rem;
-  }
-
-  @media (max-width: 880px) {
-    .shell { grid-template-columns: 1fr; }
-    .topbar { display: flex; }
-    nav.toc {
-      position: fixed;
-      inset: 0 20% 0 0;
-      top: 52px;
-      height: calc(100vh - 52px);
-      transform: translateX(-100%);
-      transition: transform 0.22s ease;
-      z-index: 15;
-      box-shadow: var(--shadow);
-    }
-    #nav-toggle:checked ~ .shell nav.toc {
-      transform: translateX(0);
-    }
-    main { padding: 2rem 1.2rem 5rem; }
-  }
-</style>
+<meta property="og:title" content="Clicker Ore Game - 플레이어 가이드">
+<meta property="og:description" content="광산이 돌아가는 방식: 곡괭이, 펫, 골렘, 작업자, 인챈트, 스킬, 캐릭터와 장비, 아레나, 각성, 승화, 보스, 심연, 상점을 짧게 정리했습니다.">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810540/eb2e374e04f82369c54742fa6ed9213c8594e4ec/header.jpg">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ko.html">
+<link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_en.html">
+<link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_tr.html">
+<link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_fr.html">
+<link rel="alternate" hreflang="it" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_it.html">
+<link rel="alternate" hreflang="de" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_de.html">
+<link rel="alternate" hreflang="es" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_es.html">
+<link rel="alternate" hreflang="es-419" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_es_la.html">
+<link rel="alternate" hreflang="pt-BR" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_pt_br.html">
+<link rel="alternate" hreflang="pl" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_pl.html">
+<link rel="alternate" hreflang="ru" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ru.html">
+<link rel="alternate" hreflang="uk" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_uk.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_zh_hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_zh_hant.html">
+<link rel="alternate" hreflang="ja" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ja.html">
+<link rel="alternate" hreflang="ko" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_ko.html">
+<link rel="alternate" hreflang="th" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_th.html">
+<link rel="alternate" hreflang="vi" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_vi.html">
+<link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_id.html">
+<link rel="alternate" hreflang="x-default" href="https://tiny-depth-studio.github.io/Clicker-Ore-Legal/player_guide_en.html">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
-<input type="checkbox" id="nav-toggle">
-
 <div class="topbar">
-  <a class="topbar-title" href="index.html">&#9935; Clicker Ore Game</a>
-  <label class="nav-toggle-btn" for="nav-toggle">목차</label>
+  <div class="topbar-inner">
+    <a class="topbar-brand" href="ko/"><span lang="en" translate="no">Clicker Ore</span></a>
+    <nav class="topbar-nav" aria-label="Clicker Ore"><a href="ko/">홈</a><a href="ko/#guide">가이드</a><a href="ko/#legal">법적 고지</a></nav>
+    <div class="topbar-end"><a class="btn sm topbar-cta" href="https://store.steampowered.com/app/3810540/">Steam</a><details class="lang-menu"><summary aria-label="언어: 한국어"><img src="/assets/flags/ko.svg" alt="" width="24" height="16"><span>KO</span></summary><ul class="lang-list"><li><a href="player_guide_en.html" hreflang="en" lang="en"><img src="/assets/flags/en.svg" alt="" width="24" height="16" loading="lazy"><span>English</span></a></li><li><a href="player_guide_tr.html" hreflang="tr" lang="tr"><img src="/assets/flags/tr.svg" alt="" width="24" height="16" loading="lazy"><span>Türkçe</span></a></li><li><a href="player_guide_fr.html" hreflang="fr" lang="fr"><img src="/assets/flags/fr.svg" alt="" width="24" height="16" loading="lazy"><span>Français</span></a></li><li><a href="player_guide_it.html" hreflang="it" lang="it"><img src="/assets/flags/it.svg" alt="" width="24" height="16" loading="lazy"><span>Italiano</span></a></li><li><a href="player_guide_de.html" hreflang="de" lang="de"><img src="/assets/flags/de.svg" alt="" width="24" height="16" loading="lazy"><span>Deutsch</span></a></li><li><a href="player_guide_es.html" hreflang="es" lang="es"><img src="/assets/flags/es.svg" alt="" width="24" height="16" loading="lazy"><span>Español (España)</span></a></li><li><a href="player_guide_es_la.html" hreflang="es-419" lang="es-419"><img src="/assets/flags/es_la.svg" alt="" width="24" height="16" loading="lazy"><span>Español (Latinoamérica)</span></a></li><li><a href="player_guide_pt_br.html" hreflang="pt-BR" lang="pt-BR"><img src="/assets/flags/pt_br.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Brasil)</span></a></li><li><a href="player_guide_pl.html" hreflang="pl" lang="pl"><img src="/assets/flags/pl.svg" alt="" width="24" height="16" loading="lazy"><span>Polski</span></a></li><li><a href="player_guide_ru.html" hreflang="ru" lang="ru"><img src="/assets/flags/ru.svg" alt="" width="24" height="16" loading="lazy"><span>Русский</span></a></li><li><a href="player_guide_uk.html" hreflang="uk" lang="uk"><img src="/assets/flags/uk.svg" alt="" width="24" height="16" loading="lazy"><span>Українська</span></a></li><li><a href="player_guide_zh_hans.html" hreflang="zh-Hans" lang="zh-Hans"><img src="/assets/flags/zh_hans.svg" alt="" width="24" height="16" loading="lazy"><span>简体中文</span></a></li><li><a href="player_guide_zh_hant.html" hreflang="zh-Hant" lang="zh-Hant"><img src="/assets/flags/zh_hant.svg" alt="" width="24" height="16" loading="lazy"><span>繁體中文</span></a></li><li><a href="player_guide_ja.html" hreflang="ja" lang="ja"><img src="/assets/flags/ja.svg" alt="" width="24" height="16" loading="lazy"><span>日本語</span></a></li><li><a href="player_guide_ko.html" hreflang="ko" lang="ko" aria-current="page"><img src="/assets/flags/ko.svg" alt="" width="24" height="16" loading="lazy"><span>한국어</span></a></li><li><a href="player_guide_th.html" hreflang="th" lang="th"><img src="/assets/flags/th.svg" alt="" width="24" height="16" loading="lazy"><span>ไทย</span></a></li><li><a href="player_guide_vi.html" hreflang="vi" lang="vi"><img src="/assets/flags/vi.svg" alt="" width="24" height="16" loading="lazy"><span>Tiếng Việt</span></a></li><li><a href="player_guide_id.html" hreflang="id" lang="id"><img src="/assets/flags/id.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Indonesia</span></a></li></ul></details></div>
+  </div>
 </div>
-
-<div class="shell">
-  <nav class="toc" aria-label="목차">
-    <a class="toc-home" href="index.html">← 홈</a>
-    <div class="toc-brand">Clicker Ore Game<small>플레이어 가이드</small></div>
-    <ul class="toc-list">
-      <li><a href="#start"><span class="toc-num">01</span>무엇부터 할까</a></li>
-      <li><a href="#currencies"><span class="toc-num">02</span>재화</a></li>
-      <li><a href="#damage"><span class="toc-num">03</span>피해와 치명타</a></li>
-      <li><a href="#equipment"><span class="toc-num">04</span>곡괭이, 갑옷, 펫</a></li>
-      <li><a href="#golems"><span class="toc-num">05</span>골렘</a></li>
-      <li><a href="#temperature"><span class="toc-num">06</span>열</a></li>
-      <li><a href="#workers"><span class="toc-num">07</span>작업자</a></li>
-      <li><a href="#enchantments"><span class="toc-num">08</span>인챈트</a></li>
-      <li><a href="#floors"><span class="toc-num">09</span>층과 광석</a></li>
-      <li><a href="#weather"><span class="toc-num">10</span>날씨</a></li>
-      <li><a href="#skills"><span class="toc-num">11</span>스킬과 칭호</a></li>
-      <li><a href="#character"><span class="toc-num">12</span>캐릭터와 장비</a></li>
-      <li><a href="#arena"><span class="toc-num">13</span>아레나</a></li>
-      <li><a href="#tasks"><span class="toc-num">14</span>임무</a></li>
-      <li><a href="#trade"><span class="toc-num">15</span>상인</a></li>
-      <li><a href="#extras"><span class="toc-num">16</span>무료 보상</a></li>
-      <li><a href="#awakening"><span class="toc-num">17</span>각성</a></li>
-      <li><a href="#ascension"><span class="toc-num">18</span>승화</a></li>
-      <li><a href="#dungeons"><span class="toc-num">19</span>보스와 심연</a></li>
-      <li><a href="#store"><span class="toc-num">20</span>상점과 업적</a></li>
-      <li><a href="#progress"><span class="toc-num">21</span>진행과 커뮤니티</a></li>
-    </ul>
+<main class="wrap" id="top">
+<div class="guide">
+  <nav class="guide-toc" aria-label="목차">
+    <p class="toc-label">목차</p>
+    <ol>
+      <li><a href="#start"><span class="toc-num">01</span><span>무엇부터 할까</span></a></li>
+      <li><a href="#currencies"><span class="toc-num">02</span><span>재화</span></a></li>
+      <li><a href="#damage"><span class="toc-num">03</span><span>피해와 치명타</span></a></li>
+      <li><a href="#equipment"><span class="toc-num">04</span><span>곡괭이, 갑옷, 펫</span></a></li>
+      <li><a href="#golems"><span class="toc-num">05</span><span>골렘</span></a></li>
+      <li><a href="#temperature"><span class="toc-num">06</span><span>열</span></a></li>
+      <li><a href="#workers"><span class="toc-num">07</span><span>작업자</span></a></li>
+      <li><a href="#enchantments"><span class="toc-num">08</span><span>인챈트</span></a></li>
+      <li><a href="#floors"><span class="toc-num">09</span><span>층과 광석</span></a></li>
+      <li><a href="#weather"><span class="toc-num">10</span><span>날씨</span></a></li>
+      <li><a href="#skills"><span class="toc-num">11</span><span>스킬과 칭호</span></a></li>
+      <li><a href="#character"><span class="toc-num">12</span><span>캐릭터와 장비</span></a></li>
+      <li><a href="#arena"><span class="toc-num">13</span><span>아레나</span></a></li>
+      <li><a href="#tasks"><span class="toc-num">14</span><span>임무</span></a></li>
+      <li><a href="#trade"><span class="toc-num">15</span><span>상인</span></a></li>
+      <li><a href="#extras"><span class="toc-num">16</span><span>무료 보상</span></a></li>
+      <li><a href="#awakening"><span class="toc-num">17</span><span>각성</span></a></li>
+      <li><a href="#ascension"><span class="toc-num">18</span><span>승화</span></a></li>
+      <li><a href="#dungeons"><span class="toc-num">19</span><span>보스와 심연</span></a></li>
+      <li><a href="#store"><span class="toc-num">20</span><span>상점과 업적</span></a></li>
+      <li><a href="#progress"><span class="toc-num">21</span><span>진행과 커뮤니티</span></a></li>
+    </ol>
   </nav>
-
-  <main>
-    <header class="hero">
-      <div class="strata" role="presentation"></div>
-      <div class="eyebrow">플레이어 가이드 - 2026-10-28</div>
-      <h1 class="title">광산 전체를,<br>짧게</h1>
-      <p class="subtitle">어떤 시스템이 무엇을 하고 시간을 어디에 써야 하는지. 숫자도 공식도 없이 꼭 알아야 할 것만 담았습니다.</p>
-      <div class="langbar">
-        <div class="langbar-label">언어</div>
-        <div class="langbar-list"><a href="player_guide_en.html" hreflang="en">English</a><a href="player_guide_tr.html" hreflang="tr">Türkçe</a><a href="player_guide_de.html" hreflang="de">Deutsch</a><a href="player_guide_fr.html" hreflang="fr">Français</a><a href="player_guide_es.html" hreflang="es">Español</a><a href="player_guide_es_la.html" hreflang="es-419">Español (Latinoamérica)</a><a href="player_guide_it.html" hreflang="it">Italiano</a><a href="player_guide_pl.html" hreflang="pl">Polski</a><a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a><a href="player_guide_ru.html" hreflang="ru">Русский</a><a href="player_guide_uk.html" hreflang="uk">Українська</a><a href="player_guide_ja.html" hreflang="ja">日本語</a><span>한국어</span><a href="player_guide_zh_hans.html" hreflang="zh-Hans">简体中文</a><a href="player_guide_zh_hant.html" hreflang="zh-Hant">繁體中文</a><a href="player_guide_th.html" hreflang="th">ไทย</a><a href="player_guide_id.html" hreflang="id">Bahasa Indonesia</a><a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a></div>
-      </div>
+  <div class="guide-main">
+    <header class="guide-head">
+      <a class="kicker" href="ko/" lang="en" translate="no">Clicker Ore</a>
+      <h1>광산 전체를,<br>짧게</h1>
+      <p class="lede">어떤 시스템이 무엇을 하고 시간을 어디에 써야 하는지. 숫자도 공식도 없이 꼭 알아야 할 것만 담았습니다.</p>
     </header>
-
-    <section id="start">
+    <details class="guide-toc-mobile">
+      <summary>목차</summary>
+      <ol>
+      <li><a href="#start"><span class="toc-num">01</span><span>무엇부터 할까</span></a></li>
+      <li><a href="#currencies"><span class="toc-num">02</span><span>재화</span></a></li>
+      <li><a href="#damage"><span class="toc-num">03</span><span>피해와 치명타</span></a></li>
+      <li><a href="#equipment"><span class="toc-num">04</span><span>곡괭이, 갑옷, 펫</span></a></li>
+      <li><a href="#golems"><span class="toc-num">05</span><span>골렘</span></a></li>
+      <li><a href="#temperature"><span class="toc-num">06</span><span>열</span></a></li>
+      <li><a href="#workers"><span class="toc-num">07</span><span>작업자</span></a></li>
+      <li><a href="#enchantments"><span class="toc-num">08</span><span>인챈트</span></a></li>
+      <li><a href="#floors"><span class="toc-num">09</span><span>층과 광석</span></a></li>
+      <li><a href="#weather"><span class="toc-num">10</span><span>날씨</span></a></li>
+      <li><a href="#skills"><span class="toc-num">11</span><span>스킬과 칭호</span></a></li>
+      <li><a href="#character"><span class="toc-num">12</span><span>캐릭터와 장비</span></a></li>
+      <li><a href="#arena"><span class="toc-num">13</span><span>아레나</span></a></li>
+      <li><a href="#tasks"><span class="toc-num">14</span><span>임무</span></a></li>
+      <li><a href="#trade"><span class="toc-num">15</span><span>상인</span></a></li>
+      <li><a href="#extras"><span class="toc-num">16</span><span>무료 보상</span></a></li>
+      <li><a href="#awakening"><span class="toc-num">17</span><span>각성</span></a></li>
+      <li><a href="#ascension"><span class="toc-num">18</span><span>승화</span></a></li>
+      <li><a href="#dungeons"><span class="toc-num">19</span><span>보스와 심연</span></a></li>
+      <li><a href="#store"><span class="toc-num">20</span><span>상점과 업적</span></a></li>
+      <li><a href="#progress"><span class="toc-num">21</span><span>진행과 커뮤니티</span></a></li>
+      </ol>
+    </details>
+    <section class="guide-section" id="start">
       <div class="section-head"><span class="section-num">01</span><h2>무엇부터 할까</h2></div>
       <p class="section-dek">게임은 깊이 내려갈수록 시스템을 하나씩 열어 줍니다.</p>
       <div class="strategy-track">
@@ -569,57 +149,56 @@
           새 시스템은 처음 열릴 때 짧은 튜토리얼로 소개됩니다. 화면이 어두워지는 단계에는 건너뛰기 버튼이 있습니다.
         </div>
     </section>
-
-    <section id="currencies">
+    <section class="guide-section" id="currencies">
       <div class="section-head"><span class="section-num">02</span><h2>재화</h2></div>
       <p class="section-dek">각각 다른 시스템을 굴립니다.</p>
       <div class="currency-grid">
-        <div class="cur-card" style="--dot:var(--cur-gold)">
+        <div class="cur-card cur-gold">
           <h4><span class="dot"></span>골드</h4>
           <p><b>광석을 캐서</b> 얻습니다. 작업자, 오프라인 시간, 매시간 무료 골드, 임무, 황금 풍선, 시간 건너뛰기, 행운의 룰렛도 골드를 줍니다.</p>
           <p>곡괭이, 강화, 아이템 스킬에 씁니다.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-diamond)">
+        <div class="cur-card cur-diamond">
           <h4><span class="dot"></span>다이아몬드</h4>
           <p><b>상점</b>, 프로모션 코드, 아레나 시즌 보상, 행운의 룰렛에서 얻습니다.</p>
           <p>펫, 골렘, Infinity 아이템, 시간 건너뛰기, 상자, 열쇠 묶음, 아레나 추가 공격, 장터 갱신에 씁니다.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-essence)">
+        <div class="cur-card cur-essence">
           <h4><span class="dot"></span>정수</h4>
           <p><b>각성</b> 보상입니다. 보스, 임무, 상인, 상점 패키지, 행운의 룰렛도 조금 줍니다.</p>
           <p>영구 각성 매개변수에 씁니다.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-taskium)">
+        <div class="cur-card cur-taskium">
           <h4><span class="dot"></span>Taskium</h4>
           <p>광석을 클릭할 때마다 조금씩 쌓이고, 행운의 룰렛에서도 얻습니다.</p>
           <p>임무를 수락하고 다시 뽑는 데 씁니다.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-key)">
+        <div class="cur-card cur-key">
           <h4><span class="dot"></span>던전 열쇠</h4>
           <p>상점에서 하루 한 개는 무료이며, 그 외에는 다이아몬드, 상점 패키지, 행운의 룰렛에서 얻습니다.</p>
           <p>보스전에 입장할 때 씁니다.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-skillstone)">
+        <div class="cur-card cur-skillstone">
           <h4><span class="dot"></span>스킬 스톤</h4>
           <p>상인, 상점 패키지, 행운의 룰렛에서 얻습니다.</p>
           <p>액티브 스킬을 강화하는 데 씁니다.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-orestone)">
+        <div class="cur-card cur-orestone">
           <h4><span class="dot"></span>광석 스톤</h4>
           <p>캐는 광석마다 떨어지고 업적, 보스, 심연 도전, 시간 건너뛰기, 행운의 룰렛에서도 나옵니다.</p>
           <p>교환과 그 수수료, 인챈트 제작, 작업자 강화에 씁니다.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-abysskey)">
+        <div class="cur-card cur-abysskey">
           <h4><span class="dot"></span>심연 열쇠</h4>
           <p>상점에서 하루 한 개는 무료이며, 그 외에는 다이아몬드와 상점 패키지로 얻습니다.</p>
           <p>심연 도전에 입장할 때 씁니다.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-pureessence)">
+        <div class="cur-card cur-pureessence">
           <h4><span class="dot"></span>순수 정수</h4>
           <p><b>승화</b> 보상이며 다른 곳에서는 얻을 수 없습니다.</p>
           <p>승화 매개변수에만 씁니다.</p>
         </div>
-        <div class="cur-card" style="--dot:var(--cur-elementium)">
+        <div class="cur-card cur-elementium">
           <h4><span class="dot"></span>Elementium</h4>
           <p>상인에서 모은 원소나 광석 스톤으로 만듭니다. 대장장이에게 장비를 팔아도 얻습니다.</p>
           <p>캐릭터와 크리스탈 능력치, 장터의 아이템에 씁니다.</p>
@@ -630,8 +209,7 @@
           다이아몬드, 던전 열쇠, 심연 열쇠는 서버에 보관됩니다. 쓰려면 온라인이어야 합니다.
         </div>
     </section>
-
-    <section id="damage">
+    <section class="guide-section" id="damage">
       <div class="section-head"><span class="section-num">03</span><h2>피해와 치명타</h2></div>
       <p class="section-dek">서로 다른 두 피해원과 그것을 배로 키우는 치명타.</p>
       <ul>
@@ -643,8 +221,7 @@
           <li>골렘, 축복, 오늘의 보너스가 그 위에 각자의 강화를 더합니다. 효과 상태 패널은 활성화된 모든 효과와 그 출처를 보여 줍니다.</li>
         </ul>
     </section>
-
-    <section id="equipment">
+    <section class="guide-section" id="equipment">
       <div class="section-head"><span class="section-num">04</span><h2>곡괭이, 갑옷, 펫</h2></div>
       <p class="section-dek">피해량과 버티는 힘의 토대.</p>
       <ul>
@@ -663,8 +240,7 @@
           각성은 곡괭이를 다시 잠그고 갑옷과 펫 강화, 곡괭이 숙련도를 초기화합니다. 펫 자체는 그대로 남습니다.
         </div>
     </section>
-
-    <section id="golems">
+    <section class="guide-section" id="golems">
       <div class="section-head"><span class="section-num">05</span><h2>골렘</h2></div>
       <p class="section-dek">오직 여러분을 강하게 만들어 주는 돌의 동료들.</p>
       <ul>
@@ -674,8 +250,7 @@
           <li>골렘은 절대 초기화되지 않습니다. 각성에도, 승화에도 마찬가지입니다.</li>
         </ul>
     </section>
-
-    <section id="temperature">
+    <section class="guide-section" id="temperature">
       <div class="section-head"><span class="section-num">06</span><h2>열</h2></div>
       <p class="section-dek">깊이 갈수록 더워지고, 열은 조용히 피해량을 깎습니다.</p>
       <p>열 저항이 층의 온도를 따라가지 못하면 피해량이 녹듯이 줄어듭니다. 갑옷 화면에는 열 저항 자동 구매 스위치가 있습니다. 열은 메인 광산에만 있으며, 일부 날씨 이벤트는 한동안 열을 바꿉니다.</p>
@@ -684,8 +259,7 @@
           광석이 갑자기 깨지지 않는 벽은 대개 열입니다. 다른 곳에 쓰기 전에 열 게이지를 확인하세요.
         </div>
     </section>
-
-    <section id="workers">
+    <section class="guide-section" id="workers">
       <div class="section-head"><span class="section-num">07</span><h2>작업자</h2></div>
       <p class="section-dek">게임을 켜 둔 동안 대신 캐 주는 조력자들.</p>
       <ul>
@@ -698,8 +272,7 @@
           작업자는 게임이 켜져 있을 때만 법니다. 각성은 레벨은 남기지만 회수하지 않은 수입은 지웁니다.
         </div>
     </section>
-
-    <section id="enchantments">
+    <section class="guide-section" id="enchantments">
       <div class="section-head"><span class="section-num">08</span><h2>인챈트</h2></div>
       <p class="section-dek">캐낸 재료로 인챈트를 만들어 곡괭이, 갑옷, 펫에 붙이세요.</p>
       <ul>
@@ -713,8 +286,7 @@
           각성은 인챈트를 지우지 않습니다. 다시 잠긴 아이템에 있던 인챈트는 인벤토리로 돌아옵니다.
         </div>
     </section>
-
-    <section id="floors">
+    <section class="guide-section" id="floors">
       <div class="section-head"><span class="section-num">09</span><h2>층과 광석</h2></div>
       <p class="section-dek">모든 층은 앞선 층보다 조금 더 어렵고 조금 더 짭짤합니다.</p>
       <ul>
@@ -731,14 +303,12 @@
           가루와 조각은 도달한 가장 깊은 층 근처에서 가장 잘 떨어집니다. 한참 아래에 머물면 확률이 눈에 띄게 낮아집니다.
         </div>
     </section>
-
-    <section id="weather">
+    <section class="guide-section" id="weather">
       <div class="section-head"><span class="section-num">10</span><h2>날씨</h2></div>
       <p class="section-dek">광산에도 나름의 기분이 있습니다.</p>
       <p>깊이 내려갈수록 메인 광산에서 날씨 이벤트가 열립니다. 각 이벤트는 한동안 이어지며 고유한 부가 효과를 가져오고, 일부는 층의 온도도 바꿉니다. 이벤트는 겹치지 않으며, 두 이벤트 사이에는 항상 조용한 시간이 있습니다.</p>
     </section>
-
-    <section id="skills">
+    <section class="guide-section" id="skills">
       <div class="section-head"><span class="section-num">11</span><h2>스킬과 칭호</h2></div>
       <p class="section-dek">시간제 강화와, 내려가기만 해도 따라오는 보너스.</p>
       <ul>
@@ -750,8 +320,7 @@
           먼저 과부하, 그다음 키우고 싶은 스킬 — 예를 들어 황금 광풍. 이어서 시간 역행을 쓰면 마지막 스킬의 재사용 대기시간이 줄어듭니다.
         </div>
     </section>
-
-    <section id="character">
+    <section class="guide-section" id="character">
       <div class="section-head"><span class="section-num">12</span><h2>캐릭터와 장비</h2></div>
       <p class="section-dek">아레나를 위해 만들어진 두 번째 성장 축.</p>
       <ul>
@@ -766,8 +335,7 @@
           캐릭터, 장비, 아레나 점수는 각성과 승화 모두에서 유지됩니다.
         </div>
     </section>
-
-    <section id="arena">
+    <section class="guide-section" id="arena">
       <div class="section-head"><span class="section-num">13</span><h2>아레나</h2></div>
       <p class="section-dek">다른 플레이어의 크리스탈을 공격하고 시즌 순위를 올리세요.</p>
       <ul>
@@ -779,8 +347,7 @@
           <li>시즌은 한 달 동안 이어집니다. 시즌이 끝나면 점수가 초기화되고, 상위 플레이어는 다이아몬드를 받으며, 상위 세 명은 영구 메달을, 우승자는 시즌 챔피언 칭호를 받습니다.</li>
         </ul>
     </section>
-
-    <section id="tasks">
+    <section class="guide-section" id="tasks">
       <div class="section-head"><span class="section-num">14</span><h2>임무</h2></div>
       <p class="section-dek">클릭을 두 번째 수입으로 바꿔 주는 곁길.</p>
       <ul>
@@ -788,14 +355,12 @@
           <li><strong>일일 미션</strong>은 매일 갱신되며 완료할 때마다 짧은 강화를 줍니다. 패널에서 보상 받는 것을 잊지 마세요.</li>
         </ul>
     </section>
-
-    <section id="trade">
+    <section class="guide-section" id="trade">
       <div class="section-head"><span class="section-num">15</span><h2>상인</h2></div>
       <p class="section-dek">남는 자원이 쓸모 있는 것으로 바뀌는 곳.</p>
       <p>광석 스톤을 정수, 스킬 스톤, Elementium으로 바꾸고, 모은 원소를 Elementium으로 바꾸고, 인챈트 재료와 제련석을 한 단계 위로 교환하고, 필요 없는 인챈트를 분해할 수 있습니다. 교환 수수료는 광석 스톤으로 냅니다. 스킬 스톤 교환은 상점에서 아무것도 사지 않고 스킬을 강화하는 길입니다.</p>
     </section>
-
-    <section id="extras">
+    <section class="guide-section" id="extras">
       <div class="section-head"><span class="section-num">16</span><h2>무료 보상</h2></div>
       <p class="section-dek">들르기만 하면 받을 수 있는 자원들.</p>
       <ul>
@@ -810,8 +375,7 @@
           <li><strong>프로모션 코드</strong> - 공지에서 나눠 드리는 코드는 설정 메뉴에서 입력할 수 있습니다.</li>
         </ul>
     </section>
-
-    <section id="awakening">
+    <section class="guide-section" id="awakening">
       <div class="section-head"><span class="section-num">17</span><h2>각성</h2></div>
       <p class="section-dek">이번 회차의 진행을 영구적인 힘으로 바꾸세요.</p>
       <ul>
@@ -831,8 +395,7 @@
           각성 전에 몇 층 더 내려가는 편이, 바로 다음 각성을 이어서 하는 것보다 대개 이득입니다.
         </div>
     </section>
-
-    <section id="ascension">
+    <section class="guide-section" id="ascension">
       <div class="section-head"><span class="section-num">18</span><h2>승화</h2></div>
       <p class="section-dek">각성 위에 얹히는 두 번째 층.</p>
       <ul>
@@ -847,8 +410,7 @@
           승화는 한 회차가 아니라 순환 전체를 빠르게 합니다. 정수 매개변수가 비싸지고 한 번 더 각성을 해도 별로 늘지 않을 때가 적기입니다.
         </div>
     </section>
-
-    <section id="dungeons">
+    <section class="guide-section" id="dungeons">
       <div class="section-head"><span class="section-num">19</span><h2>보스와 심연</h2></div>
       <p class="section-dek">메인 광산 밖에 있는 두 가지 시간제 도전.</p>
       <ul>
@@ -864,8 +426,7 @@
           보스가 쓰러지기 전에 시간이 끝나면 보상은 없고 쓴 열쇠도 돌아오지 않습니다.
         </div>
     </section>
-
-    <section id="store">
+    <section class="guide-section" id="store">
       <div class="section-head"><span class="section-num">20</span><h2>상점과 업적</h2></div>
       <p class="section-dek">다이아몬드, 열쇠, 묶음, 프리미엄, 시간 건너뛰기, 상자, 골렘, 그리고 영구 Infinity 아이템.</p>
       <ul>
@@ -879,8 +440,7 @@
           <li><strong>업적</strong>은 보상을 주며, 보상은 직접 받아야 합니다.</li>
         </ul>
     </section>
-
-    <section id="progress">
+    <section class="guide-section" id="progress">
       <div class="section-head"><span class="section-num">21</span><h2>진행과 커뮤니티</h2></div>
       <p class="section-dek">회차를 확인하는 곳, 진행이 지켜지는 방식, 그리고 그것을 공유하는 방법.</p>
       <ul>
@@ -893,10 +453,15 @@
           <li>사양이 낮은 컴퓨터에서는 설정의 <strong>그림자 사용</strong>을 끄면 성능이 좋아집니다.</li>
         </ul>
     </section>
-
-    <footer class="doc-footer">게임은 업데이트로 달라집니다. 이 가이드는 전체 흐름을 보여 줍니다. 실제 결제 상품의 가격은 Steam이 여러분의 통화로 표시합니다.</footer>
-  </main>
+    <p class="guide-note">게임은 업데이트로 달라집니다. 이 가이드는 전체 흐름을 보여 줍니다. 실제 결제 상품의 가격은 Steam이 여러분의 통화로 표시합니다.</p>
+  </div>
 </div>
-
+</main>
+<div class="wrap">
+  <footer class="site">
+    <span>© 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> · <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html" hreflang="en">개인정보 처리방침</a> · <a href="terms-of-service.html" hreflang="en">서비스 약관</a></span>
+  </footer>
+</div>
 </body>
 </html>

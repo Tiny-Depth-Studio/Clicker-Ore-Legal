@@ -5,13 +5,18 @@ Game site for Clicker Ore, served by GitHub Pages at https://tiny-depth-studio.g
 Shipped game builds read the privacy policy, the terms, `player_guide_<code>.html` and `site/data/updates_<language>.json`
 from here, so the address and those file names must not move.
 
-`index.html`, `404.html` and `player_guide_<code>.html` in the root are **generated**; never hand-edit them, the next
-build overwrites them. `site/data/updates_*.json` is written by the game repository's `Tools/UpdateNewsBuilder`.
+The site comes in the 18 languages the game ships. English is `index.html`; every other language is
+`<code>/index.html`, and the guides are `player_guide_<code>.html`. A flag menu in the top bar switches language.
+The privacy policy and terms stay in English.
+
+`index.html`, `<code>/index.html`, `404.html`, `player_guide_<code>.html` and `assets/site.css` are **generated**;
+never hand-edit them, the next build overwrites them. `site/data/updates_*.json` is written by the game repository's
+`Tools/UpdateNewsBuilder`.
 
 ```bash
-python site/steam.py         # store data + announcements -> site/data/steam.json
-python site/build_site.py    # render index.html and 404.html
-python site/guide/build.py   # render the 18 player_guide_<code>.html (details in site/guide/README.md)
+python site/steam.py         # store data, art and screenshots -> site/data/steam.json
+python site/store_text.py    # store description + feature list per language, from the marketing repository
+python site/build_site.py    # render every landing page, every guide, 404.html and assets/site.css
 ```
 
 ## What lives where
@@ -20,9 +25,12 @@ python site/guide/build.py   # render the 18 player_guide_<code>.html (details i
 | --- | --- |
 | `site/steam.py` | the only place that talks to Steam. Writes `data/steam.json`. |
 | `site/data/steam.json` | **generated, committed.** Store copy, artwork URLs, the six newest announcements. Committed so a build works with no network. |
-| `site/build_site.py` | renders `index.html` from that JSON plus the guide language modules, and `404.html`, which Pages serves for any missing path under the site. |
-| `site/base_style.py` | the studio's base stylesheet, the same file on every Tiny Depth Studio site (layout, type scale, top bar, hero, buttons, cards, grids, footer). Change it in all four site repositories together. |
-| `site/landing_style.py` | the Clicker Ore theme on top of the base (landing and 404 pages). Named apart from `site/guide/style.py` so the two never shadow each other on `sys.path`. |
+| `site/store_text.py` | reads the store page text (short description, feature list) per language from `../Tiny-Depth-Studio-Marketing/ClickerOre/StoreText/` into `data/store_text.json` (**generated, committed**). Run it by hand after the store text changes. |
+| `site/build_site.py` | gathers Clicker Ore's data and renders every page through `site/game_site.py`. `404.html` is what Pages serves for any missing path under the site. |
+| `site/game_site.py` | the page layout of every Tiny Depth Studio game site (head, top bar, hero, features, updates, media, guide, legal, footer, guide pages). The same file in all three `<Game>-Legal` repositories: change it in all three together. |
+| `site/i18n.py`, `site/data/i18n/common.json` | languages, dates and the page text every studio site shares, in every language; the same files in all four site repositories. A build fails when a language misses a key, so no page mixes two languages. |
+| `site/base_style.py` | the studio's base stylesheet, the same file on every Tiny Depth Studio site (layout, type scale, top bar, language menu, hero, buttons, cards, grids, guide, footer). Change it in all four site repositories together. |
+| `site/landing_style.py` | the Clicker Ore theme on top of the base. |
 | `site/data/updates_<language>.json` | **generated, committed** by `../Clicker-Ore-Game/Tools/UpdateNewsBuilder` from the patch notes in the marketing repository. The game's in-game news panel downloads them; never rename or move them. |
 | `site/guide/` | the player guide generator: prose per language, balance numbers, names from the game (`site/guide/README.md`). |
 
@@ -41,31 +49,28 @@ push that touches `site/`, and on demand from the Actions tab
 changed** - `steam.py` writes no fetch timestamp, so an unchanged feed produces an
 unchanged file and no commit.
 
-After a Steam announcement goes up, the page carries it at the next run at the latest.
-To publish it immediately, trigger the workflow by hand or run the two commands above
-and push.
+The updates section of every landing page shows the newest notes from
+`site/data/updates_<language>.json`, in the page's language, and links to the Steam news
+hub. A new patch note is on the site as soon as those files are pushed.
 
 ## Security
 
 The pages ship no JavaScript. Every page (landing, 404, guides, privacy policy and terms)
 carries a Content-Security-Policy `<meta>`: no script, no forms, no `<base>`, images only
-from this site (plus Steam's CDN on the landing page). `style-src` is `'unsafe-inline'`
-because the pages use inline `<style>` blocks and a few `style="..."` attributes; with
-scripts blocked that only allows CSS. The policy lives in the templates (`build_site.py`,
-`site/guide/build.py`) and in the two hand-written legal pages.
+from this site, the studio's flags and Steam's CDN. The generated pages load one stylesheet,
+`assets/site.css`, and allow styles from this origin only (`style-src 'self'`). The two
+hand-written legal pages keep their own inline `<style>` block. The generated policy lives
+in `site/game_site.py`.
 
 Workflow actions are pinned to commit SHAs; Dependabot (`.github/dependabot.yml`)
 proposes updates monthly.
 
 ## Notes
 
-- **Announcements are shown as posted.** Steam's news API has no language parameter, so
-  whatever language an announcement was written in is what appears. Only an excerpt is
-  rendered (the body is Steam's own markup) with a link to the full post.
-- **Duplicate announcements are folded.** The same title posted twice keeps the newest
-  copy, which is why the feed shows six items where the API returns fourteen.
-- **Artwork is hotlinked** from `shared.akamai.steamstatic.com`. Those URLs carry a
-  version stamp, so a fetch picks up new store art without adding binaries here.
+- **Artwork is hotlinked** from Steam's CDN. Those URLs carry a version stamp, so a fetch
+  picks up new store art without adding binaries here.
 - The trailer is a thumbnail linking to the store page: Steam only serves DASH and HLS
   manifests for it, which a plain `<video>` tag cannot play.
+- The flags in the language menu are served by the studio site (`/assets/flags/<code>.svg`
+  on the same domain), so this repository keeps none.
 - The app id lives in `steam.py` (`APP_ID = 3810540`).

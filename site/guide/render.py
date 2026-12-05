@@ -263,7 +263,7 @@ def currency_cards(lang, values, names):
             continue
         entry = lang["currencies"][slug]
         cards.append(
-            '<div class="cur-card" style="--dot:var(--{0})">\n'
+            '<div class="cur-card {0}">\n'
             '          <h4><span class="dot"></span>{1}</h4>\n'
             '          <p>{2}</p>\n'
             '          <p>{3}</p>\n'
