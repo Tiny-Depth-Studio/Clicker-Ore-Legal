@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>CÂN BẰNG</b>\n- Máu của quặng ở các tầng sâu tăng nhanh hơn giờ bắt đầu sau tầng 100.000 thay vì tầng 1000; tiến độ đến tầng 100.000 vẫn như trước 1.15.0.\n\nChúc đào vui vẻ!",
+   "date": "2026-12-08",
+   "id": "2026-12-08_1.15.1",
+   "subtitle": "Máu của quặng tăng nhanh hơn giờ chỉ bắt đầu sau tầng 100.000",
+   "summary": "Máu của quặng tăng nhanh hơn giờ bắt đầu sau tầng 100.000 thay vì tầng 1000; tiến độ đến tầng đó vẫn như trước.",
+   "title": "1.15.1 Ghi chú bản vá — 8 tháng 12, 2026",
+   "version": "1.15.1"
+  },
+  {
    "body": "<b>MỚI</b>\n- Cuộn giấy rune đã có mặt: viết một cuộn giấy ở Thợ chế tạo bằng cách đồ theo những ký tự mờ trên giấy; bạn đồ càng chính xác, hiệu ứng của nó càng mạnh.\n- Cuộn giấy được trang bị lên rune; mỗi rune có bốn ô cuộn giấy, mở dần khi bạn xuống sâu hơn.\n- Mực rune cần để viết cuộn giấy rơi ra khi bạn phá quặng.\n- Trong bảng vẽ, bạn có thể luyện tập không giới hạn thời gian và xem trước độ chính xác của bạn sẽ mang lại bao nhiêu sức mạnh.\n- Các giải Đấu trường đã có mặt: người chơi được chia vào năm giải từ Đồng đến Kim Cương, mỗi giải có ba hạng, dựa trên sức mạnh của họ khi mùa giải bắt đầu.\n- Đối thủ của bạn được chọn trước tiên từ hạng của chính bạn; xếp hạng và phần thưởng mùa giải được tính theo từng hạng.\n- Thẻ xếp hạng Đấu trường giờ hiển thị 10 người chơi đứng đầu hạng của bạn và thứ hạng của chính bạn.\n- Túi đồ giờ có bộ lọc theo loại vật phẩm, bậc, đã trang bị hay chưa và chỉ số; khi chọn một chỉ số, vật phẩm sẽ được sắp xếp theo chỉ số đó.\n\n<b>CẢI TIẾN</b>\n- Các thẻ trong Hướng dẫn gọn gàng hơn: các bộ sưu tập liên quan giờ nằm chung một thẻ thành các nhóm có tiêu đề.\n- Khi rê chuột lên biểu tượng rune hoặc linh hồn, giờ sẽ hiện tên, cấp và hiệu ứng của nó.\n- Các thông báo nổi trên màn hình giờ đều biến mất sau cùng một khoảng thời gian ngắn.\n- Menu chạy mượt hơn khi nâng cấp hàng loạt.\n- Tệp lưu được bảo vệ bằng mã hóa mạnh hơn; các bản lưu cũ được tự động chuyển đổi trong lần đầu bạn chơi.\n\n<b>CÂN BẰNG</b>\n- Sau tầng 1000, máu của quặng tăng càng nhanh khi bạn càng xuống sâu; tiến độ ở các tầng rất sâu sẽ chậm hơn.\n- Phần thưởng mùa giải Đấu trường giảm một nửa, và trong các mùa giải có giải đấu, chỉ những người chơi xếp hạng cao nhất của mỗi hạng mới nhận được.\n\nChúc đào vui vẻ!",
    "date": "2026-12-08",
    "id": "2026-12-08_1.15.0",
@@ -169,15 +178,6 @@
    "subtitle": "Phù phép, hành trang, nhiệm vụ hằng ngày và hệ thống danh vọng viết lại đã có mặt!",
    "summary": "Hệ thống phù phép, hành trang, trang Thợ thủ công, nhiệm vụ hằng ngày, nhảy tầng, nhật ký hoạt động và cân bằng danh vọng được viết lại từ đầu.",
    "title": "1.6.13 Cập nhật lớn — 6 tháng 9 năm 2026",
-   "version": "1.6.13"
-  },
-  {
-   "body": "Trong bản cập nhật tôi sẽ phát hành trong vòng một tuần, tôi thay đổi nghiêm túc phần cân bằng của trò chơi. Tôi làm việc này khi biết rõ nó sẽ ảnh hưởng đến tiến trình bạn đã gây dựng, và trước hết tôi muốn xin lỗi vì điều đó.\n\nTôi làm trò chơi này một mình, nên những dòng này cũng do chính tôi viết bằng lời của mình.\n\nKhi nhìn vào dữ liệu kể từ ngày phát hành và những gì các bạn báo lại, một điều trở nên rõ ràng: một số con số không khớp với nhau. Có những hướng đi nhanh hơn nhiều so với mức đáng có, trong khi những hướng khác lại bị nghẽn một cách không cần thiết. Thay vì vá từng chỗ một, tôi chọn làm lại cân bằng một cách tổng thể, vì những sửa chữa nhỏ chỉ trì hoãn vấn đề thật sự.\n\nĐiều đó có nghĩa rõ ràng: một số giá trị bạn đã quen sẽ thay đổi. Một hướng đi bạn theo đuổi bấy lâu có thể vận hành khác đi, và một phần thu nhập sẽ được tính lại. Tiến trình của bạn không bị xóa và bạn không mất bất cứ thứ gì mình có, nhưng nhịp của trò chơi thay đổi. Tôi biết điều này có thể gây khó chịu với người đã chơi lâu.\n\nĐổi lại, điều tôi có thể nói là: trò chơi trở nên tốt hơn nhiều sau thay đổi này. Tiến trình trở nên nhất quán với chính nó, những chỗ tắc nghẽn ở giai đoạn sau được mở ra, và những chỗ tăng tốc vô lý ở giai đoạn đầu ổn định lại. Đây là phiên bản trụ được về lâu dài.\n\nCùng bản cập nhật đó, nội dung lớn cũng sẽ vào game. Các hệ thống mới, những hướng phát triển mới và những phần bổ sung tôi đã làm trong thời gian dài sẽ đến với phiên bản này. Bạn sẽ thấy chi tiết trong ghi chú cập nhật vào ngày phát hành.\n\nĐể bạn không đơn độc giữa thay đổi này, tôi sẽ tặng 100 kim cương, một lần duy nhất, cho mọi người chơi mở game trong vòng một tuần sau khi bản cập nhật lên sóng. Tôi muốn bạn có chút dư địa trong lúc làm quen với cân bằng mới. Để nhận, bạn chỉ cần tải bản cập nhật và mở trò chơi trong tuần đó.\n\nCảm ơn bạn đã đi cùng tôi đến đây, đã báo lỗi và đã mong trò chơi tốt hơn. Tôi vẫn đang đọc phản hồi của các bạn.\n\nChúc đào mỏ vui vẻ!",
-   "date": "2026-08-31",
-   "id": "2026-08-31_1.6.13",
-   "subtitle": "Trong vòng một tuần sẽ có bản cập nhật cân bằng lớn.",
-   "summary": "Tôi đã làm lại cân bằng một cách tổng thể, và mọi người chơi mở game trong vòng một tuần sau bản cập nhật sẽ nhận được 100 kim cương, một lần duy nhất.",
-   "title": "Về thay đổi cân bằng sắp tới — 31 tháng 8, 2026",
    "version": "1.6.13"
   }
  ],

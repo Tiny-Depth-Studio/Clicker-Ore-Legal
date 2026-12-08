@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>DENGE</b>\n- Derin katlarda cevher canının hızlanan artışı artık 1000. kat yerine 100.000. kattan sonra başlıyor; 100.000. kata kadar ilerleme 1.15.0 öncesindeki gibi.\n\nİyi kazılar!",
+   "date": "2026-12-08",
+   "id": "2026-12-08_1.15.1",
+   "subtitle": "Derin katlardaki can artışı artık 100.000. kattan sonra başlıyor",
+   "summary": "Cevher canının hızlanan artışı 1000. kat yerine 100.000. kattan sonra başlıyor; o kata kadar ilerleme eskisi gibi.",
+   "title": "1.15.1 Yama Notları — 8 Aralık 2026",
+   "version": "1.15.1"
+  },
+  {
    "body": "<b>YENİLİKLER</b>\n- Rün Parşömenleri eklendi: Zanaatkâr'da soluk yazıları kâğıda çizerek parşömen yaz, ne kadar isabetli çizersen etkileri o kadar güçlü olur.\n- Parşömenler rünlere takılır; her rünün kat ilerledikçe açılan dört parşömen yuvası var.\n- Parşömen yazmak için gereken Rün Mürekkebi cevher kırarken düşer.\n- Çizim panelinde süresiz alıştırma yapabilir, isabetine göre hangi gücü alacağını önceden görebilirsin.\n- Arena Ligleri geldi: oyuncular sezon başındaki güçlerine göre Bronz'dan Elmas'a beş lige ve her ligde üç kademeye ayrılıyor.\n- Rakiplerin önce kendi kademenden geliyor; sıralama ve sezon ödülleri kademe başına.\n- Arena sıralama sekmesi artık kendi kademenin ilk 10 oyuncusunu ve senin sıranı gösteriyor.\n- Envantere filtreler eklendi: eşya türü, nadirlik, takılı olup olmadığı ve stat; stat seçince eşyalar o stata göre sıralanır.\n\n<b>İYİLEŞTİRMELER</b>\n- Rehber sekmeleri toparlandı: ilgili koleksiyonlar artık tek sekmede başlıklı gruplar halinde.\n- Rün ve ruh ikonlarının üzerine gelince adı, seviyesi ve etkisi görünüyor.\n- Ekrandaki uçan mesajlar artık hep aynı kısa sürede kayboluyor.\n- Toplu yükseltmelerde menüler daha akıcı.\n- Kayıt dosyaları daha güçlü bir şifrelemeyle korunuyor; eski kayıtlar ilk açılışta kendiliğinden dönüştürülür.\n\n<b>DENGE</b>\n- 1000. kattan sonra cevherlerin canı derinleştikçe giderek daha hızlı artıyor; çok derin katlarda ilerleme yavaşladı.\n- Arena sezon ödülleri yarıya indirildi ve lig sezonlarında ödülü her kademenin üst sıralarındaki oyuncular alıyor.\n\nİyi kazılar!",
    "date": "2026-12-08",
    "id": "2026-12-08_1.15.0",
@@ -169,15 +178,6 @@
    "subtitle": "Efsunlar, envanter, günlük görevler ve yeniden yazılmış prestij geldi!",
    "summary": "Efsun sistemi, envanter, Zanaatkâr sayfası, günlük görevler, kat zıplama, etkinlik günlüğü ve baştan yazılan prestij dengesi.",
    "title": "1.6.13 Büyük Güncelleme — 6 Eylül 2026",
-   "version": "1.6.13"
-  },
-  {
-   "body": "Bir hafta içinde yayınlayacağım güncellemede oyunun dengesine ciddi bir müdahale yapıyorum. Bunun sizin kurduğunuz ilerlemeyi etkileyeceğini bilerek yapıyorum ve önce bunun için özür dilemek istiyorum.\n\nBu oyunu tek başıma yapıyorum, o yüzden bu satırları da doğrudan kendi ağzımdan yazıyorum.\n\nOyunu yayınladığımdan beri gelen verilere ve sizin bildirdiklerinize baktığımda şunu gördüm: bazı sayılar birbirini tutmuyordu. Bazı yollar olması gerekenden çok daha hızlı, bazıları ise gereksiz yere tıkalıydı. Bunları tek tek yamamak yerine dengeyi bütün olarak ele almayı seçtim, çünkü küçük düzeltmeler asıl sorunu erteliyordu.\n\nBunun anlamı açık: alıştığınız bazı değerler değişecek. Bir süredir aynı şekilde ilerlediğiniz bir yol farklı işleyebilir, bazı kazançlar yeniden hesaplanacak. İlerlemeniz silinmiyor, hiçbir şeyinizi kaybetmiyorsunuz; ama oyunun ritmi değişiyor. Uzun süredir oynayan biri için bunun rahatsız edici olabileceğini biliyorum.\n\nKarşılığında söyleyebileceğim şu: oyun bu değişiklikten çok daha iyi çıkıyor. İlerleme kendi içinde tutarlı hale geliyor, geç oyunda tıkanan yerler açılıyor, erken oyunda anlamsız hızlanan yerler oturuyor. Uzun vadede oynanabilir olan sürüm bu.\n\nAynı güncellemeyle birlikte oyuna büyük içerikler de girecek. Yeni sistemler, yeni ilerleme yolları ve üzerinde uzun süredir çalıştığım eklemeler bu sürümle geliyor. Ayrıntılarını yayın günü yama notlarında bulacaksınız.\n\nSizi bu değişikliğin ortasında bırakmamak için, güncelleme yayına girdikten sonraki bir hafta içinde oyuna giren her oyuncuya bir kereye mahsus 100 elmas hediye edeceğim. Yeni dengeye alışırken elinizde bir hareket alanı olsun istedim. Ödülünüzü almak için tek yapmanız gereken o bir hafta içinde güncellemeyi indirip oyunu açmak.\n\nBuraya kadar benimle geldiğiniz, hataları bildirdiğiniz ve oyunun daha iyi olmasını istediğiniz için teşekkür ederim. Geri bildirimlerinizi okumaya devam ediyorum.\n\nİyi kazılar!",
-   "date": "2026-08-31",
-   "id": "2026-08-31_1.6.13",
-   "subtitle": "Bir hafta içinde büyük bir denge güncellemesi geliyor.",
-   "summary": "Dengeyi bütün olarak yeniden ele aldım; güncellemeden sonraki bir hafta içinde oyuna giren her oyuncuya bir kereye mahsus 100 elmas hediye edeceğim.",
-   "title": "Yaklaşan Denge Değişikliği Hakkında — 31 Ağustos 2026",
    "version": "1.6.13"
   }
  ],

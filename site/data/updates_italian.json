@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>BILANCIAMENTO</b>\n- La crescita più rapida della salute dei minerali sui piani profondi ora inizia dopo il piano 100.000 invece del piano 1000; fino al piano 100.000 si avanza come prima della 1.15.0.\n\nBuono scavo!",
+   "date": "2026-12-08",
+   "id": "2026-12-08_1.15.1",
+   "subtitle": "La crescita più rapida della salute dei minerali ora inizia dopo il piano 100.000",
+   "summary": "La crescita più rapida della salute dei minerali ora inizia dopo il piano 100.000 invece del piano 1000; fino a lì si avanza come prima.",
+   "title": "1.15.1 Note della patch — 8 dicembre 2026",
+   "version": "1.15.1"
+  },
+  {
    "body": "<b>NOVITÀ</b>\n- Arrivano le Pergamene runiche: scrivi una pergamena dall'Artigiano ripassando sulla carta dei glifi sbiaditi; più il tratto è preciso, più i suoi effetti sono potenti.\n- Le pergamene si equipaggiano sulle rune; ogni runa ha quattro slot per pergamene che si aprono man mano che scendi più in profondità.\n- L'Inchiostro runico che serve per scrivere le pergamene cade mentre rompi i minerali.\n- Nel pannello di disegno puoi allenarti senza limiti di tempo e vedere in anticipo quanta potenza ti darà la tua precisione.\n- Arrivano le Leghe dell'Arena: i giocatori sono divisi in cinque leghe, dal Bronzo al Diamante, ognuna con tre divisioni, in base alla loro potenza all'inizio della stagione.\n- I tuoi avversari arrivano prima dalla tua divisione; classifiche e ricompense di stagione sono per divisione.\n- La scheda della classifica dell'Arena ora mostra i primi 10 giocatori della tua divisione e la tua posizione.\n- L'inventario ora ha filtri per tipo di oggetto, rarità, equipaggiato o no e statistica; scegliendo una statistica, gli oggetti vengono ordinati in base a quella statistica.\n\n<b>MIGLIORIE</b>\n- Le schede della Guida sono più ordinate: le collezioni correlate ora condividono una sola scheda, in gruppi con un titolo.\n- Passando il cursore sull'icona di una runa o di un'anima ora ne vedi nome, livello ed effetto.\n- I messaggi fluttuanti sullo schermo ora svaniscono tutti dopo lo stesso breve tempo.\n- I menu sono più fluidi durante i potenziamenti multipli.\n- I file di salvataggio sono protetti da una crittografia più robusta; i vecchi salvataggi vengono convertiti automaticamente la prima volta che giochi.\n\n<b>BILANCIAMENTO</b>\n- Oltre il piano 1000, la salute dei minerali cresce sempre più in fretta man mano che scendi; sui piani molto profondi si avanza più lentamente.\n- Le ricompense di stagione dell'Arena sono dimezzate e, nelle stagioni a leghe, le ricevono solo i giocatori in cima alla classifica di ogni divisione.\n\nBuono scavo!",
    "date": "2026-12-08",
    "id": "2026-12-08_1.15.0",
@@ -169,15 +178,6 @@
    "subtitle": "Arrivano gli incantesimi, l'inventario, le missioni giornaliere e un prestigio ricostruito!",
    "summary": "Il sistema di incantesimi, l'inventario, la pagina Artigiano, le missioni giornaliere, il salto di piano, il registro attività e un bilanciamento del prestigio riscritto da zero.",
    "title": "1.6.13 Aggiornamento maggiore — 6 settembre 2026",
-   "version": "1.6.13"
-  },
-  {
-   "body": "Nell'aggiornamento che pubblicherò entro una settimana intervengo in modo deciso sul bilanciamento del gioco. Lo faccio sapendo che toccherà i progressi che hai costruito, e prima di tutto voglio scusarmene.\n\nRealizzo questo gioco da solo, quindi scrivo queste righe con parole mie.\n\nGuardando i dati dal lancio e le vostre segnalazioni, una cosa è apparsa chiara: alcuni numeri non tornavano. Alcune strade erano molto più rapide del previsto, altre bloccate senza motivo. Invece di rattopparle una a una, ho scelto di rivedere il bilanciamento nel suo insieme, perché le correzioni piccole rimandavano soltanto il problema vero.\n\nIl significato è chiaro: alcuni valori a cui sei abituato cambieranno. Una strada che percorri da un po' potrebbe funzionare diversamente e alcuni guadagni saranno ricalcolati. I tuoi progressi non vengono cancellati e non perdi nulla di ciò che possiedi, ma il ritmo del gioco cambia. So che per chi gioca da tempo questo può essere fastidioso.\n\nQuello che posso dire in cambio è questo: il gioco esce molto migliore da questo cambiamento. La progressione diventa coerente con se stessa, i colli di bottiglia della fase avanzata si aprono e i punti che acceleravano senza senso all'inizio si assestano. Questa è la versione che regge nel lungo periodo.\n\nLo stesso aggiornamento porta anche contenuti importanti. Nuovi sistemi, nuove vie di progressione e aggiunte a cui lavoro da tempo arrivano con questa versione. Troverai i dettagli nelle note della patch il giorno dell'uscita.\n\nPer non lasciarti solo in mezzo a questo cambiamento, regalerò 100 diamanti, una sola volta, a ogni giocatore che aprirà il gioco entro una settimana dalla pubblicazione dell'aggiornamento. Volevo che avessi un margine mentre ti abitui al nuovo equilibrio. Per riceverli ti basta scaricare l'aggiornamento e avviare il gioco entro quella settimana.\n\nGrazie per essere arrivato fin qui con me, per aver segnalato i problemi e per aver voluto un gioco migliore. Continuo a leggere i vostri riscontri.\n\nBuono scavo!",
-   "date": "2026-08-31",
-   "id": "2026-08-31_1.6.13",
-   "subtitle": "Tra una settimana arriva un grande aggiornamento di bilanciamento.",
-   "summary": "Ho rivisto il bilanciamento nel suo insieme, e ogni giocatore che aprirà il gioco entro una settimana dall'aggiornamento riceverà 100 diamanti, una sola volta.",
-   "title": "Sul prossimo riequilibrio — 31 agosto 2026",
    "version": "1.6.13"
   }
  ],

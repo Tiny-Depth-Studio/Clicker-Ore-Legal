@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>EQUILIBRIO</b>\n- El crecimiento más rápido de la vida de los minerales en los pisos profundos ahora empieza después del piso 100.000 en lugar del 1000; hasta el piso 100.000, el progreso es como antes de la 1.15.0.\n\n¡Feliz excavación!",
+   "date": "2026-12-08",
+   "id": "2026-12-08_1.15.1",
+   "subtitle": "El crecimiento más rápido de la vida de los minerales ahora empieza después del piso 100.000",
+   "summary": "El crecimiento más rápido de la vida de los minerales ahora empieza después del piso 100.000 en lugar del 1000; hasta ese piso, el progreso es como antes.",
+   "title": "1.15.1 Notas del parche — 8 de diciembre de 2026",
+   "version": "1.15.1"
+  },
+  {
    "body": "<b>NOVEDADES</b>\n- Llegan los Pergaminos rúnicos: escribe un pergamino en el Artesano trazando glifos tenues sobre el papel; cuanto más preciso sea tu trazo, más fuertes serán sus efectos.\n- Los pergaminos se equipan en las runas; cada runa tiene cuatro ranuras de pergamino que se abren a medida que bajas más.\n- La Tinta rúnica que necesitas para escribir pergaminos cae mientras rompes minerales.\n- En el panel de dibujo puedes practicar sin límite de tiempo y ver de antemano cuánto poder te dará tu precisión.\n- Llegan las Ligas de la Arena: los jugadores se reparten en cinco ligas, de Bronce a Diamante, cada una con tres divisiones, según su poder al inicio de la temporada.\n- Tus rivales salen primero de tu propia división; las clasificaciones y las recompensas de temporada son por división.\n- La pestaña de clasificación de la Arena ahora muestra los 10 mejores jugadores de tu división y tu propio puesto.\n- El inventario ahora tiene filtros por tipo de objeto, rango, equipado o no y estadística; al elegir una estadística, los objetos se ordenan por ella.\n\n<b>MEJORAS</b>\n- Las pestañas de la Guía están más ordenadas: las colecciones relacionadas ahora comparten una pestaña como grupos con título.\n- Al pasar el cursor sobre el icono de una runa o un alma ahora se ven su nombre, su nivel y su efecto.\n- Los mensajes flotantes en pantalla ahora desaparecen todos tras el mismo tiempo breve.\n- Los menús van más fluidos durante las mejoras en masa.\n- Los archivos de guardado están protegidos con un cifrado más fuerte; las partidas antiguas se convierten automáticamente la primera vez que juegas.\n\n<b>EQUILIBRIO</b>\n- Pasado el piso 1000, la vida de los minerales crece más rápido cuanto más bajas; el progreso en los pisos muy profundos es más lento.\n- Las recompensas de temporada de la Arena se reducen a la mitad, y en las temporadas de ligas solo las reciben los jugadores mejor clasificados de cada división.\n\n¡Feliz excavación!",
    "date": "2026-12-08",
    "id": "2026-12-08_1.15.0",
@@ -169,15 +178,6 @@
    "subtitle": "¡Llegan los encantamientos, el inventario, las misiones diarias y un prestigio reconstruido!",
    "summary": "El sistema de encantamientos, el inventario, la página del Artesano, las misiones diarias, el salto de piso, el registro de actividad y un equilibrio del prestigio reescrito desde cero.",
    "title": "1.6.13 Actualización mayor — 6 de septiembre de 2026",
-   "version": "1.6.13"
-  },
-  {
-   "body": "En la actualización que publicaré dentro de una semana voy a tocar seriamente el equilibrio del juego. Lo hago sabiendo que afectará al progreso que has construido, y quiero pedirte perdón por ello antes que nada.\n\nHago este juego yo solo, así que estas líneas también las escribo con mis propias palabras.\n\nAl mirar los datos desde el lanzamiento y lo que me habéis reportado, vi algo con claridad: algunos números no cuadraban. Algunas vías eran mucho más rápidas de lo que debían, y otras estaban bloqueadas sin motivo. En lugar de parchearlas una a una, decidí rehacer el equilibrio en su conjunto, porque los arreglos pequeños solo aplazaban el problema real.\n\nLo que esto significa está claro: algunos valores a los que estás acostumbrado van a cambiar. Una vía que llevas tiempo siguiendo puede funcionar de otra forma, y algunas ganancias se recalcularán. Tu progreso no se borra y no pierdes nada de lo que tienes, pero el ritmo del juego cambia. Sé que esto puede incomodar a quien lleva mucho tiempo jugando.\n\nLo que puedo decir a cambio es esto: el juego sale mucho mejor de este cambio. La progresión se vuelve coherente consigo misma, los atascos del final se abren y los puntos que se aceleraban sin sentido al principio se asientan. Esta es la versión que aguanta a largo plazo.\n\nLa misma actualización trae además contenido importante. Nuevos sistemas, nuevas vías de progreso y añadidos en los que llevo mucho tiempo trabajando llegan con esta versión. Encontrarás los detalles en las notas del parche el día del lanzamiento.\n\nPara no dejarte solo en medio de este cambio, regalaré 100 diamantes, una sola vez, a todo jugador que abra el juego durante la semana siguiente a la publicación de la actualización. Quería que tuvieras margen mientras te adaptas al nuevo equilibrio. Para recibirlos solo tienes que descargar la actualización y abrir el juego dentro de esa semana.\n\nGracias por haber llegado hasta aquí conmigo, por informar de los fallos y por querer un juego mejor. Sigo leyendo vuestros comentarios.\n\n¡Buena minería!",
-   "date": "2026-08-31",
-   "id": "2026-08-31_1.6.13",
-   "subtitle": "Una gran actualización de equilibrio llega en una semana.",
-   "summary": "He rehecho el equilibrio en su conjunto, y todo jugador que abra el juego durante la semana siguiente a la actualización recibirá 100 diamantes, una sola vez.",
-   "title": "Sobre el próximo cambio de equilibrio — 31 de agosto de 2026",
    "version": "1.6.13"
   }
  ],

@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>KESEIMBANGAN</b>\n- Pertambahan nyawa bijih yang lebih cepat di lantai dalam kini dimulai setelah lantai 100.000, bukan lantai 1000; progres sampai lantai 100.000 sama seperti sebelum 1.15.0.\n\nSelamat menggali!",
+   "date": "2026-12-08",
+   "id": "2026-12-08_1.15.1",
+   "subtitle": "Pertambahan nyawa bijih yang lebih cepat kini baru dimulai setelah lantai 100.000",
+   "summary": "Pertambahan nyawa bijih yang lebih cepat kini dimulai setelah lantai 100.000, bukan lantai 1000; progres sampai lantai itu sama seperti sebelumnya.",
+   "title": "1.15.1 Catatan Patch — 8 Desember 2026",
+   "version": "1.15.1"
+  },
+  {
    "body": "<b>BARU</b>\n- Gulungan Rune telah hadir: tulis perkamen di Pengrajin dengan menjiplak simbol samar di atas kertas; makin akurat jiplakanmu, makin kuat efeknya.\n- Gulungan dipasang pada rune; setiap rune punya empat slot gulungan yang terbuka seiring kamu turun makin dalam.\n- Tinta Rune yang dibutuhkan untuk menulis gulungan jatuh saat kamu memecahkan bijih.\n- Di panel menggambar, kamu bisa berlatih tanpa batas waktu dan melihat lebih dulu seberapa besar kekuatan yang akan diberikan oleh akurasimu.\n- Liga Arena telah hadir: pemain dibagi ke lima liga dari Perunggu hingga Berlian, masing-masing dengan tiga divisi, berdasarkan kekuatan mereka saat musim dimulai.\n- Lawanmu diambil dari divisimu sendiri lebih dulu; peringkat dan hadiah musim dihitung per divisi.\n- Tab Peringkat Arena kini menampilkan 10 pemain teratas di divisimu dan peringkatmu sendiri.\n- Inventaris kini punya filter untuk jenis item, kelangkaan, terpasang atau tidak, dan stat; memilih stat akan mengurutkan item berdasarkan stat tersebut.\n\n<b>PENINGKATAN</b>\n- Tab Panduan kini lebih rapi: koleksi yang berkaitan sekarang berbagi satu tab dalam grup berjudul.\n- Mengarahkan kursor ke ikon rune atau jiwa kini menampilkan nama, level, dan efeknya.\n- Semua pesan melayang di layar kini memudar setelah waktu singkat yang sama.\n- Menu berjalan lebih lancar saat peningkatan massal.\n- Berkas simpanan dilindungi dengan enkripsi yang lebih kuat; simpanan lama dikonversi otomatis saat pertama kali kamu bermain.\n\n<b>KESEIMBANGAN</b>\n- Setelah lantai 1000, nyawa bijih bertambah makin cepat seiring kamu turun makin dalam; progres di lantai yang sangat dalam jadi lebih lambat.\n- Hadiah musim Arena dipotong setengah, dan di musim liga hanya pemain peringkat teratas di setiap divisi yang mendapatkannya.\n\nSelamat menggali!",
    "date": "2026-12-08",
    "id": "2026-12-08_1.15.0",
@@ -169,15 +178,6 @@
    "subtitle": "Enchantment, inventaris, misi harian, dan prestige yang ditulis ulang sudah hadir!",
    "summary": "Sistem enchantment, inventaris, halaman Perajin, misi harian, lompat lantai, catatan aktivitas, dan keseimbangan prestige yang ditulis ulang dari nol.",
    "title": "1.6.13 Pembaruan Besar — 6 September 2026",
-   "version": "1.6.13"
-  },
-  {
-   "body": "Pada pembaruan yang akan kurilis dalam satu minggu, aku melakukan perubahan serius pada keseimbangan game. Aku melakukannya sambil tahu bahwa ini akan memengaruhi kemajuan yang sudah kamu bangun, dan pertama-tama aku ingin meminta maaf untuk itu.\n\nGame ini kubuat sendirian, jadi baris-baris ini pun kutulis dengan kata-kataku sendiri.\n\nMelihat data sejak rilis dan laporan dari kalian, satu hal menjadi jelas: sebagian angka tidak cocok satu sama lain. Beberapa jalur jauh lebih cepat dari seharusnya, sementara yang lain tersumbat tanpa alasan. Alih-alih menambalnya satu per satu, aku memilih menata ulang keseimbangan secara menyeluruh, karena perbaikan kecil hanya menunda masalah yang sebenarnya.\n\nArtinya jelas: sebagian nilai yang sudah kamu kenal akan berubah. Jalur yang kamu tempuh selama ini bisa bekerja berbeda, dan sebagian pendapatan akan dihitung ulang. Kemajuanmu tidak dihapus dan kamu tidak kehilangan apa pun yang kamu miliki, tetapi ritme game berubah. Aku tahu ini bisa terasa mengganggu bagi orang yang sudah lama bermain.\n\nSebagai gantinya, yang bisa kukatakan adalah: game keluar jauh lebih baik dari perubahan ini. Progresi menjadi konsisten dengan dirinya sendiri, titik-titik yang mampet di akhir permainan terbuka, dan bagian yang melaju tanpa alasan di awal menjadi tenang. Inilah versi yang bertahan dalam jangka panjang.\n\nPembaruan yang sama juga membawa konten besar. Sistem baru, jalur kemajuan baru, dan tambahan yang lama kukerjakan hadir bersama versi ini. Rinciannya bisa kamu baca di catatan pembaruan pada hari rilis.\n\nAgar kamu tidak sendirian di tengah perubahan ini, aku akan memberi 100 berlian, sekali saja, kepada setiap pemain yang membuka game dalam satu minggu setelah pembaruan tayang. Aku ingin kamu punya ruang gerak sambil terbiasa dengan keseimbangan baru. Untuk menerimanya, cukup unduh pembaruan lalu buka game dalam minggu itu.\n\nTerima kasih sudah sampai di titik ini bersamaku, sudah melaporkan masalah, dan sudah menginginkan game yang lebih baik. Aku masih membaca masukan kalian.\n\nSelamat menambang!",
-   "date": "2026-08-31",
-   "id": "2026-08-31_1.6.13",
-   "subtitle": "Dalam satu minggu akan hadir pembaruan keseimbangan besar.",
-   "summary": "Aku menata ulang keseimbangan secara menyeluruh, dan setiap pemain yang membuka game dalam satu minggu setelah pembaruan akan menerima 100 berlian, sekali saja.",
-   "title": "Tentang Perubahan Keseimbangan yang Akan Datang — 31 Agustus 2026",
    "version": "1.6.13"
   }
  ],

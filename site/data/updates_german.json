@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>BALANCE</b>\n- Das schnellere Wachstum der Erz-Lebenspunkte auf tiefen Etagen beginnt jetzt nach Etage 100.000 statt nach Etage 1000; bis Etage 100.000 läuft der Fortschritt wie vor 1.15.0.\n\nFrohes Graben!",
+   "date": "2026-12-08",
+   "id": "2026-12-08_1.15.1",
+   "subtitle": "Das schnellere Wachstum der Erz-Lebenspunkte beginnt jetzt erst nach Etage 100.000",
+   "summary": "Das schnellere Wachstum der Erz-Lebenspunkte beginnt jetzt nach Etage 100.000 statt nach Etage 1000; bis dahin läuft der Fortschritt wie zuvor.",
+   "title": "1.15.1 Patch-Notizen — 8. Dezember 2026",
+   "version": "1.15.1"
+  },
+  {
    "body": "<b>NEUES</b>\n- Runenschriftrollen sind da: Schreibe beim Handwerker ein Pergament, indem du blasse Glyphen auf dem Papier nachzeichnest; je genauer du nachzeichnest, desto stärker sind seine Effekte.\n- Schriftrollen werden an Runen angelegt; jede Rune hat vier Schriftrollenplätze, die sich öffnen, je tiefer du vordringst.\n- Die Runentinte, die du zum Schreiben von Schriftrollen brauchst, fällt beim Zerbrechen von Erzen.\n- Im Zeichenfenster kannst du ohne Zeitlimit üben und vorab sehen, wie viel Kraft dir deine Genauigkeit bringt.\n- Arena-Ligen sind da: Spieler werden nach ihrer Stärke zu Saisonbeginn in fünf Ligen von der Bronzeliga bis zur Diamantliga eingeteilt, jede mit drei Stufen.\n- Deine Gegner kommen zuerst aus deiner eigenen Stufe; Ranglisten und Saisonbelohnungen gelten pro Stufe.\n- Der Arena-Ranglisten-Tab zeigt jetzt die Top 10 Spieler deiner Stufe und deinen eigenen Rang.\n- Das Inventar hat jetzt Filter für Gegenstandsart, Seltenheit, angelegt oder nicht und Wert; wählst du einen Wert, werden die Gegenstände nach diesem Wert sortiert.\n\n<b>VERBESSERUNGEN</b>\n- Die Tabs im Leitfaden sind aufgeräumter: Zusammengehörige Sammlungen teilen sich jetzt einen Tab als Gruppen mit Überschrift.\n- Wenn du mit der Maus über ein Runen- oder Seelensymbol fährst, siehst du jetzt Name, Stufe und Effekt.\n- Fliegende Nachrichten auf dem Bildschirm verschwinden jetzt alle nach derselben kurzen Zeit.\n- Menüs laufen bei Massenverbesserungen flüssiger.\n- Spielstände sind mit einer stärkeren Verschlüsselung geschützt; alte Spielstände werden beim ersten Spielen automatisch umgewandelt.\n\n<b>BALANCE</b>\n- Nach Etage 1000 wachsen die Lebenspunkte der Erze umso schneller, je tiefer du kommst; auf sehr tiefen Etagen geht der Fortschritt langsamer voran.\n- Arena-Saisonbelohnungen sind halbiert, und in Ligasaisons erhalten sie nur die bestplatzierten Spieler jeder Stufe.\n\nFrohes Graben!",
    "date": "2026-12-08",
    "id": "2026-12-08_1.15.0",
@@ -169,15 +178,6 @@
    "subtitle": "Verzauberungen, Inventar, Tagesmissionen und ein neu aufgebautes Prestige sind da!",
    "summary": "Das Verzauberungssystem, das Inventar, die Handwerker-Seite, Tagesmissionen, Etagensprünge, das Aktivitätsprotokoll und eine von Grund auf neu geschriebene Prestige-Balance.",
    "title": "1.6.13 Großes Update — 6. September 2026",
-   "version": "1.6.13"
-  },
-  {
-   "body": "Mit dem Update, das ich innerhalb einer Woche veröffentliche, greife ich deutlich in die Balance des Spiels ein. Ich tue das im vollen Bewusstsein, dass es deinen aufgebauten Fortschritt betrifft, und dafür möchte ich mich zuerst entschuldigen.\n\nIch entwickle dieses Spiel allein, deshalb schreibe ich diese Zeilen auch mit meinen eigenen Worten.\n\nAls ich mir die Daten seit dem Release und eure Meldungen angesehen habe, wurde eines klar: manche Zahlen passten nicht zusammen. Manche Wege waren weit schneller als vorgesehen, andere unnötig blockiert. Statt sie einzeln zu flicken, habe ich mich entschieden, die Balance als Ganzes anzugehen, weil kleine Korrekturen das eigentliche Problem nur aufgeschoben haben.\n\nWas das bedeutet, ist klar: manche gewohnten Werte ändern sich. Ein Weg, den du eine Weile gegangen bist, funktioniert vielleicht anders, und manche Erträge werden neu berechnet. Dein Fortschritt wird nicht gelöscht und du verlierst nichts von dem, was dir gehört, aber der Rhythmus des Spiels ändert sich. Ich weiß, dass das für jemanden, der lange gespielt hat, unangenehm sein kann.\n\nWas ich im Gegenzug sagen kann: das Spiel geht aus dieser Änderung deutlich besser hervor. Der Fortschritt wird in sich stimmig, die Engpässe im späten Spiel lösen sich, und die Stellen, die früh ohne Grund davonliefen, kommen zur Ruhe. Das ist die Version, die auf lange Sicht trägt.\n\nMit demselben Update kommen auch große Inhalte ins Spiel. Neue Systeme, neue Fortschrittswege und Ergänzungen, an denen ich lange gearbeitet habe, erscheinen mit dieser Version. Die Einzelheiten findest du am Tag der Veröffentlichung in den Patchnotes.\n\nDamit du mitten in dieser Änderung nicht allein dastehst, schenke ich jedem Spieler, der das Spiel innerhalb einer Woche nach Erscheinen des Updates öffnet, einmalig 100 Diamanten. Ich wollte, dass du beim Eingewöhnen in die neue Balance etwas Spielraum hast. Um sie zu erhalten, musst du in dieser Woche nur das Update laden und das Spiel starten.\n\nDanke, dass du bis hierher dabei geblieben bist, Fehler gemeldet und dir ein besseres Spiel gewünscht hast. Ich lese euer Feedback weiterhin.\n\nFrohes Schürfen!",
-   "date": "2026-08-31",
-   "id": "2026-08-31_1.6.13",
-   "subtitle": "Innerhalb einer Woche kommt ein großes Balance-Update.",
-   "summary": "Ich habe die Balance als Ganzes überarbeitet, und jeder Spieler, der das Spiel innerhalb einer Woche nach dem Update startet, erhält einmalig 100 Diamanten.",
-   "title": "Zur bevorstehenden Balance-Änderung — 31. August 2026",
    "version": "1.6.13"
   }
  ],

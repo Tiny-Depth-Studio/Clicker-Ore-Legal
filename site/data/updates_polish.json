@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>BALANS</b>\n- Szybszy wzrost zdrowia rud na głębokich piętrach zaczyna się teraz po 100 000. piętrze zamiast po 1000.; do 100 000. piętra postęp jest taki jak przed 1.15.0.\n\nUdanego kopania!",
+   "date": "2026-12-08",
+   "id": "2026-12-08_1.15.1",
+   "subtitle": "Szybszy wzrost zdrowia rud zaczyna się teraz dopiero po 100 000. piętrze",
+   "summary": "Szybszy wzrost zdrowia rud zaczyna się teraz po 100 000. piętrze zamiast po 1000.; do tego piętra postęp jest taki jak wcześniej.",
+   "title": "1.15.1 Informacje o poprawce — 8 grudnia 2026",
+   "version": "1.15.1"
+  },
+  {
    "body": "<b>NOWOŚCI</b>\n- Nadchodzą Runiczne zwoje: napisz pergamin u Rzemieślnika, obrysowując blade znaki na papierze; im dokładniej obrysujesz, tym silniejsze będą jego efekty.\n- Zwoje zakłada się na runy; każda runa ma cztery miejsca na zwoje, które otwierają się, gdy schodzisz głębiej.\n- Runiczny atrament potrzebny do pisania zwojów wypada podczas rozbijania rud.\n- W panelu rysowania możesz ćwiczyć bez limitu czasu i z góry zobaczyć, ile mocy da ci twoja celność.\n- Nadchodzą Ligi Areny: gracze są dzieleni na pięć lig, od Brązowej do Diamentowej, każda z trzema dywizjami, według swojej mocy na początku sezonu.\n- Przeciwnicy pochodzą najpierw z twojej dywizji; rankingi i nagrody sezonowe są osobne dla każdej dywizji.\n- Zakładka rankingu Areny pokazuje teraz 10 najlepszych graczy twojej dywizji i twoje własne miejsce.\n- Ekwipunek ma teraz filtry według typu przedmiotu, rzadkości, tego, czy jest założony, oraz statystyki; wybranie statystyki sortuje przedmioty według niej.\n\n<b>ULEPSZENIA</b>\n- Zakładki Przewodnika są bardziej uporządkowane: powiązane kolekcje dzielą teraz jedną zakładkę jako grupy z nagłówkami.\n- Po najechaniu na ikonę runy lub duszy widać teraz jej nazwę, poziom i efekt.\n- Wszystkie unoszące się komunikaty na ekranie znikają teraz po tym samym krótkim czasie.\n- Menu działają płynniej podczas ulepszania zbiorczego.\n- Pliki zapisu są chronione silniejszym szyfrowaniem; stare zapisy są konwertowane automatycznie przy pierwszej grze.\n\n<b>BALANS</b>\n- Po 1000. piętrze zdrowie rud rośnie coraz szybciej, im głębiej schodzisz; postęp na bardzo głębokich piętrach jest wolniejszy.\n- Nagrody sezonowe Areny zostały zmniejszone o połowę, a w sezonach ligowych dostają je tylko najwyżej sklasyfikowani gracze każdej dywizji.\n\nUdanego kopania!",
    "date": "2026-12-08",
    "id": "2026-12-08_1.15.0",
@@ -169,15 +178,6 @@
    "subtitle": "Zaklęcia, ekwipunek, misje dzienne i przebudowany prestiż już są!",
    "summary": "System zaklęć, ekwipunek, strona Rzemieślnika, misje dzienne, skok pięter, dziennik zdarzeń i napisany od nowa balans prestiżu.",
    "title": "1.6.13 Duża aktualizacja — 6 września 2026",
-   "version": "1.6.13"
-  },
-  {
-   "body": "W aktualizacji, którą wydam w ciągu tygodnia, poważnie ingeruję w balans gry. Robię to ze świadomością, że wpłynie to na postęp, który zbudowałeś, i najpierw chcę za to przeprosić.\n\nTworzę tę grę sam, więc te słowa też piszę od siebie.\n\nGdy spojrzałem na dane od premiery i na wasze zgłoszenia, jedno stało się jasne: niektóre liczby do siebie nie pasowały. Pewne ścieżki były znacznie szybsze, niż powinny, a inne niepotrzebnie zablokowane. Zamiast łatać je pojedynczo, zdecydowałem się przebudować balans jako całość, bo drobne poprawki tylko odsuwały prawdziwy problem.\n\nZnaczenie tego jest proste: część wartości, do których przywykłeś, się zmieni. Ścieżka, którą idziesz od jakiegoś czasu, może działać inaczej, a niektóre zyski zostaną przeliczone na nowo. Twój postęp nie zostaje skasowany i nie tracisz niczego, co masz, ale zmienia się rytm gry. Wiem, że dla kogoś, kto gra od dawna, może to być niewygodne.\n\nW zamian mogę powiedzieć tyle: gra wychodzi z tej zmiany dużo lepsza. Progresja staje się spójna sama ze sobą, wąskie gardła późnej gry się otwierają, a miejsca, które bez sensu przyspieszały na starcie, wyrównują się. To jest wersja, która broni się na dłuższą metę.\n\nTa sama aktualizacja przynosi też dużą zawartość. Nowe systemy, nowe ścieżki rozwoju i dodatki, nad którymi pracuję od dawna, trafiają do gry w tej wersji. Szczegóły znajdziesz w notatkach do łatki w dniu premiery.\n\nŻebyś nie został sam w środku tej zmiany, każdemu graczowi, który uruchomi grę w ciągu tygodnia od wejścia aktualizacji, podaruję jednorazowo 100 diamentów. Chciałem, żebyś miał trochę swobody, przyzwyczajając się do nowego balansu. Aby je odebrać, wystarczy w tym tygodniu pobrać aktualizację i uruchomić grę.\n\nDziękuję, że doszedłeś ze mną aż tutaj, że zgłaszałeś błędy i chciałeś lepszej gry. Nadal czytam wasze opinie.\n\nUdanego kopania!",
-   "date": "2026-08-31",
-   "id": "2026-08-31_1.6.13",
-   "subtitle": "W ciągu tygodnia pojawi się duża aktualizacja balansu.",
-   "summary": "Przebudowałem balans jako całość, a każdy gracz, który uruchomi grę w ciągu tygodnia od aktualizacji, otrzyma jednorazowo 100 diamentów.",
-   "title": "O nadchodzącej zmianie balansu — 31 sierpnia 2026",
    "version": "1.6.13"
   }
  ],
