@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>BARU</b>\n- Gulungan Rune telah hadir: tulis perkamen di Pengrajin dengan menjiplak simbol samar di atas kertas; makin akurat jiplakanmu, makin kuat efeknya.\n- Gulungan dipasang pada rune; setiap rune punya empat slot gulungan yang terbuka seiring kamu turun makin dalam.\n- Tinta Rune yang dibutuhkan untuk menulis gulungan jatuh saat kamu memecahkan bijih.\n- Di panel menggambar, kamu bisa berlatih tanpa batas waktu dan melihat lebih dulu seberapa besar kekuatan yang akan diberikan oleh akurasimu.\n- Liga Arena telah hadir: pemain dibagi ke lima liga dari Perunggu hingga Berlian, masing-masing dengan tiga divisi, berdasarkan kekuatan mereka saat musim dimulai.\n- Lawanmu diambil dari divisimu sendiri lebih dulu; peringkat dan hadiah musim dihitung per divisi.\n- Tab Peringkat Arena kini menampilkan 10 pemain teratas di divisimu dan peringkatmu sendiri.\n- Inventaris kini punya filter untuk jenis item, kelangkaan, terpasang atau tidak, dan stat; memilih stat akan mengurutkan item berdasarkan stat tersebut.\n\n<b>PENINGKATAN</b>\n- Tab Panduan kini lebih rapi: koleksi yang berkaitan sekarang berbagi satu tab dalam grup berjudul.\n- Mengarahkan kursor ke ikon rune atau jiwa kini menampilkan nama, level, dan efeknya.\n- Semua pesan melayang di layar kini memudar setelah waktu singkat yang sama.\n- Menu berjalan lebih lancar saat peningkatan massal.\n- Berkas simpanan dilindungi dengan enkripsi yang lebih kuat; simpanan lama dikonversi otomatis saat pertama kali kamu bermain.\n\n<b>KESEIMBANGAN</b>\n- Setelah lantai 1000, nyawa bijih bertambah makin cepat seiring kamu turun makin dalam; progres di lantai yang sangat dalam jadi lebih lambat.\n- Hadiah musim Arena dipotong setengah, dan di musim liga hanya pemain peringkat teratas di setiap divisi yang mendapatkannya.\n\nSelamat menggali!",
+   "date": "2026-12-08",
+   "id": "2026-12-08_1.15.0",
+   "subtitle": "Gulungan Rune, Liga Arena, dan filter inventaris telah hadir",
+   "summary": "Gulungan Rune yang kamu jiplak dengan tangan, Liga Arena berdasarkan kekuatan, filter inventaris, dan tantangan lebih berat di lantai yang sangat dalam.",
+   "title": "1.15.0 Pembaruan Besar — 8 Desember 2026",
+   "version": "1.15.0"
+  },
+  {
    "body": "<b>PENINGKATAN</b>\n- Kartu beliung, zirah, dan peliharaan kini lebih ringan bagi game saat menggali; game lebih lancar saat menu terbuka.\n\n<b>PERBAIKAN</b>\n- Memperbaiki patah-patah terus-menerus dan macet selama beberapa detik bagi pemain yang golemnya mencapai level sangat tinggi.\n\nTerima kasih kepada pemain yang melaporkan masalah ini dengan file simpanan dan video!\nSelamat menggali!",
    "date": "2026-12-05",
    "id": "2026-12-05_1.14.2",
@@ -170,15 +179,6 @@
    "summary": "Aku menata ulang keseimbangan secara menyeluruh, dan setiap pemain yang membuka game dalam satu minggu setelah pembaruan akan menerima 100 berlian, sekali saja.",
    "title": "Tentang Perubahan Keseimbangan yang Akan Datang — 31 Agustus 2026",
    "version": "1.6.13"
-  },
-  {
-   "body": "<b>BARU</b>\n- Menambahkan lompatan waktu: gunakan diamond untuk maju 2, 4, atau 8 jam, hasilnya mengikuti kecepatan dan lantai Anda saat ini.\n- Saat lompatan selesai, panel ringkasan menampilkan semua yang Anda peroleh.\n- Menambahkan bijih langka: lima bijih khusus yang sangat jarang muncul dan tercatat permanen setelah dipecahkan.\n- Menambahkan pencapaian untuk memecahkan seluruh bijih langka.\n- Menambahkan kristal emas: ketuk item ini untuk memanggil bijih bonus berbatas waktu yang menjatuhkan emas setiap kali dipukul.\n- Bijih langka dan bijih bonus kini memiliki efek cahaya di sekelilingnya.\n- Premium sekarang tersedia dalam dua paket: 7 hari dan 30 hari.\n- Membeli paket premium yang sama lagi akan memperpanjang durasinya; keterangan pada kartu menjelaskannya.\n- Selama paket premium yang lebih tinggi aktif, paket yang lebih rendah tidak dapat dibeli dan kartu menampilkan \"Paket lebih tinggi aktif\".\n- Menambahkan keterangan pekerja yang menampilkan bonus level, penghasilan saat ini, dan penghasilan level berikutnya.\n\n<b>PENINGKATAN</b>\n- Performa ditingkatkan di seluruh permainan: panel yang tertutup dan tab yang tersembunyi tidak lagi berjalan di latar belakang.\n- Pada perdagangan jumlah dipilih dengan persentase, dan batas lama 16,7 juta dihapus sepenuhnya.\n- Penggeser dan kolom jumlah tetap terkunci saat tidak ada yang bisa ditukar.\n- Jendela konfirmasi memakai Ya hijau dan Tidak merah, dengan warna dibalik pada tindakan yang tidak bisa dibatalkan.\n- Saat mata uang tidak cukup, mata uang yang kurang ditampilkan dengan ikonnya dan toko terkait ditawarkan.\n- Pencapaian dievaluasi ulang setiap kali permainan dibuka, sehingga tidak ada yang tertinggal.\n- Statistik ditampilkan dalam satu baris yang lebih mudah dibaca.\n- Perhitungan emas per menit kini memakai laju pukulan Anda yang sebenarnya.\n- Judul Roda Keberuntungan dan teks toko premium diperbarui di semua bahasa.\n\n<b>KESEIMBANGAN</b>\n- Panel yang sudah terbuka tidak menutup setelah prestise, dan slot misi juga tetap terbuka.\n- Penghitung lantai permanen tetap naik meski lantai otomatis dimatikan, sehingga pekerja tidak terbuka terlambat.\n- Peningkatan massal tidak lagi menampilkan total di atas emas Anda.\n\n<b>PERBAIKAN</b>\n- Memperbaiki beberapa pembelian berbayar yang tidak diberikan; pembelian yang tertunda dipulihkan saat permainan dibuka.\n- Memperbaiki biaya peningkatan yang menjadi nilai tidak masuk akal pada level sangat tinggi.\n- Memperbaiki pencapaian yang tetap terkunci meski tampak selesai.\n- Memperbaiki sebagian pencocokan negara dan mata uang yang gagal saat bahasa Turki dipilih.\n- Memperbaiki pesan \"tidak ada hadiah tersisa\" pada roda yang tampil kosong.\n- Memperbaiki galat jaringan saat mengirim umpan balik yang diabaikan tanpa pesan.\n\nSelamat menambang!",
-   "date": "2026-08-23",
-   "id": "2026-08-23_1.5.12",
-   "subtitle": "Lompatan waktu dan bijih langka telah tiba!",
-   "summary": "Lompatan waktu, bijih langka, kristal emas, dua paket premium, dan banyak perbaikan.",
-   "title": "1.5.12 Catatan Pembaruan — 23 Agustus 2026",
-   "version": "1.5.12"
   }
  ],
  "language": "indonesian",

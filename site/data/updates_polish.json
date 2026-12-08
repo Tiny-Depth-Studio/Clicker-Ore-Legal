@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>NOWOŚCI</b>\n- Nadchodzą Runiczne zwoje: napisz pergamin u Rzemieślnika, obrysowując blade znaki na papierze; im dokładniej obrysujesz, tym silniejsze będą jego efekty.\n- Zwoje zakłada się na runy; każda runa ma cztery miejsca na zwoje, które otwierają się, gdy schodzisz głębiej.\n- Runiczny atrament potrzebny do pisania zwojów wypada podczas rozbijania rud.\n- W panelu rysowania możesz ćwiczyć bez limitu czasu i z góry zobaczyć, ile mocy da ci twoja celność.\n- Nadchodzą Ligi Areny: gracze są dzieleni na pięć lig, od Brązowej do Diamentowej, każda z trzema dywizjami, według swojej mocy na początku sezonu.\n- Przeciwnicy pochodzą najpierw z twojej dywizji; rankingi i nagrody sezonowe są osobne dla każdej dywizji.\n- Zakładka rankingu Areny pokazuje teraz 10 najlepszych graczy twojej dywizji i twoje własne miejsce.\n- Ekwipunek ma teraz filtry według typu przedmiotu, rzadkości, tego, czy jest założony, oraz statystyki; wybranie statystyki sortuje przedmioty według niej.\n\n<b>ULEPSZENIA</b>\n- Zakładki Przewodnika są bardziej uporządkowane: powiązane kolekcje dzielą teraz jedną zakładkę jako grupy z nagłówkami.\n- Po najechaniu na ikonę runy lub duszy widać teraz jej nazwę, poziom i efekt.\n- Wszystkie unoszące się komunikaty na ekranie znikają teraz po tym samym krótkim czasie.\n- Menu działają płynniej podczas ulepszania zbiorczego.\n- Pliki zapisu są chronione silniejszym szyfrowaniem; stare zapisy są konwertowane automatycznie przy pierwszej grze.\n\n<b>BALANS</b>\n- Po 1000. piętrze zdrowie rud rośnie coraz szybciej, im głębiej schodzisz; postęp na bardzo głębokich piętrach jest wolniejszy.\n- Nagrody sezonowe Areny zostały zmniejszone o połowę, a w sezonach ligowych dostają je tylko najwyżej sklasyfikowani gracze każdej dywizji.\n\nUdanego kopania!",
+   "date": "2026-12-08",
+   "id": "2026-12-08_1.15.0",
+   "subtitle": "Nadchodzą Runiczne zwoje, Ligi Areny i filtry ekwipunku",
+   "summary": "Runiczne zwoje obrysowywane ręcznie, Ligi Areny według mocy, filtry ekwipunku i trudniejsze wyzwanie na bardzo głębokich piętrach.",
+   "title": "1.15.0 Duża aktualizacja — 8 grudnia 2026",
+   "version": "1.15.0"
+  },
+  {
    "body": "<b>ULEPSZENIA</b>\n- Karty kilofów, zbroi i zwierzaków mniej obciążają grę podczas kopania; z otwartym menu gra działa płynniej.\n\n<b>POPRAWKI</b>\n- Naprawiono ciągłe przycięcia i kilkusekundowe zawieszenia u graczy, których golemy osiągnęły bardzo wysoki poziom.\n\nDziękujemy graczowi, który zgłosił problem wraz z plikiem zapisu i nagraniem!\nUdanego kopania!",
    "date": "2026-12-05",
    "id": "2026-12-05_1.14.2",
@@ -170,15 +179,6 @@
    "summary": "Przebudowałem balans jako całość, a każdy gracz, który uruchomi grę w ciągu tygodnia od aktualizacji, otrzyma jednorazowo 100 diamentów.",
    "title": "O nadchodzącej zmianie balansu — 31 sierpnia 2026",
    "version": "1.6.13"
-  },
-  {
-   "body": "<b>NOWOŚCI</b>\n- Dodano przeskok czasu: za diamenty przeskocz 2, 4 lub 8 godzin, a zysk zależy od twojego obecnego tempa i poziomu.\n- Po zakończeniu przeskoku pojawia się panel podsumowania ze wszystkim, co zdobyłeś.\n- Dodano rzadkie rudy: pięć wyjątkowych rud, które pojawiają się bardzo rzadko i po rozbiciu są zapisywane na stałe.\n- Dodano osiągnięcie za rozbicie wszystkich rzadkich rud.\n- Dodano złoty kryształ: dotknij tego znajdźki, aby wezwać czasową rudę bonusową, która przy każdym ciosie sypie złotem.\n- Rzadkie i bonusowe rudy mają teraz efekt poświaty.\n- Premium ma teraz dwa pakiety: 7 dni i 30 dni.\n- Ponowny zakup tego samego pakietu premium wydłuża czas; podpowiedź karty to wyjaśnia.\n- Gdy aktywny jest wyższy pakiet premium, niższego nie można kupić, a karta pokazuje \"Aktywny wyższy pakiet\".\n- Dodano podpowiedź robotnika z bonusem poziomu, obecnym dochodem i dochodem na następnym poziomie.\n\n<b>ULEPSZENIA</b>\n- Poprawiono wydajność w całej grze: zamknięte panele i ukryte zakładki nie działają już w tle.\n- W handlu ilość wybiera się procentowo, a dawny limit 16,7 miliona zniknął całkowicie.\n- Suwak i pole ilości pozostają zablokowane, gdy nie masz nic do wymiany.\n- Okna potwierdzenia mają zielone Tak i czerwone Nie, a przy nieodwracalnych działaniach kolory są odwrócone.\n- Gdy brakuje waluty, jest pokazywana z ikoną i proponowany jest odpowiedni sklep.\n- Osiągnięcia są sprawdzane od nowa przy każdym uruchomieniu gry, więc żadne nie zostaje pominięte.\n- Statystyki są pokazywane w jednej, czytelniejszej linii.\n- Wyliczenie złota na minutę opiera się teraz na twoim prawdziwym tempie ciosów.\n- Tytuł Koła Fortuny i teksty sklepu premium zaktualizowano we wszystkich językach.\n\n<b>BALANS</b>\n- Raz odblokowane panele nie zamykają się po prestiżu, a miejsca na zadania również pozostają otwarte.\n- Trwały licznik poziomów rośnie także przy wyłączonym automatycznym poziomie, więc robotnicy nie odblokowują się z opóźnieniem.\n- Ulepszanie zbiorcze nie pokazuje już sumy większej niż twoje złoto.\n\n<b>POPRAWKI</b>\n- Naprawiono niedostarczanie części opłaconych zakupów; brakujące zakupy są odzyskiwane przy uruchomieniu gry.\n- Naprawiono zamianę kosztu ulepszenia na bezsensowną wartość na bardzo wysokich poziomach.\n- Naprawiono osiągnięcie, które pozostawało zablokowane mimo statusu ukończonego.\n- Naprawiono błędne dopasowania kraju i waluty przy wybranym języku tureckim.\n- Naprawiono puste wyświetlanie komunikatu \"brak nagród\" na kole.\n- Naprawiono ciche pomijanie błędów sieci przy wysyłaniu opinii.\n\nMiłego kopania!",
-   "date": "2026-08-23",
-   "id": "2026-08-23_1.5.12",
-   "subtitle": "Przeskok czasu i rzadkie rudy są już dostępne!",
-   "summary": "Przeskok czasu, rzadkie rudy, złoty kryształ, dwa pakiety premium i wiele poprawek.",
-   "title": "1.5.12 Informacje o aktualizacji — 23 sierpnia 2026",
-   "version": "1.5.12"
   }
  ],
  "language": "polish",

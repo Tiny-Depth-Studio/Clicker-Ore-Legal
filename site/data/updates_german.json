@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>NEUES</b>\n- Runenschriftrollen sind da: Schreibe beim Handwerker ein Pergament, indem du blasse Glyphen auf dem Papier nachzeichnest; je genauer du nachzeichnest, desto stärker sind seine Effekte.\n- Schriftrollen werden an Runen angelegt; jede Rune hat vier Schriftrollenplätze, die sich öffnen, je tiefer du vordringst.\n- Die Runentinte, die du zum Schreiben von Schriftrollen brauchst, fällt beim Zerbrechen von Erzen.\n- Im Zeichenfenster kannst du ohne Zeitlimit üben und vorab sehen, wie viel Kraft dir deine Genauigkeit bringt.\n- Arena-Ligen sind da: Spieler werden nach ihrer Stärke zu Saisonbeginn in fünf Ligen von der Bronzeliga bis zur Diamantliga eingeteilt, jede mit drei Stufen.\n- Deine Gegner kommen zuerst aus deiner eigenen Stufe; Ranglisten und Saisonbelohnungen gelten pro Stufe.\n- Der Arena-Ranglisten-Tab zeigt jetzt die Top 10 Spieler deiner Stufe und deinen eigenen Rang.\n- Das Inventar hat jetzt Filter für Gegenstandsart, Seltenheit, angelegt oder nicht und Wert; wählst du einen Wert, werden die Gegenstände nach diesem Wert sortiert.\n\n<b>VERBESSERUNGEN</b>\n- Die Tabs im Leitfaden sind aufgeräumter: Zusammengehörige Sammlungen teilen sich jetzt einen Tab als Gruppen mit Überschrift.\n- Wenn du mit der Maus über ein Runen- oder Seelensymbol fährst, siehst du jetzt Name, Stufe und Effekt.\n- Fliegende Nachrichten auf dem Bildschirm verschwinden jetzt alle nach derselben kurzen Zeit.\n- Menüs laufen bei Massenverbesserungen flüssiger.\n- Spielstände sind mit einer stärkeren Verschlüsselung geschützt; alte Spielstände werden beim ersten Spielen automatisch umgewandelt.\n\n<b>BALANCE</b>\n- Nach Etage 1000 wachsen die Lebenspunkte der Erze umso schneller, je tiefer du kommst; auf sehr tiefen Etagen geht der Fortschritt langsamer voran.\n- Arena-Saisonbelohnungen sind halbiert, und in Ligasaisons erhalten sie nur die bestplatzierten Spieler jeder Stufe.\n\nFrohes Graben!",
+   "date": "2026-12-08",
+   "id": "2026-12-08_1.15.0",
+   "subtitle": "Runenschriftrollen, Arena-Ligen und Inventarfilter sind da",
+   "summary": "Runenschriftrollen, die du von Hand nachzeichnest, Arena-Ligen nach Stärke, Inventarfilter und eine härtere Herausforderung auf sehr tiefen Etagen.",
+   "title": "1.15.0 Großes Update — 8. Dezember 2026",
+   "version": "1.15.0"
+  },
+  {
    "body": "<b>VERBESSERUNGEN</b>\n- Spitzhacken-, Rüstungs- und Haustierkarten belasten das Spiel beim Graben weniger; mit geöffnetem Menü läuft das Spiel flüssiger.\n\n<b>FEHLERBEHEBUNGEN</b>\n- Behoben: ständige Ruckler und mehrere Sekunden lange Hänger bei Spielern, deren Golems ein sehr hohes Level erreicht haben.\n\nDanke an den Spieler, der das Problem mit einem Spielstand und einem Video gemeldet hat!\nFrohes Graben!",
    "date": "2026-12-05",
    "id": "2026-12-05_1.14.2",
@@ -170,15 +179,6 @@
    "summary": "Ich habe die Balance als Ganzes überarbeitet, und jeder Spieler, der das Spiel innerhalb einer Woche nach dem Update startet, erhält einmalig 100 Diamanten.",
    "title": "Zur bevorstehenden Balance-Änderung — 31. August 2026",
    "version": "1.6.13"
-  },
-  {
-   "body": "<b>NEUES</b>\n- Zeitsprung hinzugefügt: Springe mit Diamanten 2, 4 oder 8 Stunden vor, der Ertrag richtet sich nach deinem aktuellen Tempo und deiner Etage.\n- Nach dem Sprung zeigt ein Übersichtsfenster alles, was du verdient hast.\n- Seltene Erze hinzugefügt: fünf besondere Erze, die sehr selten erscheinen und nach dem Abbau dauerhaft vermerkt werden.\n- Eine Errungenschaft für das Abbauen aller seltenen Erze hinzugefügt.\n- Goldkristall hinzugefügt: Tippe auf dieses Sammelobjekt, um ein zeitlich begrenztes Bonus-Erz zu rufen, das beim Zuschlagen Gold abwirft.\n- Seltene und Bonus-Erze haben jetzt einen Leuchteffekt.\n- Premium gibt es nun in zwei Paketen: 7 Tage und 30 Tage.\n- Der erneute Kauf desselben Premium-Pakets verlängert die Laufzeit; der Karten-Tooltip erklärt das.\n- Solange ein höheres Premium-Paket aktiv ist, kann das kleinere nicht gekauft werden, und auf der Karte steht \"Höheres Paket aktiv\".\n- Ein Arbeiter-Tooltip zeigt jetzt den Stufenbonus, das aktuelle Einkommen und das Einkommen der nächsten Stufe.\n\n<b>VERBESSERUNGEN</b>\n- Die Performance wurde spielweit verbessert: geschlossene Fenster und ausgeblendete Tabs laufen nicht mehr im Hintergrund.\n- Beim Handeln wird die Menge jetzt in Prozent gewählt, das alte Limit von 16,7 Millionen ist vollständig entfallen.\n- Schieberegler und Mengenfeld bleiben gesperrt, wenn es nichts zu tauschen gibt.\n- Bestätigungsfenster nutzen ein grünes Ja und ein rotes Nein; bei unwiderruflichen Aktionen sind die Farben getauscht.\n- Wenn dir eine Währung fehlt, wird sie mit ihrem Symbol angezeigt und der passende Shop angeboten.\n- Errungenschaften werden bei jedem Spielstart neu geprüft, sodass keine offen bleibt.\n- Statistiken erscheinen in einer einzigen, besser lesbaren Zeile.\n- Der Wert für Gold pro Minute basiert jetzt auf deiner echten Schlagrate.\n- Titel des Glücksrads und die Premium-Shop-Texte wurden in allen Sprachen aktualisiert.\n\n<b>BALANCE</b>\n- Einmal freigeschaltete Fenster schließen nach einem Prestige nicht mehr, und auch Auftragsplätze bleiben offen.\n- Der dauerhafte Etagenzähler steigt jetzt auch bei ausgeschalteter Auto-Etage, sodass Arbeiter-Freischaltungen nicht mehr verzögert werden.\n- Sammelaufwertung zeigt keine Summe über deinem Gold mehr an.\n\n<b>FEHLERBEHEBUNGEN</b>\n- Behoben, dass manche bezahlten Käufe nicht ausgeliefert wurden; fehlende Käufe werden beim Spielstart nachgeholt.\n- Behoben, dass Aufwertungskosten bei sehr hohen Stufen zu einem unsinnigen Wert wurden.\n- Behoben, dass eine Errungenschaft als abgeschlossen angezeigt, aber gesperrt blieb.\n- Behoben, dass bei ausgewähltem Türkisch manche Land- und Währungszuordnungen fehlschlugen.\n- Behoben, dass die Meldung \"keine Belohnungen übrig\" am Rad leer erschien.\n- Behoben, dass Netzwerkfehler beim Senden von Feedback stillschweigend verschluckt wurden.\n\nFrohes Schürfen!",
-   "date": "2026-08-23",
-   "id": "2026-08-23_1.5.12",
-   "subtitle": "Zeitsprung und seltene Erze sind da!",
-   "summary": "Zeitsprung, seltene Erze, der Goldkristall, zwei Premium-Pakete und viele Fehlerbehebungen.",
-   "title": "1.5.12 Update-Notizen — 23. August 2026",
-   "version": "1.5.12"
   }
  ],
  "language": "german",

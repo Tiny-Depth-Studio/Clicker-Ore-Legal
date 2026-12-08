@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>MỚI</b>\n- Cuộn giấy rune đã có mặt: viết một cuộn giấy ở Thợ chế tạo bằng cách đồ theo những ký tự mờ trên giấy; bạn đồ càng chính xác, hiệu ứng của nó càng mạnh.\n- Cuộn giấy được trang bị lên rune; mỗi rune có bốn ô cuộn giấy, mở dần khi bạn xuống sâu hơn.\n- Mực rune cần để viết cuộn giấy rơi ra khi bạn phá quặng.\n- Trong bảng vẽ, bạn có thể luyện tập không giới hạn thời gian và xem trước độ chính xác của bạn sẽ mang lại bao nhiêu sức mạnh.\n- Các giải Đấu trường đã có mặt: người chơi được chia vào năm giải từ Đồng đến Kim Cương, mỗi giải có ba hạng, dựa trên sức mạnh của họ khi mùa giải bắt đầu.\n- Đối thủ của bạn được chọn trước tiên từ hạng của chính bạn; xếp hạng và phần thưởng mùa giải được tính theo từng hạng.\n- Thẻ xếp hạng Đấu trường giờ hiển thị 10 người chơi đứng đầu hạng của bạn và thứ hạng của chính bạn.\n- Túi đồ giờ có bộ lọc theo loại vật phẩm, bậc, đã trang bị hay chưa và chỉ số; khi chọn một chỉ số, vật phẩm sẽ được sắp xếp theo chỉ số đó.\n\n<b>CẢI TIẾN</b>\n- Các thẻ trong Hướng dẫn gọn gàng hơn: các bộ sưu tập liên quan giờ nằm chung một thẻ thành các nhóm có tiêu đề.\n- Khi rê chuột lên biểu tượng rune hoặc linh hồn, giờ sẽ hiện tên, cấp và hiệu ứng của nó.\n- Các thông báo nổi trên màn hình giờ đều biến mất sau cùng một khoảng thời gian ngắn.\n- Menu chạy mượt hơn khi nâng cấp hàng loạt.\n- Tệp lưu được bảo vệ bằng mã hóa mạnh hơn; các bản lưu cũ được tự động chuyển đổi trong lần đầu bạn chơi.\n\n<b>CÂN BẰNG</b>\n- Sau tầng 1000, máu của quặng tăng càng nhanh khi bạn càng xuống sâu; tiến độ ở các tầng rất sâu sẽ chậm hơn.\n- Phần thưởng mùa giải Đấu trường giảm một nửa, và trong các mùa giải có giải đấu, chỉ những người chơi xếp hạng cao nhất của mỗi hạng mới nhận được.\n\nChúc đào vui vẻ!",
+   "date": "2026-12-08",
+   "id": "2026-12-08_1.15.0",
+   "subtitle": "Cuộn giấy rune, các giải Đấu trường và bộ lọc túi đồ đã có mặt",
+   "summary": "Cuộn giấy rune do bạn tự tay đồ nét, các giải Đấu trường theo sức mạnh, bộ lọc túi đồ và thử thách khó hơn ở các tầng rất sâu.",
+   "title": "1.15.0 Cập nhật lớn — 8 tháng 12, 2026",
+   "version": "1.15.0"
+  },
+  {
    "body": "<b>CẢI TIẾN</b>\n- Thẻ cuốc, giáp và thú cưng giờ ít gây tải cho trò chơi hơn khi đào; trò chơi mượt hơn khi mở menu.\n\n<b>SỬA LỖI</b>\n- Sửa lỗi trò chơi giật liên tục và đứng hình vài giây với người chơi có golem đạt cấp rất cao.\n\nCảm ơn người chơi đã báo lỗi kèm tệp lưu và video!\nChúc đào vui vẻ!",
    "date": "2026-12-05",
    "id": "2026-12-05_1.14.2",
@@ -170,15 +179,6 @@
    "summary": "Tôi đã làm lại cân bằng một cách tổng thể, và mọi người chơi mở game trong vòng một tuần sau bản cập nhật sẽ nhận được 100 kim cương, một lần duy nhất.",
    "title": "Về thay đổi cân bằng sắp tới — 31 tháng 8, 2026",
    "version": "1.6.13"
-  },
-  {
-   "body": "<b>MỚI</b>\n- Thêm nhảy thời gian: dùng kim cương để tiến 2, 4 hoặc 8 giờ, phần thưởng dựa trên tốc độ và tầng hiện tại của bạn.\n- Khi nhảy kết thúc, bảng tổng kết hiển thị mọi thứ bạn nhận được.\n- Thêm quặng hiếm: năm loại quặng đặc biệt xuất hiện rất ít, khi đập vỡ sẽ được ghi lại vĩnh viễn.\n- Thêm thành tựu cho việc đập vỡ toàn bộ quặng hiếm.\n- Thêm tinh thể vàng: chạm vào vật phẩm này để triệu hồi một quặng thưởng có thời hạn, mỗi cú đánh sẽ rơi vàng.\n- Quặng hiếm và quặng thưởng giờ có hiệu ứng phát sáng xung quanh.\n- Premium giờ có hai gói: 7 ngày và 30 ngày.\n- Mua lại cùng một gói premium sẽ gia hạn thời gian; chú giải trên thẻ có ghi rõ.\n- Khi gói premium cao hơn đang hoạt động, không thể mua gói thấp hơn và thẻ hiển thị \"Gói cao hơn đang hoạt động\".\n- Thêm chú giải công nhân, hiển thị thưởng theo cấp, thu nhập hiện tại và thu nhập ở cấp tiếp theo.\n\n<b>CẢI TIẾN</b>\n- Cải thiện hiệu năng toàn game: các bảng đã đóng và thẻ bị ẩn không còn chạy ở chế độ nền.\n- Trong giao dịch, số lượng được chọn theo phần trăm và giới hạn 16,7 triệu cũ đã bị bỏ hoàn toàn.\n- Khi không có gì để đổi, thanh trượt và ô số lượng vẫn bị khóa.\n- Cửa sổ xác nhận dùng Có màu xanh và Không màu đỏ, đảo màu với các hành động không thể hoàn tác.\n- Khi thiếu tiền, loại tiền còn thiếu được hiển thị kèm biểu tượng và cửa hàng tương ứng được đề xuất.\n- Thành tựu được đánh giá lại mỗi lần mở game, nên không còn thành tựu bị bỏ sót.\n- Thống kê được hiển thị trên một dòng dễ đọc hơn.\n- Tính toán vàng mỗi phút giờ dựa trên nhịp đánh thực tế của bạn.\n- Tiêu đề Vòng quay may mắn và văn bản cửa hàng premium đã được cập nhật ở mọi ngôn ngữ.\n\n<b>CÂN BẰNG</b>\n- Các bảng đã mở không còn đóng lại sau khi thăng hoa, và ô nhiệm vụ cũng vẫn mở.\n- Bộ đếm tầng vĩnh viễn vẫn tăng khi tắt tự động lên tầng, nên công nhân không bị mở khóa muộn.\n- Nâng cấp hàng loạt không còn hiển thị tổng vượt quá số vàng của bạn.\n\n<b>SỬA LỖI</b>\n- Sửa việc một số giao dịch đã thanh toán không được trao; các giao dịch còn thiếu sẽ được phục hồi khi mở game.\n- Sửa chi phí nâng cấp biến thành giá trị vô nghĩa ở cấp rất cao.\n- Sửa thành tựu bị khóa dù hiển thị là đã hoàn thành.\n- Sửa một số ghép nối quốc gia và tiền tệ bị lỗi khi chọn tiếng Thổ Nhĩ Kỳ.\n- Sửa thông báo \"không còn phần thưởng\" trên vòng quay hiển thị trống.\n- Sửa lỗi mạng khi gửi phản hồi bị bỏ qua trong im lặng.\n\nChúc đào vui vẻ!",
-   "date": "2026-08-23",
-   "id": "2026-08-23_1.5.12",
-   "subtitle": "Nhảy thời gian và quặng hiếm đã có mặt!",
-   "summary": "Nhảy thời gian, quặng hiếm, tinh thể vàng, hai gói premium và nhiều sửa lỗi.",
-   "title": "1.5.12 Ghi chú cập nhật — 23 tháng 8, 2026",
-   "version": "1.5.12"
   }
  ],
  "language": "vietnamese",

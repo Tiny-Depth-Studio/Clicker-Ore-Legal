@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>YENİLİKLER</b>\n- Rün Parşömenleri eklendi: Zanaatkâr'da soluk yazıları kâğıda çizerek parşömen yaz, ne kadar isabetli çizersen etkileri o kadar güçlü olur.\n- Parşömenler rünlere takılır; her rünün kat ilerledikçe açılan dört parşömen yuvası var.\n- Parşömen yazmak için gereken Rün Mürekkebi cevher kırarken düşer.\n- Çizim panelinde süresiz alıştırma yapabilir, isabetine göre hangi gücü alacağını önceden görebilirsin.\n- Arena Ligleri geldi: oyuncular sezon başındaki güçlerine göre Bronz'dan Elmas'a beş lige ve her ligde üç kademeye ayrılıyor.\n- Rakiplerin önce kendi kademenden geliyor; sıralama ve sezon ödülleri kademe başına.\n- Arena sıralama sekmesi artık kendi kademenin ilk 10 oyuncusunu ve senin sıranı gösteriyor.\n- Envantere filtreler eklendi: eşya türü, nadirlik, takılı olup olmadığı ve stat; stat seçince eşyalar o stata göre sıralanır.\n\n<b>İYİLEŞTİRMELER</b>\n- Rehber sekmeleri toparlandı: ilgili koleksiyonlar artık tek sekmede başlıklı gruplar halinde.\n- Rün ve ruh ikonlarının üzerine gelince adı, seviyesi ve etkisi görünüyor.\n- Ekrandaki uçan mesajlar artık hep aynı kısa sürede kayboluyor.\n- Toplu yükseltmelerde menüler daha akıcı.\n- Kayıt dosyaları daha güçlü bir şifrelemeyle korunuyor; eski kayıtlar ilk açılışta kendiliğinden dönüştürülür.\n\n<b>DENGE</b>\n- 1000. kattan sonra cevherlerin canı derinleştikçe giderek daha hızlı artıyor; çok derin katlarda ilerleme yavaşladı.\n- Arena sezon ödülleri yarıya indirildi ve lig sezonlarında ödülü her kademenin üst sıralarındaki oyuncular alıyor.\n\nİyi kazılar!",
+   "date": "2026-12-08",
+   "id": "2026-12-08_1.15.0",
+   "subtitle": "Rün Parşömenleri, Arena Ligleri ve envanter filtreleri geldi",
+   "summary": "Rünlere çizerek yazılan parşömenler, güce göre Arena ligleri, envanter filtreleri ve derin katlarda yeni zorluk.",
+   "title": "1.15.0 Büyük Güncelleme — 8 Aralık 2026",
+   "version": "1.15.0"
+  },
+  {
    "body": "<b>İYİLEŞTİRMELER</b>\n- Kazma, zırh ve pet kartları kazarken daha az yük bindiriyor; menü açıkken oyun daha akıcı.\n\n<b>DÜZELTMELER</b>\n- Golemleri çok yüksek seviyeye ulaşan oyuncularda oyunun sürekli takılması ve saniyelerce donması düzeltildi.\n\nSorunu kayıt dosyası ve videoyla bildiren oyuncumuza teşekkürler!\nİyi kazılar!",
    "date": "2026-12-05",
    "id": "2026-12-05_1.14.2",
@@ -170,15 +179,6 @@
    "summary": "Dengeyi bütün olarak yeniden ele aldım; güncellemeden sonraki bir hafta içinde oyuna giren her oyuncuya bir kereye mahsus 100 elmas hediye edeceğim.",
    "title": "Yaklaşan Denge Değişikliği Hakkında — 31 Ağustos 2026",
    "version": "1.6.13"
-  },
-  {
-   "body": "<b>YENİLİKLER</b>\n- Zaman atlama eklendi: elmasla 2, 4 veya 8 saat ilerleyin, kazanç o anki hızınıza ve katınıza göre hesaplanır.\n- Atlama bittiğinde kazandığınız her şeyi tek tek gösteren özet paneli açılır.\n- Nadir cevherler eklendi: çok seyrek beliren beş özel cevher, kırdığınızda kalıcı olarak kaydedilir.\n- Nadir cevherlerin tamamını kırmaya özel bir başarım eklendi.\n- Altın kristali eklendi: ekranda beliren bu toplanabilire tıkladığınızda süreli bir bonus cevher gelir, ona vurdukça altın döker.\n- Nadir ve bonus cevherlerin etrafında ışıma efekti gösteriliyor.\n- Premium artık iki paket: 7 günlük ve 30 günlük.\n- Aynı premium paketi tekrar almak süreyi uzatır; kartın bilgi balonunda bu yazıyor.\n- Üst premium paketiniz aktifken alt paket satın alınamaz, kartta \"Üst paket aktif\" görünür.\n- İşçi bilgi balonu eklendi: seviye bonusunu, mevcut geliri ve sonraki seviyedeki geliri gösterir.\n\n<b>İYİLEŞTİRMELER</b>\n- Oyun genelinde performans iyileştirildi: kapalı paneller ve gizli sekmeler artık arka planda hiç çalışmıyor.\n- Ticarette dönüştürme miktarı yüzdeyle seçiliyor, eski 16,7 milyon tavanı tamamen kalktı.\n- Dönüştürecek bir şeyiniz yokken kaydırıcı ve miktar alanı kilitli kalıyor.\n- Onay pencerelerinde Evet yeşil, Hayır kırmızı; geri alınamayan işlemlerde renkler ters çevriliyor.\n- Paranız yetmediğinde hangi paranın eksik olduğu ikonuyla gösteriliyor ve ilgili mağaza teklif ediliyor.\n- Başarımlar oyun her açılışta baştan değerlendiriliyor, geride kalan başarım kalmıyor.\n- İstatistikler tek satırda daha okunur biçimde gösteriliyor.\n- Dakikada altın hesabı gerçek vuruş hızınıza dayanıyor.\n- Şans Çarkı başlığı ve premium mağaza metinleri tüm dillerde güncellendi.\n\n<b>DENGE</b>\n- Bir kez açtığınız paneller prestige sonrası kapanmıyor; görev slotları da açık kalıyor.\n- Kalıcı kat sayacı otomatik kat ilerlemesi kapalıyken de artıyor, işçi açılışları gecikmiyor.\n- Toplu yükseltme artık altınınızı aşan bir tutar göstermiyor.\n\n<b>DÜZELTMELER</b>\n- Ödemesi alınmış bazı satın almaların teslim edilmemesi düzeltildi; eksik kalan alımlar oyuna girişte kurtarılıyor.\n- Çok yüksek seviyelerde yükseltme maliyetinin anlamsız bir değere çıkması düzeltildi.\n- Tamamlanmış görünen bir başarımın kilitli kalması düzeltildi.\n- Türkçe dil seçiliyken bazı ülke ve para birimi eşleşmelerinin bozulması giderildi.\n- Çarkta \"ödül kalmadı\" mesajının boş görünmesi düzeltildi.\n- Geri bildirim gönderilirken oluşan ağ hatasının sessiz kalması düzeltildi.\n\nİyi kazılar!",
-   "date": "2026-08-23",
-   "id": "2026-08-23_1.5.12",
-   "subtitle": "Zaman atlama ve nadir cevherler geldi!",
-   "summary": "Zaman atlama, nadir cevherler, altın kristali, iki premium paket ve birçok düzeltme.",
-   "title": "1.5.12 Güncelleme Notları — 23 Ağustos 2026",
-   "version": "1.5.12"
   }
  ],
  "language": "turkish",
