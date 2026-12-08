@@ -25,6 +25,14 @@
   },
   "news": [
     {
+      "date": 1796691807,
+      "excerpt": "NEW - Rune Scrolls are here: write a parchment in the Crafter by tracing faint glyphs on paper; the more accurately you trace, the stronger its effects. - Scrolls are equipped on runes; each rune has four scroll slots…",
+      "feedlabel": "Community Announcements",
+      "gid": "1851095567589557",
+      "title": "1.15.0 Major Update — December 8, 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589557"
+    },
+    {
       "date": 1796423512,
       "excerpt": "IMPROVEMENTS - Pickaxe, armor and pet cards put less load on the game while mining; the game runs smoother with the menu open. FIXES - Fixed constant stuttering and freezes of several seconds for players whose golems…",
       "feedlabel": "Community Announcements",
@@ -63,14 +71,6 @@
       "gid": "1848557880480623",
       "title": "1.13.35 Update Notes — November 4, 2026",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880480623"
-    },
-    {
-      "date": 1793490844,
-      "excerpt": "NEW - Workers can now collect Elementium instead of gold: press the currency button next to a worker to switch what it collects for free, and nothing it has already earned is lost. - I added a button column to the right…",
-      "feedlabel": "Community Announcements",
-      "gid": "1847920302243677",
-      "title": "1.13.34 Update Notes — November 1, 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302243677"
     }
   ],
   "screenshots": [
