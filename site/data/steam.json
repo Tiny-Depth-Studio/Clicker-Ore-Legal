@@ -25,6 +25,14 @@
   },
   "news": [
     {
+      "date": 1796722158,
+      "excerpt": "BALANCE - The faster ore health growth on deep floors now starts after floor 100,000 instead of floor 1000; progress up to floor 100,000 is the same as before 1.15.0. Happy digging!",
+      "feedlabel": "Community Announcements",
+      "gid": "1851095567590561",
+      "title": "1.15.1 Patch Notes — December 8, 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567590561"
+    },
+    {
       "date": 1796691807,
       "excerpt": "NEW - Rune Scrolls are here: write a parchment in the Crafter by tracing faint glyphs on paper; the more accurately you trace, the stronger its effects. - Scrolls are equipped on runes; each rune has four scroll slots…",
       "feedlabel": "Community Announcements",
@@ -63,14 +71,6 @@
       "gid": "1848664643353101",
       "title": "1.13.36 Update Notes — November 8, 2026",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643353101"
-    },
-    {
-      "date": 1793821944,
-      "excerpt": "NEW - I added the Library: it opens in the General tab after floor 350, and three book chests bought with Elementium drop books that give permanent power. - Each of the 24 books rises up to 5 stars with new copies…",
-      "feedlabel": "Community Announcements",
-      "gid": "1848557880480623",
-      "title": "1.13.35 Update Notes — November 4, 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880480623"
     }
   ],
   "screenshots": [
