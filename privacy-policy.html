@@ -219,7 +219,7 @@
   <a class="back-link" href="index.html">← Clicker Ore</a>
   <div class="eyebrow">Tiny Depth Studio · Legal</div>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: October 2026</p>
+  <p class="updated">Last updated: 10 December 2026</p>
 
   <p class="lede">This Privacy Policy explains what data Clicker Ore collects, why we collect it, who processes it on our behalf, and the choices you have. It covers the game client and the online services behind it. If you play in the European Economic Area or the United Kingdom, it also describes your rights under the GDPR.</p>
 
@@ -237,12 +237,13 @@
         <li><strong>What other players see.</strong> Your Steam profile name is shown on in-game leaderboards. In the Arena, players who attack you or whom you attack see your Steam profile name, your Arena rating and the combat stats of your character.</li>
         <li><strong>Discord live feed.</strong> Notable moments from your game &mdash; passing big floors, rare item drops, boss and Abyss clears, Arena battles, Awakening and Ascension milestones and fully upgraded pickaxes &mdash; may be posted together with your Steam profile name to the public <em>#live</em> channel of our Discord server. This is <strong>on by default</strong>; you can turn it off at any time in <em>Settings &rarr; Share rare moments on Discord</em>. When you attack another player in the Arena, their Steam name is shown only if they have shared a moment to the feed in the last 7 days and have not turned sharing off since. When you turn sharing off, the game tells our servers right away (or the next time it connects): your name stops appearing in other players&rsquo; posts and any of your moments still waiting to be posted are dropped. Nothing else about you or your account is posted.</li>
         <li><strong>Game progress.</strong> Floors reached, prestige level, items owned, achievements, statistics and settings. This is stored on your device and, if you have Steam Cloud enabled, in your Steam Cloud storage.</li>
+        <li><strong>Other files on your device.</strong> Next to the save, the game keeps a backup copy of it, a record of how long each step of the last quit took (<code>quit_trace.txt</code>), and copies of saves that could not be read or that were made by a different version of the game (<code>corrupt_save_*</code>, <code>future_save_*</code>, <code>migration_save_*</code>), so that progress can be recovered. Only the save and its backup are synchronised through Steam Cloud; the other files stay on your device. If the last quit did not finish, its step timings are included in an error report, but only if you consent to analytics (section 04).</li>
         <li><strong>Account balances and entitlements.</strong> Premium status and the balances of currencies that are managed on our servers, together with a ledger of the transactions that changed them.</li>
         <li><strong>Purchases.</strong> When you buy something through Steam we record the Steam order number, which product was bought, and whether it was delivered. Payment itself is handled entirely by Steam &mdash; we never see or store your card or payment details.</li>
         <li><strong>Technical data.</strong> The IP address your device uses to reach our servers, which our hosting provider processes to deliver each request. If a purchase or request is refused as invalid or suspicious, we keep the IP address and the request with that record. If we restrict an account for breaking the Terms of Service, we keep a record of the restriction and its reason.</li>
-        <li><strong>Feedback you send.</strong> If you send feedback from the in-game feedback page, your message and your Steam ID are submitted to a Google Form and stored in Google&rsquo;s systems.</li>
+        <li><strong>Feedback you send.</strong> If you send feedback from the in-game feedback page, your message, the game version and your Steam ID are submitted to a Google Form and stored in Google&rsquo;s systems.</li>
         <li><strong>Discord activity status.</strong> If the Discord app is running on your computer, the game tells it that you are playing Clicker Ore and shows your current floor and your Awakening and Ascension levels on your Discord profile. This goes through your own Discord app, not our servers; you can hide it with Discord&rsquo;s activity privacy setting.</li>
-        <li><strong>Analytics data and error reports.</strong> Device type, operating system, game version, usage data and error reports are sent only if you consent &mdash; see section 04.</li>
+        <li><strong>Analytics data and error reports.</strong> Device type, operating system, hardware and performance information, game version, usage data and error reports are sent only if you consent &mdash; see section 04.</li>
       </ul>
     </section>
 
@@ -253,14 +254,24 @@
         <li><strong>To keep the game working and fair</strong> &mdash; preventing duplicate or fraudulent transactions, enforcing the Terms of Service, and keeping an auditable record of purchases. Legal basis: our legitimate interest in a working, non-exploitable game, and our legal obligation to keep transaction records.</li>
         <li><strong>To answer your feedback</strong> &mdash; reading and replying to what you send us from the feedback page. Legal basis: our legitimate interest in improving the game, and your choice to send it.</li>
         <li><strong>To show the community what is happening in the game</strong> &mdash; posting notable moments to our Discord <em>#live</em> channel (see section 02). Legal basis: our legitimate interest in an active player community. You can object at any time by turning the setting off, and we remove posts about you on request.</li>
-        <li><strong>To understand how the game is played and improve it</strong> &mdash; balancing difficulty, seeing where players get stuck, measuring which features are used, and finding and fixing errors. Legal basis: your consent.</li>
+        <li><strong>To understand how the game is played and improve it</strong> &mdash; balancing difficulty, seeing where players get stuck, measuring which features are used, checking how the game runs on different hardware, and finding and fixing errors. Legal basis: your consent.</li>
       </ul>
     </section>
 
     <section>
       <h2><span class="num">04</span>Analytics and Your Consent</h2>
-      <p>The first time you launch the game we ask whether you want to share usage data. Analytics is <strong>off until you say yes</strong>: if you decline, no analytics service is started and no analytics data leaves your device.</p>
-      <p>If you accept, we use <strong>GameAnalytics</strong> (GameAnalytics A/S, Denmark) as our analytics provider. The data sent is linked to your Steam ID, so it is not anonymous. It includes your in-game progress and balances, purchases (product, price and currency), session length and total play time, device and platform information, and error reports.</p>
+      <p>The first time you launch the game we ask whether you want to share usage data. Analytics is <strong>off until you say yes</strong>: while the question is open, gameplay data waits in the game&rsquo;s memory; if you decline, it is discarded, no analytics service is started and no analytics data leaves your device.</p>
+      <p>If you accept, we use <strong>GameAnalytics</strong> (GameAnalytics A/S, Denmark) as our analytics provider. Once you have accepted, the game gives GameAnalytics your Steam ID as your user ID (or, if Steam is not running, a random ID created by GameAnalytics), so the data is linked to your Steam account and is not anonymous. It includes:</p>
+      <ul>
+        <li><strong>Gameplay and progress</strong> &mdash; floors reached, Awakenings and Ascensions, tutorial steps, dungeon and Abyss runs, achievements, quests and other features you use, and how long you spend at the same point without moving forward.</li>
+        <li><strong>Server currencies</strong> &mdash; diamonds and keys you earn and spend, with what they were earned from or spent on.</li>
+        <li><strong>Store and purchases</strong> &mdash; when and from where you open the store, whether a purchase is started, cancelled or fails, and for each completed purchase the product, its price in cents and its currency.</li>
+        <li><strong>Sessions</strong> &mdash; when each session starts and ends, its length, your total play time, what a session contained (for example upgrades bought), and how long you stay idle without quitting.</li>
+        <li><strong>Settings</strong> &mdash; the settings you play with and change, such as language, frame rate limit, display mode, sound and the on/off display options.</li>
+        <li><strong>Player group</strong> &mdash; three broad labels attached to every event: a range for your number of Awakenings, a range for the highest floor you have reached, and whether real money has been spent on this save.</li>
+        <li><strong>Device and performance</strong> &mdash; device and platform information, the game version, your hardware in broad classes (memory, graphics memory, graphics card maker, number of processor cores and screen resolution range), and how smoothly the game runs (frame rate and stutters).</li>
+        <li><strong>Error reports</strong> &mdash; the place in the game&rsquo;s code where an error happened, the error message and the game scene, with your user folder name removed from file paths, and short codes for problems caused by your computer rather than the game (for example a missing audio device or a full disk).</li>
+      </ul>
       <p>You can change your mind at any time in <em>Settings &rarr; Analytics Consent</em>. Withdrawing consent stops any further analytics from being sent. It does not affect data already collected while consent was in place, and it does not affect the rest of the game.</p>
       <p>We do not use this data for advertising, and we do not sell it.</p>
     </section>
@@ -292,7 +303,7 @@
         <li><strong>Analytics data and error reports</strong> &mdash; retained by GameAnalytics under its own retention schedule.</li>
         <li><strong>Feedback</strong> &mdash; kept in Google Forms for as long as we need it to follow up, and deleted on request.</li>
         <li><strong>Discord live feed</strong> &mdash; our server keeps only the most recent feed posts (the newest 1,000) and deletes older ones automatically every night. Messages already posted in our Discord channel stay there until we delete them, which we do on request.</li>
-        <li><strong>Local save data</strong> &mdash; stays on your device and in Steam Cloud until you delete it.</li>
+        <li><strong>Local save data</strong> &mdash; stays on your device and in Steam Cloud until you delete it. The game keeps only the newest few copies of unreadable or other-version saves, and deletes the quit record the next time it starts.</li>
       </ul>
     </section>
 
