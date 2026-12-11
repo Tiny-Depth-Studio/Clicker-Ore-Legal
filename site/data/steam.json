@@ -25,6 +25,14 @@
   },
   "news": [
     {
+      "date": 1797008412,
+      "excerpt": "Hi miners, While Clicker Ore keeps getting updates, we have been building a second game, and its Steam page is live: Button Islands. What is Button Islands? A cozy 3D clicker about a floating board full of buttons.…",
+      "feedlabel": "Community Announcements",
+      "gid": "1851729137120301",
+      "title": "Our next game, Button Islands, is on Steam",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120301"
+    },
+    {
       "date": 1796722158,
       "excerpt": "BALANCE - The faster ore health growth on deep floors now starts after floor 100,000 instead of floor 1000; progress up to floor 100,000 is the same as before 1.15.0. Happy digging!",
       "feedlabel": "Community Announcements",
@@ -63,14 +71,6 @@
       "gid": "1850460853000885",
       "title": "1.14.0 Major Update — December 1, 2026",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853000885"
-    },
-    {
-      "date": 1794160909,
-      "excerpt": "NEW - I added Contracts: with the Contracts button on the Awakening and Ascension pages you can pick contracts that make your next run harder and earn more Essence and Pure Essence. - You can pick up to 2 contracts per…",
-      "feedlabel": "Community Announcements",
-      "gid": "1848664643353101",
-      "title": "1.13.36 Update Notes — November 8, 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643353101"
     }
   ],
   "screenshots": [
