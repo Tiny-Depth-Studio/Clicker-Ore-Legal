@@ -25,6 +25,14 @@
   },
   "news": [
     {
+      "date": 1797785524,
+      "excerpt": "NEW - You can select several items at the Trader and dismantle them all at once. - You can select several items in the Shop and sell them all at once. - Settings > Gameplay has a new \"Show confirmation popups\" option…",
+      "feedlabel": "Community Announcements",
+      "gid": "1852363463744876",
+      "title": "1.15.2 Update Notes — December 20, 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463744876"
+    },
+    {
       "date": 1797008412,
       "excerpt": "Hi miners, While Clicker Ore keeps getting updates, we have been building a second game, and its Steam page is live: Button Islands. What is Button Islands? A cozy 3D clicker about a floating board full of buttons.…",
       "feedlabel": "Community Announcements",
@@ -63,14 +71,6 @@
       "gid": "1851095567566566",
       "title": "1.14.1 Patch Notes — December 2, 2026",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566566"
-    },
-    {
-      "date": 1796077888,
-      "excerpt": "NEW - I added Runes: five stones hanging on chains from the cave wall, each one boosting one of your stats: Click Damage, DPS, gold, Heat Resistance and Critical Damage. - The first rune unlocks once you pass floor 150…",
-      "feedlabel": "Community Announcements",
-      "gid": "1850460853000885",
-      "title": "1.14.0 Major Update — December 1, 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853000885"
     }
   ],
   "screenshots": [
