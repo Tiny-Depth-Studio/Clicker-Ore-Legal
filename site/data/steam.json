@@ -25,6 +25,14 @@
   },
   "news": [
     {
+      "date": 1798218055,
+      "excerpt": "Hi miners, Two weeks ago we showed you Button Islands, the cozy 3D idle clicker we are making next to Clicker Ore. Today a closer look at one thing Clicker Ore does not have: the sky. Living skies Weather rolls over…",
+      "feedlabel": "Community Announcements",
+      "gid": "1852363463763166",
+      "title": "Button Islands: storms and meteors that pay out",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763166"
+    },
+    {
       "date": 1797785524,
       "excerpt": "NEW - You can select several items at the Trader and dismantle them all at once. - You can select several items in the Shop and sell them all at once. - Settings > Gameplay has a new \"Show confirmation popups\" option…",
       "feedlabel": "Community Announcements",
@@ -63,14 +71,6 @@
       "gid": "1851095567580084",
       "title": "1.14.2 Patch Notes — December 5, 2026",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580084"
-    },
-    {
-      "date": 1796175261,
-      "excerpt": "IMPROVEMENTS - Leftover damage now carries over to the next floor's ore with Auto Floor on too; a strong hit can climb up to 20 floors at once. - Time skip carries leftover damage over to the next floors the same way…",
-      "feedlabel": "Community Announcements",
-      "gid": "1851095567566566",
-      "title": "1.14.1 Patch Notes — December 2, 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566566"
     }
   ],
   "screenshots": [
