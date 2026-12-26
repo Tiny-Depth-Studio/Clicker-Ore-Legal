@@ -25,6 +25,14 @@
   },
   "news": [
     {
+      "date": 1798305414,
+      "excerpt": "NEW - Three new background music tracks have been added: Crystal Cavern, Deep Mine and Lantern Road; pick one in Settings > Sound, and the previous music is still there as \"Old\". - In the Arena, the \"i\" button next to…",
+      "feedlabel": "Community Announcements",
+      "gid": "1852363463765929",
+      "title": "1.15.3 Update Notes — December 26, 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463765929"
+    },
+    {
       "date": 1798218055,
       "excerpt": "Hi miners, Two weeks ago we showed you Button Islands, the cozy 3D idle clicker we are making next to Clicker Ore. Today a closer look at one thing Clicker Ore does not have: the sky. Living skies Weather rolls over…",
       "feedlabel": "Community Announcements",
@@ -63,14 +71,6 @@
       "gid": "1851095567589557",
       "title": "1.15.0 Major Update — December 8, 2026",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589557"
-    },
-    {
-      "date": 1796423512,
-      "excerpt": "IMPROVEMENTS - Pickaxe, armor and pet cards put less load on the game while mining; the game runs smoother with the menu open. FIXES - Fixed constant stuttering and freezes of several seconds for players whose golems…",
-      "feedlabel": "Community Announcements",
-      "gid": "1851095567580084",
-      "title": "1.14.2 Patch Notes — December 5, 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580084"
     }
   ],
   "screenshots": [
