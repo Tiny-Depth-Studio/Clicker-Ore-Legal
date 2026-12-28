@@ -2,9 +2,9 @@ LANG = {
     "code": "de",
     "locale": {"group": ".", "decimal": ",", "percent": "{0} %"},
     "title": "Clicker Ore Game - Spielerhandbuch",
-    "description": "Wie die Mine funktioniert: Spitzhacken, Begleiter, Golems, Arbeiter, Verzauberungen, Fertigkeiten, Charakter und Ausrüstung, die Arena, Erwachen, Aufstieg, Bosse, der Abgrund und der Shop - kurz gefasst.",
+    "description": "Wie die Mine funktioniert: Spitzhacken, Begleiter, Golems, Runen, Seelen, Arbeiter, Verzauberungen, Fertigkeiten, Charakter und Ausrüstung, die Arena, Erwachen, Aufstieg, Bosse, der Abgrund und der Shop - kurz gefasst.",
     "headline": "Die ganze Mine,<br>kurz gefasst",
-    "subtitle": "Was jedes System bringt und wofür sich deine Zeit lohnt. Keine Zahlen, keine Formeln - nur das, was du wissen musst.",
+    "subtitle": "Was jedes System bringt, wann es sich öffnet und wofür sich deine Zeit lohnt. Keine Formeln - nur das, was du wissen musst.",
     "footer": "Das Spiel ändert sich mit Updates; dieses Handbuch gibt einen Überblick. Preise für Echtgeld-Artikel zeigt Steam in deiner eigenen Währung an.",
     "labels": {
         "contents": "Inhalt",
@@ -44,6 +44,7 @@ LANG = {
         "craft_cost": "Herstellung (Staub / Fragment / Erzstein)",
         "amount": "Menge",
         "chance": "Chance",
+        "system": "System",
     },
     "currencies": {
         "gold": ["Wird durch <b>Erzabbau</b> verdient; auch Arbeiter, Offline-Zeit, das stündliche Gratis-Gold, Aufgaben, Goldballons, Zeitsprünge und das {panel_lucky_spin} bringen Gold.", "Fließt in Spitzhacken, Verbesserungen und Gegenstandsfertigkeiten."],
@@ -54,8 +55,9 @@ LANG = {
         "dungeon_key": ["Ein Gratisschlüssel pro Tag im Shop, dazu Diamanten, Shop-Pakete und das {panel_lucky_spin}.", "Wird für den Eintritt in einen Bosskampf ausgegeben."],
         "abyss_key": ["Ein Gratisschlüssel pro Tag im Shop, dazu Diamanten und Shop-Pakete.", "Wird für einen {panel_abyss}-Lauf ausgegeben."],
         "skill_stone": ["Kommt vom {panel_trader}, aus Shop-Paketen und vom {panel_lucky_spin}.", "Wird zum Verstärken aktiver Fertigkeiten ausgegeben."],
-        "ore_stone": ["Fällt bei jedem Erz, außerdem aus Erfolgen, von Bossen, aus {panel_abyss}-Läufen, Zeitsprüngen und dem {panel_lucky_spin}.", "Wird für Tauschgeschäfte und ihre Gebühren, das Herstellen von Verzauberungen und Arbeiter-Verbesserungen ausgegeben."],
-        "elementium": ["Entsteht beim {panel_trader} aus den Elementen, die du sammelst, oder aus {currency_ore_stone}; auch der Verkauf von Ausrüstung beim {panel_smith} bringt welches.", "Wird für {panel_character}- und {panel_crystal}-Werte und für Gegenstände im {panel_shop} ausgegeben."],
+        "ore_stone": ["Fällt bei jedem Erz, außerdem aus Erfolgen, von Bossen, aus {panel_abyss}-Läufen, Zeitsprüngen und dem {panel_lucky_spin}.", "Wird für Tauschgeschäfte und ihre Gebühren, das Herstellen von Verzauberungen, {panel_runes}, {rune_scrolls} und Arbeiter-Verbesserungen ausgegeben."],
+        "elementium": ["Entsteht beim {panel_trader} aus den Elementen, die du sammelst, oder aus {currency_ore_stone}; auch der Verkauf von Ausrüstung beim {panel_smith} bringt welches, und Arbeiter können danach graben.", "Wird für {panel_character}- und {panel_crystal}-Werte, für Gegenstände im {panel_shop}, für Büchertruhen und für {currency_ectoplasm} ausgegeben."],
+        "ectoplasm": ["Entsteht nur beim {panel_trader}, aus {currency_elementium}.", "Wird für das Verstärken der {panel_souls} ausgegeben."],
     },
     "sections": [
         {
@@ -69,24 +71,29 @@ LANG = {
                         "Klicke jeden Goldballon, jeden {ore_gold_crystal} und jede Schwachstelle, die du siehst, und setze deine ersten Fertigkeiten ein.",
                         "Hol dir an jedem Spieltag deine {panel_welcome_gifts} ab und schau nach dem {daily_bonus}.",
                         "Kauf deinen ersten Begleiter, sobald du ihn dir leisten kannst.",
+                        "Dreh am {panel_lucky_spin} und schau unter {panel_daily_missions} nach deinen Missionen; beides öffnet sich früh.",
                     ]],
                     ["Mitte", [
                         "Wenn der Fortschritt stockt, mach ein {panel_awakening} und verdiene Essenz.",
-                        "Aufgaben, {panel_daily_missions}, das {panel_lucky_spin}, der {panel_trader}, der Fertigkeitsbaum und Wetterereignisse öffnen sich in dieser Phase.",
+                        "Aufgaben, der {panel_trader}, {panel_runes}, der Fertigkeitsbaum und Wetterereignisse öffnen sich in dieser Phase.",
                         "Wähle jedes Mal einen Segen, wenn dir einer angeboten wird, und verteile die Essenz, statt sie auf einen Parameter zu stapeln.",
                     ]],
                     ["Spät", [
                         "Der {panel_character}, seine {panel_equipment} und die {panel_arena} öffnen sich; in deinem {panel_inventory} sammeln sich Elemente an.",
                         "Kämpfe gegen Bosse, sobald du einen Schlüssel hast, und beginne danach mit {panel_abyss}-Läufen.",
                         "Arbeiter stoßen dazu, Verzauberungsplätze öffnen sich und der {panel_smith} beginnt, deine Ausrüstung aufzuwerten.",
+                        "Öffne Büchertruhen für die {panel_library} und schreibe deine ersten {rune_scrolls}.",
                         "Verbessere deine Rüstung weiter, damit die Hitze deinen Schaden nicht auffrisst.",
                     ]],
                     ["Langfristig", [
                         "Viel tiefer schaltet sich {panel_ascension} frei und setzt die gesamte {panel_awakening}-Schleife zurück.",
                         "Dafür bekommst du {currency_pure_essence}, die jeden späteren Lauf dauerhaft beschleunigt.",
+                        "{panel_souls} beginnen durch die Mine zu schweben; sie werden nie zurückgesetzt.",
                         "Besiegte Bosse öffnen endlose {nightmare}-Stufen mit größeren Belohnungen.",
                     ]],
                 ]),
+                ("p", "Die Tabelle zeigt, welche Etage du hinter dir lassen musst, damit sich ein System öffnet."),
+                ("table", "unlocks"),
                 ("note", ["Gut zu wissen", "Die Zahlen wachsen schnell; das Spiel wechselt erst zur Kurzschreibweise und später zur wissenschaftlichen. Nichts wird gedeckelt - nur die Schreibweise ändert sich."]),
                 ("note", ["Kurze Tutorials", "Jedes neue System wird beim ersten Öffnen mit einem kurzen Tutorial vorgestellt. Schritte, die den Bildschirm abdunkeln, haben eine Schaltfläche zum Überspringen."]),
             ],
@@ -111,7 +118,7 @@ LANG = {
                     "Je höher {prestige_click_from_dps}, desto größer der Anteil deines automatischen Schadens, der zusätzlich auf jeden Klick kommt.",
                     "Jeder Klick kann <strong>kritisch</strong> sein und deutlich härter treffen. Kritische Chance und Multiplikator wachsen mit Fertigkeiten, {panel_awakening}-Parametern, Titeln und Verzauberungen. Ist die kritische Chance voll, erhöht der Überschuss weiter deinen kritischen Schaden.",
                     "Ab und zu erscheint eine leuchtende <strong>Schwachstelle</strong> auf dem Erz; ein Klick darauf trifft viel härter als ein normaler Klick.",
-                    "Golems, Segen und der {daily_bonus} legen ihre eigenen Boosts obendrauf. Das Fenster {panel_effect_status} listet jeden aktiven Effekt und seine Herkunft auf.",
+                    "Golems, {panel_runes}, Bücher, Segen und der {daily_bonus} legen ihre eigenen Boosts obendrauf. Das Fenster {panel_effect_status} listet jeden aktiven Effekt und seine Herkunft auf.",
                 ]),
             ],
         },
@@ -128,7 +135,7 @@ LANG = {
                     "Alle drei haben eigene Fertigkeiten, die mit den Stufen aufgehen; manche helfen nur diesem Gegenstand, manche der ganzen Familie. Eine Karte, deren Fertigkeiten alle gekauft sind, leuchtet.",
                 ]),
                 ("note", ["Der große Sprung", "Auf bestimmten Stufen macht die Kraft eines Gegenstands einen großen Sprung. Einen Gegenstand bis zur nächsten Schwelle zu bringen ist meist die beste Verbesserung."]),
-                ("warn", ["Nach einem {panel_awakening}", "{panel_awakening} sperrt Spitzhacken wieder und setzt Rüstungs- und Begleiter-Verbesserungen sowie die Spitzhacken-Meisterschaft zurück. Die Begleiter selbst bleiben dir."]),
+                ("warn", ["Nach einem {panel_awakening}", "{panel_awakening} sperrt Spitzhacken wieder und setzt Rüstungs- und Begleiter-Verbesserungen zurück. Die Begleiter selbst und die Spitzhacken-Meisterschaft bleiben dir."]),
             ],
         },
         {
@@ -141,6 +148,35 @@ LANG = {
                     "Golems verursachen selbst keinen Schaden; stattdessen stärken dich ihre Fertigkeiten - Schaden, Gold, kritische Treffer, {currency_ore_stone} und mehr. Solange eine Fertigkeit aktiv ist, dreht sich zu Füßen des Golems ein Ring in seiner Farbe.",
                     "Golems steigen durch die Erze, die du zerschlägst, im Level auf. Schlüpft eine Kopie eines Golems, den du schon besitzt, bekommt er mehr Sterne und seine Fertigkeiten werden stärker.",
                     "Golems werden nie zurückgesetzt - weder durch {panel_awakening} noch durch {panel_ascension}.",
+                ]),
+            ],
+        },
+        {
+            "id": "runes",
+            "title": "{panel_runes} und {panel_souls}",
+            "dek": "Dauerhafte Stärke, die dir kein {panel_awakening} nimmt.",
+            "blocks": [
+                ("ul", [
+                    "<strong>{panel_runes}</strong> sind {rune_count} Steine an der Höhlenwand. Der erste öffnet sich auf Etage {rune_first_floor}, der letzte auf Etage {rune_last_floor}. Jeder verstärkt genau eine Sache: Klickschaden, automatischen Schaden, Gold, Hitzeresistenz oder den kritischen Multiplikator.",
+                    "Runen werden auf ihrer eigenen Seite neben den Begleitern mit {currency_ore_stone} verbessert. Auf bestimmten Stufen macht ihre Kraft einen großen Sprung.",
+                    "<strong>{rune_scrolls}</strong> schreibst du im Fenster {panel_crafter} mit {rune_ink}, die ab Etage {rune_scroll_floor} aus Erzen fällt, und {currency_ore_stone}. Du fährst verblasste Runen mit der Maus nach, bevor die Zeit abläuft; je genauer du bist, desto stärker werden die zufälligen Effekte der Schriftrolle.",
+                    "Schriftrollen werden an Runen angelegt. Jede Rune hat {rune_scroll_slot_count} Plätze dafür, die sich mit der Tiefe öffnen.",
+                    "<strong>{panel_souls}</strong> sind {soul_count} Geister, die durch die Mine schweben, der erste ab Etage {soul_first_floor}, der letzte ab Etage {soul_last_floor}. Sie erhöhen deine Einnahmen an {currency_ore_stone}, den Schwachstellenschaden, die Chance auf Verzauberungsstaub und die Offline-Einnahmen; einer von ihnen macht Verbesserungen günstiger.",
+                    "Seelen werden mit {currency_ectoplasm} verstärkt, das es nur beim {panel_trader} für {currency_elementium} gibt.",
+                ]),
+                ("note", ["Erst üben", "Das Material einer Schriftrolle wird verbraucht, bevor du mit dem Nachzeichnen beginnst. Der Übungsmodus kostet nichts und hat kein Zeitlimit."]),
+            ],
+        },
+        {
+            "id": "library",
+            "title": "{panel_library}",
+            "dek": "Ein Regal voller Bücher, die immer für dich arbeiten.",
+            "blocks": [
+                ("ul", [
+                    "Die {panel_library} öffnet sich auf Etage {library_floor} und umfasst {library_book_count} Bücher. Jedes gefundene Buch gibt einen dauerhaften Bonus, etwa auf Schaden, Gold, Arbeitereinkommen oder mehr Zeit gegen Bosse; anlegen musst du nichts.",
+                    "Bücher kommen aus {library_chest_count} Arten von Truhen, die du mit {currency_elementium} kaufst. In teureren Truhen liegen seltenere Bücher.",
+                    "Weitere Exemplare erhöhen die Sterne eines Buches, bis zu {library_max_stars}, und verstärken seinen Bonus. Ein Buch mit vollen Sternen kommt nicht mehr vor.",
+                    "Bücher werden nie zurückgesetzt - weder beim {panel_awakening} noch beim {panel_ascension}.",
                 ]),
             ],
         },
@@ -162,6 +198,7 @@ LANG = {
                     "Mit der Tiefe stoßen neue Arbeiter dazu und werden nie wieder gesperrt.",
                     "Gib jedem Arbeiter eine Spitzhacke; ohne eine verdient er nichts. Die Übergabe senkt deinen eigenen Schaden nicht.",
                     "Das Einkommen wächst mit deinem Fortschritt, sammelt sich in einem Topf und wartet, bis du es einsammelst. Arbeiter werden mit {currency_ore_stone} verbessert.",
+                    "Ein Arbeiter gräbt entweder nach Gold oder nach {currency_elementium}; du kannst jederzeit kostenlos wechseln.",
                 ]),
                 ("warn", ["Vor dem {panel_awakening} einsammeln", "Arbeiter verdienen nur, solange das Spiel offen ist. {panel_awakening} behält ihre Stufen, löscht aber nicht eingesammeltes Einkommen."]),
             ],
@@ -202,7 +239,7 @@ LANG = {
             "title": "Wetter",
             "dek": "Die Mine hat ihre eigenen Launen.",
             "blocks": [
-                ("p", "Mit der Tiefe schalten sich in der Hauptmine Wetterereignisse frei. Jedes dauert eine Weile und bringt eigene Nebeneffekte mit; manche verändern auch die Etagentemperatur. Ereignisse überschneiden sich nie, und zwischen zwei Ereignissen gibt es immer eine ruhige Phase."),
+                ("p", "Mit der Tiefe schalten sich in der Hauptmine Wetterereignisse frei. Jedes dauert eine Weile und bringt eigene Nebeneffekte mit; manche verändern auch die Etagentemperatur. Ereignisse überschneiden sich nie, und zwischen zwei Ereignissen gibt es immer eine ruhige Phase. {weather_dust_storm} gibt es ab Etage {weather_dust_storm_floor}, {weather_heat_wave} ab {weather_heat_wave_floor}, {weather_thunderstorm} ab {weather_thunderstorm_floor} und {weather_blizzard} ab {weather_blizzard_floor}."),
             ],
         },
         {
@@ -240,10 +277,11 @@ LANG = {
                 ("ul", [
                     "Du greifst den {panel_crystal} anderer Spieler an und gewinnst oder verlierst Arena-Wertung. Kämpfe, in denen andere dich angreifen, zählen ebenfalls.",
                     "Du bekommst eine feste Gegnerliste; sie lässt sich ein paar Mal am Tag kostenlos erneuern, danach mit Diamanten.",
+                    "Die Spieler sind auf {arena_league_count} Ligen von der {league_bronze} bis zur {league_diamond} verteilt, und jede Liga ist in Stufen unterteilt. Zu Saisonbeginn entscheidet deine höchste Stärke über deinen Platz. Wirst du während der Saison stärker, kannst du aufsteigen, aber nie absteigen; in der neuen Stufe beginnt deine Wertung von vorn.",
                     "Jeden Tag hast du ein paar Gratisangriffe. Sind sie verbraucht, kannst du mit Diamanten weiter angreifen.",
                     "Meistens gewinnt die stärkere Seite; Glück spielt nur eine kleine Rolle.",
                     "Nach jedem Kampf zeigt ein Ergebnisbildschirm Schaden, Treffer, kritische Treffer und Ausweichen sowie die neue Wertung beider Seiten. Der <strong>{panel_match_history}</strong> hält deine letzten Kämpfe fest.",
-                    "Saisons dauern einen Monat. Am Ende werden die Wertungen zurückgesetzt, die besten Spieler erhalten Diamanten, die besten drei eine dauerhafte Medaille und der Sieger den Titel Champion der Saison.",
+                    "Saisons dauern einen Monat. Am Ende werden die Wertungen zurückgesetzt, die besten Spieler jeder Stufe erhalten Diamanten; in der höchsten Stufe bekommen die besten drei eine dauerhafte Medaille und der Sieger den Titel Champion der Saison. Um gewertet zu werden, musst du in der Saison mindestens einmal angreifen.",
                 ]),
             ],
         },
@@ -263,7 +301,7 @@ LANG = {
             "title": "{panel_trader}",
             "dek": "Wo überschüssige Ressourcen zu etwas Nützlichem werden.",
             "blocks": [
-                ("p", "Du kannst {currency_ore_stone} in Essenz, {currency_skill_stone} oder {currency_elementium} tauschen, gesammelte Elemente in {currency_elementium} umwandeln, Verzauberungsmaterial und {enhancement_stone}e eine Stufe hochtauschen und ungewollte Verzauberungen zerlegen. Die Umwandlungsgebühren zahlst du in {currency_ore_stone}. Über den {currency_skill_stone}-Tausch verstärkst du Fertigkeiten, ohne im Shop etwas zu kaufen."),
+                ("p", "Du kannst {currency_ore_stone} in Essenz, {currency_skill_stone} oder {currency_elementium} tauschen, gesammelte Elemente in {currency_elementium} umwandeln, aus {currency_elementium} {currency_ectoplasm} machen, Verzauberungsmaterial und {enhancement_stone}e eine Stufe hochtauschen und ungewollte Verzauberungen zerlegen. Die Umwandlungsgebühren zahlst du in {currency_ore_stone}. Über den {currency_skill_stone}-Tausch verstärkst du Fertigkeiten, ohne im Shop etwas zu kaufen."),
             ],
         },
         {
@@ -291,8 +329,8 @@ LANG = {
             "blocks": [
                 ("ul", [
                     "Ab einer bestimmten Tiefe kannst du ein {panel_awakening} durchführen. Jeder Lauf beginnt wieder auf der ersten Etage.",
-                    "<strong>Zurückgesetzt:</strong> Gold, {currency_taskium}, Etagenfortschritt, freigeschaltete und verbesserte Spitzhacken samt Meisterschaft, Rüstungs- und Begleiter-Verbesserungen, Gegenstandsfertigkeiten, Titel, Aufgabenfortschritt, Abklingzeiten der Fertigkeiten, Segen, an Arbeiter vergebene Spitzhacken und nicht eingesammeltes Arbeitereinkommen.",
-                    "<strong>Behalten:</strong> Diamanten, Schlüssel, Essenz, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, {panel_awakening}- und {panel_ascension}-Parameter, der Fertigkeitsbaum, Golems, Boss- und {panel_abyss}-Fortschritt, freigeschaltete Fenster, tägliche Belohnungen, Arbeiterstufen, der {panel_character} und seine Ausrüstung, deine {panel_arena}-Wertung und alles in deinem {panel_inventory}.",
+                    "<strong>Zurückgesetzt:</strong> Gold, {currency_taskium}, Etagenfortschritt, freigeschaltete und verbesserte Spitzhacken, Rüstungs- und Begleiter-Verbesserungen, Gegenstandsfertigkeiten, Titel, Aufgabenfortschritt, Abklingzeiten der Fertigkeiten, Segen, an Arbeiter vergebene Spitzhacken und nicht eingesammeltes Arbeitereinkommen.",
+                    "<strong>Behalten:</strong> Diamanten, Schlüssel, Essenz, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, {panel_awakening}- und {panel_ascension}-Parameter, die Spitzhacken-Meisterschaft, der Fertigkeitsbaum, Golems, {panel_runes}, {panel_souls}, {currency_ectoplasm}, Bücher, gewählte Verträge, Boss- und {panel_abyss}-Fortschritt, freigeschaltete Fenster, tägliche Belohnungen, Arbeiterstufen, der {panel_character} und seine Ausrüstung, deine {panel_arena}-Wertung und alles in deinem {panel_inventory}.",
                     "Die Essenz richtet sich nach der tiefsten erreichten Etage und wächst mit der Tiefe schnell an. Gib sie für dauerhafte Parameter aus.",
                     "Auto-Etage und der automatische Kauf von Hitzeresistenz können nach einem {panel_awakening} eingeschaltet bleiben, wenn du das in den Einstellungen so wählst.",
                     "Die Schaltfläche <strong>i</strong> auf der Seite öffnet deinen <strong>{panel_awakening_history}</strong>.",
@@ -309,11 +347,23 @@ LANG = {
                 ("ul", [
                     "Erreichst du eine deutlich tiefere Etage, schaltet sich {panel_ascension} frei; es bekommt eine eigene Seite unter dem Prestige-Reiter.",
                     "<strong>Zurückgesetzt:</strong> deine {panel_awakening}-Parameter und die Essenz - diese Schleife beginnt komplett von vorn; Spitzhacken, Etagen und Verbesserungen werden wie beim {panel_awakening} zurückgesetzt.",
-                    "<strong>Behalten:</strong> deine {panel_awakening}-Stufe, Diamanten, Schlüssel, Boss- und {panel_abyss}-Fortschritt, Golems, Verzauberungen und Ausrüstung, der {panel_character}, der Fertigkeitsbaum, Erfolge, Arbeiterstufen und die angesparte {currency_pure_essence}.",
+                    "<strong>Behalten:</strong> deine {panel_awakening}-Stufe, Diamanten, Schlüssel, Boss- und {panel_abyss}-Fortschritt, Golems, {panel_runes}, {panel_souls}, Bücher, die Spitzhacken-Meisterschaft, Verzauberungen und Ausrüstung, der {panel_character}, der Fertigkeitsbaum, Erfolge, Arbeiterstufen und die angesparte {currency_pure_essence}.",
                     "Dafür bekommst du <strong>{currency_pure_essence}</strong>. Sie kauft zwei Parameter: <strong>{ascension_awakening_parameter}</strong> verstärkt den Bonus jedes {panel_awakening}-Parameters, <strong>{ascension_essence_reward}</strong> erhöht die Essenz, die jedes {panel_awakening} auszahlt.",
                     "Beide Parameter wachsen mit jeder Stufe, die du kaufst.",
                 ]),
                 ("note", ["Wann aufsteigen", "{panel_ascension} beschleunigt nicht einen einzelnen Lauf, sondern die ganze Schleife. Es lohnt sich, sobald Essenz-Parameter teuer geworden sind und ein weiteres {panel_awakening} kaum noch etwas bringt."]),
+            ],
+        },
+        {
+            "id": "contracts",
+            "title": "Verträge",
+            "dek": "Mach deinen nächsten Lauf absichtlich schwerer, für eine größere Belohnung.",
+            "blocks": [
+                ("ul", [
+                    "Die Schaltfläche für Verträge findest du auf den Seiten {panel_awakening} und {panel_ascension}. Für beide kannst du jeweils bis zu {contract_max_selected} der {contract_count} Verträge wählen.",
+                    "Ein Vertrag macht den Lauf schwerer - zum Beispiel durch härteres Erz, weniger Schaden, weniger Gold, mehr Hitze oder kürzere Zeitetagen - und erhöht dafür je nach Schwierigkeit die Essenz oder {currency_pure_essence} am Ende um {contract_reward_first} bis {contract_reward_last}.",
+                    "Deine Wahl gilt ab dem nächsten Lauf, nicht im laufenden. Verträge bleiben aktiv, bis du sie entfernst.",
+                ]),
             ],
         },
         {
@@ -341,7 +391,7 @@ LANG = {
                     "Das <strong>{package_starter}</strong> kann nur einmal pro Konto gekauft werden.",
                     "<strong>Premium</strong> erhöht für einen festgelegten Zeitraum Schaden, Gold und Offline-Einnahmen.",
                     "<strong>Zeitsprünge</strong> spulen das Spiel um einige Stunden vor; die Auszahlung richtet sich nach deiner aktuellen Stärke.",
-                    "<strong>Truhen</strong> öffnen sich sofort: Die {chest_enchantment} gibt Verzauberungsmaterial, die Ausrüstungstruhen und die {chest_mixed} geben Ausrüstung.",
+                    "<strong>Truhen</strong> öffnen sich sofort: Die {chest_enchantment} gibt Verzauberungsmaterial, die {chest_mixed} gibt Ausrüstung.",
                     "Aus dem <strong>{golem_egg}</strong> schlüpft ein zufälliger Golem.",
                     "<strong>Schlüsselpakete</strong> werden mit Diamanten gekauft; es gibt Pakete für Verliesschlüssel und für {currency_abyss_key}.",
                     "<strong>Unendlichkeits-Gegenstände</strong> kaufst du einmal; sie überstehen sowohl {panel_awakening} als auch {panel_ascension}.",
@@ -355,7 +405,7 @@ LANG = {
             "dek": "Wo du deinen Lauf verfolgst, wie dein Fortschritt gesichert wird und wie du ihn teilst.",
             "blocks": [
                 ("ul", [
-                    "Der <strong>{panel_guide}</strong> (die Buch-Schaltfläche) sammelt die Elemente, seltenen Erze, Bosse, Abgründe, Währungen, Spitzhacken, Begleiter und Golems, die du gefunden hast. Unentdeckte bleiben schwarze Silhouetten.",
+                    "Der <strong>{panel_guide}</strong> (die Buch-Schaltfläche) sammelt die Elemente, seltenen Erze, Bosse, Abgründe, Währungen, Spitzhacken, Begleiter, Golems, {panel_runes} und {panel_souls}, die du gefunden hast. Unentdeckte bleiben schwarze Silhouetten. Der erste Reiter erklärt, wie die Systeme des Spiels funktionieren.",
                     "Steam-Bestenlisten, der Statistikbildschirm und das <strong>{panel_activity_log}</strong> zeigen deinen Fortschritt. Das Fenster <strong>{panel_updates}</strong> zeigt die neuesten Update-Notizen.",
                     "Die Schaltfläche <strong>{button_export_card}</strong> in den Einstellungen zeigt deine <strong>{panel_player_card}</strong> mit deinen wichtigsten Werten; du kannst sie als PNG-Bild speichern und teilen.",
                     "Ist <strong>{setting_share_discord}</strong> eingeschaltet, erscheinen deine seltensten Momente - tiefe Etagen, legendäre Funde, Siege über Bosse und im {panel_abyss}, Arena-Kämpfe - im #live-Kanal unseres Discord-Servers. Gezeigt werden nur dein Steam-Name und der Moment; in den Einstellungen kannst du es abschalten.",

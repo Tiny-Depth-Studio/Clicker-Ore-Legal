@@ -2,9 +2,9 @@ LANG = {
     "code": "it",
     "locale": {"group": ".", "decimal": ",", "percent": "{0}%"},
     "title": "Clicker Ore Game - Guida del giocatore",
-    "description": "Come funziona la miniera: picconi, compagni, golem, lavoratori, incantesimi, abilità, personaggio ed equipaggiamento, Arena, Risveglio, Ascensione, boss, Abisso e negozio - in breve.",
+    "description": "Come funziona la miniera: picconi, compagni, golem, rune, anime, lavoratori, incantesimi, abilità, personaggio ed equipaggiamento, Arena, Risveglio, Ascensione, boss, Abisso e negozio - in breve.",
     "headline": "Tutta la miniera,<br>in breve",
-    "subtitle": "A cosa serve ogni sistema e dove conviene spendere il tuo tempo. Niente numeri né formule: solo quello che ti serve sapere.",
+    "subtitle": "A cosa serve ogni sistema, quando si apre e dove conviene spendere il tuo tempo. Niente formule: solo quello che ti serve sapere.",
     "footer": "Il gioco cambia con gli aggiornamenti; questa guida è una panoramica. I prezzi degli oggetti venduti con denaro reale li mostra Steam nella tua valuta.",
     "labels": {
         "contents": "Indice",
@@ -44,6 +44,7 @@ LANG = {
         "craft_cost": "Creazione (polvere / frammento / pietra di minerale)",
         "amount": "Quantità",
         "chance": "Probabilità",
+        "system": "Sistema",
     },
     "currencies": {
         "gold": ["Si guadagna <b>spaccando minerale</b>; anche lavoratori, tempo offline, oro gratis orario, incarichi, palloncini dorati, salti temporali e {panel_lucky_spin} portano oro.", "Serve per picconi, potenziamenti e abilità degli oggetti."],
@@ -54,8 +55,9 @@ LANG = {
         "dungeon_key": ["Una chiave gratis al giorno nel negozio, più diamanti, pacchetti del negozio e {panel_lucky_spin}.", "Serve per entrare in uno scontro con un boss."],
         "abyss_key": ["Una chiave gratis al giorno nel negozio, più diamanti e pacchetti del negozio.", "Serve per iniziare una discesa nell'{panel_abyss}."],
         "skill_stone": ["Arriva dal {panel_trader}, dai pacchetti del negozio e dal {panel_lucky_spin}.", "Serve per rafforzare le abilità attive."],
-        "ore_stone": ["Cade da ogni minerale spaccato, oltre che da obiettivi, boss, discese nell'{panel_abyss}, salti temporali e {panel_lucky_spin}.", "Serve per gli scambi e le loro commissioni, per creare incantesimi e per potenziare i lavoratori."],
-        "elementium": ["Si crea dal {panel_trader} con gli elementi che raccogli o con la {currency_ore_stone}; se ne ottiene anche vendendo equipaggiamento al {panel_smith}.", "Serve per le statistiche del {panel_character} e del {panel_crystal} e per gli oggetti della {panel_shop}."],
+        "ore_stone": ["Cade da ogni minerale spaccato, oltre che da obiettivi, boss, discese nell'{panel_abyss}, salti temporali e {panel_lucky_spin}.", "Serve per gli scambi e le loro commissioni, per creare incantesimi, per le rune, per le pergamene runiche e per potenziare i lavoratori."],
+        "elementium": ["Si crea dal {panel_trader} con gli elementi che raccogli o con la {currency_ore_stone}; se ne ottiene anche vendendo equipaggiamento al {panel_smith}, e i lavoratori possono estrarlo.", "Serve per le statistiche del {panel_character} e del {panel_crystal}, per gli oggetti della {panel_shop}, per i bauli della {panel_library} e per l'{currency_ectoplasm}."],
+        "ectoplasm": ["Si crea solo dal {panel_trader}, con l'{currency_elementium}.", "Serve per rafforzare le anime."],
     },
     "sections": [
         {
@@ -69,24 +71,29 @@ LANG = {
                         "Clicca ogni palloncino dorato, ogni {ore_gold_crystal} e ogni punto debole che vedi, e inizia a usare le prime abilità.",
                         "Riscuoti i {panel_welcome_gifts} e controlla il {daily_bonus} ogni giorno in cui giochi.",
                         "Compra il primo compagno appena te lo puoi permettere.",
+                        "Usa {panel_lucky_spin} e completa le {panel_daily_missions}: si aprono entrambe presto.",
                     ]],
                     ["Metà", [
                         "Quando la progressione rallenta, fai un {panel_awakening} e guadagna Essenza.",
-                        "Incarichi, {panel_daily_missions}, {panel_lucky_spin}, {panel_trader}, albero delle abilità ed eventi meteo si aprono in questa fase.",
+                        "Incarichi, {panel_trader}, rune, albero delle abilità ed eventi meteo si aprono in questa fase.",
                         "Scegli una benedizione ogni volta che te ne viene offerta una, e distribuisci l'Essenza invece di accumularla su un solo parametro.",
                     ]],
                     ["Avanzato", [
                         "Si aprono il {panel_character}, il suo {panel_equipment} e l'{panel_arena}; gli elementi cominciano ad accumularsi nel tuo {panel_inventory}.",
                         "Affronta i boss quando hai una chiave, poi inizia le discese nell'{panel_abyss}.",
                         "Arrivano i lavoratori, si aprono gli alloggiamenti per incantesimi e il {panel_smith} inizia a rinforzare il tuo equipaggiamento.",
+                        "Apri i bauli di libri per la {panel_library} e inizia a scrivere pergamene runiche.",
                         "Continua a potenziare l'armatura perché il calore non ti mangi il danno.",
                     ]],
                     ["Lungo periodo", [
                         "Molto più in basso si sblocca l'{panel_ascension}, che azzera l'intero ciclo del {panel_awakening}.",
                         "In cambio guadagni {currency_pure_essence}, che rende stabilmente più rapida ogni partita successiva.",
+                        "Le anime cominciano a fluttuare nella miniera; non si azzerano mai.",
                         "I boss sconfitti aprono livelli {nightmare} infiniti con ricompense più grandi.",
                     ]],
                 ]),
+                ("p", "La tabella mostra il piano da superare perché ogni sistema si apra."),
+                ("table", "unlocks"),
                 ("note", ["Buono a sapersi", "I numeri crescono in fretta; il gioco passa prima alla notazione breve e poi a quella scientifica. Niente viene limitato: cambia solo il modo di scriverlo."]),
                 ("note", ["Brevi tutorial", "Ogni nuovo sistema viene presentato da un breve tutorial la prima volta che si apre. I passaggi che oscurano lo schermo hanno un pulsante per saltarli."]),
             ],
@@ -111,7 +118,7 @@ LANG = {
                     "Più cresce {prestige_click_from_dps}, più una quota del danno automatico viene aggiunta anche a ogni clic.",
                     "Ogni clic può essere <strong>critico</strong> e colpire molto più forte. Probabilità e moltiplicatore critici crescono con abilità, parametri del {panel_awakening}, titoli e incantesimi. Quando la probabilità critica è piena, l'eccedenza continua ad aumentare il danno critico.",
                     "Ogni tanto sul minerale compare un <strong>punto debole</strong> luminoso; un clic lì colpisce molto più forte di un clic normale.",
-                    "Golem, benedizioni e il {daily_bonus} aggiungono in più i propri potenziamenti. Il pannello {panel_effect_status} elenca ogni effetto attivo e da dove arriva.",
+                    "Golem, rune, libri della {panel_library}, benedizioni e il {daily_bonus} aggiungono in più i propri potenziamenti. Il pannello {panel_effect_status} elenca ogni effetto attivo e da dove arriva.",
                 ]),
             ],
         },
@@ -128,7 +135,7 @@ LANG = {
                     "Ognuno ha le proprie abilità che si aprono con i livelli; alcune aiutano solo quell'oggetto, altre l'intera famiglia. La carta con tutte le abilità acquistate brilla.",
                 ]),
                 ("note", ["Il grande salto", "A certi livelli la potenza di un oggetto fa un balzo notevole. Portare un oggetto alla soglia successiva è di solito il potenziamento migliore."]),
-                ("warn", ["Dopo un {panel_awakening}", "Il {panel_awakening} riblocca i picconi e azzera i potenziamenti di armature e compagni e la maestria dei picconi. I compagni restano comunque tuoi."]),
+                ("warn", ["Dopo un {panel_awakening}", "Il {panel_awakening} riblocca i picconi e azzera i potenziamenti di armature e compagni. I compagni e la maestria dei picconi restano comunque tuoi."]),
             ],
         },
         {
@@ -141,6 +148,35 @@ LANG = {
                     "I golem non infliggono danni; le loro abilità invece potenziano te - danno, oro, critici, {currency_ore_stone} e altro. Mentre un'abilità è attiva, ai piedi del golem gira un anello del suo colore.",
                     "I golem salgono di livello con i minerali che rompi. Se da un uovo nasce una copia di un golem che hai già, aumentano le sue stelle e si rafforzano le sue abilità.",
                     "I golem non si azzerano mai: né con il {panel_awakening} né con l'{panel_ascension}.",
+                ]),
+            ],
+        },
+        {
+            "id": "runes",
+            "title": "{panel_runes} e {panel_souls}",
+            "dek": "Potenza permanente che nessun {panel_awakening} ti toglie.",
+            "blocks": [
+                ("ul", [
+                    "Le <strong>{panel_runes}</strong> sono {rune_count} pietre sulla parete della grotta. La prima si apre al piano {rune_first_floor}, l'ultima al piano {rune_last_floor}. Ognuna rafforza una cosa sola: danno da clic, danno automatico, oro, resistenza al calore o moltiplicatore critico.",
+                    "Le rune si potenziano con la {currency_ore_stone} nella loro pagina, accanto ai compagni. A certi livelli la loro forza fa un grande salto.",
+                    "Le <strong>{rune_scrolls}</strong> si scrivono nel pannello {panel_crafter} con l'{rune_ink}, che cade dai minerali dopo il piano {rune_scroll_floor}, e la {currency_ore_stone}. Ripassi delle rune sbiadite con il mouse prima che scada il tempo; più sei preciso, più forti sono gli effetti casuali della pergamena.",
+                    "Le pergamene si equipaggiano sulle rune. Ogni runa ha {rune_scroll_slot_count} alloggiamenti per pergamene che si aprono man mano che scendi.",
+                    "Le <strong>{panel_souls}</strong> sono {soul_count} fantasmi che fluttuano nella miniera, il primo dal piano {soul_first_floor}, l'ultimo dal piano {soul_last_floor}. Aumentano i guadagni di {currency_ore_stone}, il danno ai punti deboli, la probabilità di polvere da incantesimo e i guadagni offline; una di loro rende i potenziamenti più economici.",
+                    "Le anime si rafforzano con l'{currency_ectoplasm}, che solo il {panel_trader} ricava dall'{currency_elementium}.",
+                ]),
+                ("note", ["Prima allenati", "I materiali di una pergamena vengono spesi prima che tu inizi a tracciare. L'allenamento è gratuito e non ha limiti di tempo."]),
+            ],
+        },
+        {
+            "id": "library",
+            "title": "{panel_library}",
+            "dek": "Uno scaffale di libri che lavorano sempre per te.",
+            "blocks": [
+                ("ul", [
+                    "La {panel_library} si apre al piano {library_floor} e contiene {library_book_count} libri. Ogni libro trovato dà un bonus permanente, per esempio danno, oro, guadagno dei lavoratori o più tempo contro i boss; non c'è nulla da equipaggiare.",
+                    "I libri si trovano in {library_chest_count} tipi di baule acquistati con l'{currency_elementium}. I bauli più costosi contengono libri più rari.",
+                    "Le copie doppie aumentano le stelle di un libro, fino a {library_max_stars}, e ne rafforzano il bonus. Un libro con tutte le stelle non esce più.",
+                    "I libri non si azzerano mai: né con il {panel_awakening} né con l'{panel_ascension}.",
                 ]),
             ],
         },
@@ -162,6 +198,7 @@ LANG = {
                     "Scendendo si aggiungono nuovi lavoratori, che non si ribloccano mai.",
                     "Dai un piccone a ogni lavoratore; senza piccone non guadagna nulla. Prestarlo non riduce il tuo danno.",
                     "Il guadagno cresce con i tuoi progressi, si accumula in una riserva e aspetta che tu lo raccolga. I lavoratori si potenziano con la {currency_ore_stone}.",
+                    "Un lavoratore estrae oro oppure {currency_elementium}; puoi passare dall'uno all'altro gratis in qualsiasi momento.",
                 ]),
                 ("warn", ["Raccogli prima di un {panel_awakening}", "I lavoratori guadagnano solo mentre il gioco è aperto. Il {panel_awakening} mantiene i loro livelli ma cancella il guadagno non raccolto."]),
             ],
@@ -202,7 +239,7 @@ LANG = {
             "title": "Meteo",
             "dek": "La miniera ha i suoi umori.",
             "blocks": [
-                ("p", "Man mano che scendi, nella miniera principale si sbloccano gli eventi meteo. Ognuno dura per un po' e porta i propri effetti collaterali; alcuni cambiano anche la temperatura del piano. Gli eventi non si sovrappongono mai, e tra uno e l'altro c'è sempre una pausa di calma."),
+                ("p", "Man mano che scendi, nella miniera principale si sbloccano gli eventi meteo. Ognuno dura per un po' e porta i propri effetti collaterali; alcuni cambiano anche la temperatura del piano. Gli eventi non si sovrappongono mai, e tra uno e l'altro c'è sempre una pausa di calma. {weather_dust_storm}: dal piano {weather_dust_storm_floor}; {weather_heat_wave}: dal {weather_heat_wave_floor}; {weather_thunderstorm}: dal {weather_thunderstorm_floor}; {weather_blizzard}: dal {weather_blizzard_floor}."),
             ],
         },
         {
@@ -240,10 +277,11 @@ LANG = {
                 ("ul", [
                     "Attacchi il {panel_crystal} degli altri giocatori e vinci o perdi punteggio dell'Arena. Contano anche gli scontri in cui sono gli altri ad attaccarti.",
                     "Hai una lista fissa di avversari; puoi rinnovarla qualche volta al giorno gratis e poi con i diamanti.",
+                    "I giocatori sono divisi in {arena_league_count} leghe, dalla {league_bronze} alla {league_diamond}, e ogni lega in divisioni. All'inizio della stagione è la tua potenza più alta a decidere dove finisci. Se diventi più forte durante la stagione puoi salire, mai scendere, e nella nuova divisione il punteggio riparte da capo.",
                     "Ogni giorno hai alcuni attacchi gratuiti. Quando finiscono puoi continuare ad attaccare con i diamanti.",
                     "Di solito vince la parte più forte; la fortuna conta solo un po'.",
                     "Dopo ogni scontro una schermata del risultato mostra danni, colpi, critici e schivate, e il nuovo punteggio di entrambe le parti. La <strong>{panel_match_history}</strong> conserva i tuoi ultimi scontri.",
-                    "Le stagioni durano un mese. Alla fine il punteggio si azzera, i migliori giocatori ricevono diamanti, i primi tre vincono una medaglia permanente e il primo ottiene il titolo di campione della stagione.",
+                    "Le stagioni durano un mese. Alla fine il punteggio si azzera, i migliori giocatori di ogni divisione ricevono diamanti; nella divisione più alta i primi tre vincono una medaglia permanente e il primo ottiene il titolo di campione della stagione. Per entrare in classifica devi attaccare almeno una volta nella stagione.",
                 ]),
             ],
         },
@@ -263,7 +301,7 @@ LANG = {
             "title": "{panel_trader}",
             "dek": "Dove le risorse in eccesso diventano qualcosa di utile.",
             "blocks": [
-                ("p", "Puoi convertire la {currency_ore_stone} in Essenza, {currency_skill_stone} o {currency_elementium}, trasformare gli elementi raccolti in {currency_elementium}, scambiare i materiali da incantesimo e la {enhancement_stone} con il grado superiore e smontare gli incantesimi che non vuoi. Le commissioni di conversione si pagano in {currency_ore_stone}. Lo scambio in {currency_skill_stone} è il modo di rafforzare le abilità senza comprare nulla al negozio."),
+                ("p", "Puoi convertire la {currency_ore_stone} in Essenza, {currency_skill_stone} o {currency_elementium}, trasformare gli elementi raccolti in {currency_elementium}, ricavare {currency_ectoplasm} dall'{currency_elementium}, scambiare i materiali da incantesimo e la {enhancement_stone} con il grado superiore e smontare gli incantesimi che non vuoi. Le commissioni di conversione si pagano in {currency_ore_stone}. Lo scambio in {currency_skill_stone} è il modo di rafforzare le abilità senza comprare nulla al negozio."),
             ],
         },
         {
@@ -291,8 +329,8 @@ LANG = {
             "blocks": [
                 ("ul", [
                     "Superata una certa profondità puoi fare un {panel_awakening}. Ogni partita riparte dal primo piano.",
-                    "<strong>Si azzerano:</strong> oro, {currency_taskium}, avanzamento dei piani, sblocchi, potenziamenti e maestria dei picconi, potenziamenti di armature e compagni, abilità degli oggetti, titoli, avanzamento degli incarichi, ricariche delle abilità, benedizioni, picconi affidati ai lavoratori e guadagno dei lavoratori non raccolto.",
-                    "<strong>Si mantengono:</strong> diamanti, chiavi, Essenza, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, parametri del {panel_awakening} e dell'{panel_ascension}, albero delle abilità, golem, avanzamento di boss e {panel_abyss}, pannelli sbloccati, premi giornalieri, livelli dei lavoratori, il {panel_character} e il suo equipaggiamento, il tuo punteggio dell'{panel_arena} e tutto ciò che è nel tuo {panel_inventory}.",
+                    "<strong>Si azzerano:</strong> oro, {currency_taskium}, avanzamento dei piani, sblocchi e potenziamenti dei picconi, potenziamenti di armature e compagni, abilità degli oggetti, titoli, avanzamento degli incarichi, ricariche delle abilità, benedizioni, picconi affidati ai lavoratori e guadagno dei lavoratori non raccolto.",
+                    "<strong>Si mantengono:</strong> diamanti, chiavi, Essenza, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, parametri del {panel_awakening} e dell'{panel_ascension}, maestria dei picconi, albero delle abilità, golem, rune, anime, {currency_ectoplasm}, libri della {panel_library}, contratti scelti, avanzamento di boss e {panel_abyss}, pannelli sbloccati, premi giornalieri, livelli dei lavoratori, il {panel_character} e il suo equipaggiamento, il tuo punteggio dell'{panel_arena} e tutto ciò che è nel tuo {panel_inventory}.",
                     "L'Essenza guadagnata dipende dal piano più profondo raggiunto e cresce in fretta con la profondità. Spendila nei parametri permanenti.",
                     "Il piano automatico e l'acquisto automatico della resistenza al calore possono restare attivi dopo un {panel_awakening}, se lo scegli nelle impostazioni.",
                     "Il pulsante <strong>i</strong> nella pagina apre la tua <strong>{panel_awakening_history}</strong>.",
@@ -309,11 +347,23 @@ LANG = {
                 ("ul", [
                     "Raggiunto un piano molto più profondo si sblocca l'{panel_ascension}; ha una pagina propria nella scheda del prestigio.",
                     "<strong>Si azzerano:</strong> i tuoi parametri del {panel_awakening} e l'Essenza - quel ciclo riparte da zero; picconi, piani e potenziamenti si azzerano come in un {panel_awakening}.",
-                    "<strong>Si mantengono:</strong> il tuo livello di {panel_awakening}, i diamanti, le chiavi, l'avanzamento di boss e {panel_abyss}, i golem, gli incantesimi e l'equipaggiamento, il {panel_character}, l'albero delle abilità, gli obiettivi, i livelli dei lavoratori e la {currency_pure_essence} accumulata.",
+                    "<strong>Si mantengono:</strong> il tuo livello di {panel_awakening}, i diamanti, le chiavi, l'avanzamento di boss e {panel_abyss}, i golem, le rune, le anime, i libri della {panel_library}, la maestria dei picconi, gli incantesimi e l'equipaggiamento, il {panel_character}, l'albero delle abilità, gli obiettivi, i livelli dei lavoratori e l'{currency_pure_essence} accumulata.",
                     "In cambio guadagni <strong>{currency_pure_essence}</strong>. Compra due parametri: <strong>{ascension_awakening_parameter}</strong> amplifica il bonus di ogni parametro del {panel_awakening}, mentre <strong>{ascension_essence_reward}</strong> aumenta l'Essenza pagata da ciascun {panel_awakening}.",
                     "Entrambi i parametri crescono a ogni livello che compri.",
                 ]),
                 ("note", ["Quando ascendere", "L'{panel_ascension} non velocizza una singola partita ma l'intero ciclo. Conviene quando i parametri di Essenza sono diventati cari e un altro {panel_awakening} aggiunge poco."]),
+            ],
+        },
+        {
+            "id": "contracts",
+            "title": "Contratti",
+            "dek": "Rendi più dura la prossima partita di proposito, per una ricompensa più grande.",
+            "blocks": [
+                ("ul", [
+                    "Il pulsante dei contratti si trova nelle pagine {panel_awakening} e {panel_ascension}. Per ognuna delle due puoi scegliere fino a {contract_max_selected} dei {contract_count} contratti.",
+                    "Un contratto rende la partita più dura - per esempio minerali più resistenti, meno danno, meno oro, più calore o piani a tempo più brevi - e in cambio aumenta l'Essenza o l'{currency_pure_essence} che guadagni alla fine da {contract_reward_first} a {contract_reward_last}, a seconda della difficoltà.",
+                    "La scelta vale dalla partita successiva, non da quella in corso. I contratti restano attivi finché non li togli.",
+                ]),
             ],
         },
         {
@@ -341,7 +391,7 @@ LANG = {
                     "Il <strong>{package_starter}</strong> si può comprare una sola volta per account.",
                     "Il <strong>premium</strong> aumenta danno, oro e guadagni offline per un periodo stabilito.",
                     "I <strong>salti temporali</strong> mandano avanti il gioco di qualche ora; il guadagno si calcola sulla tua potenza attuale.",
-                    "I <strong>bauli</strong> si aprono subito: il {chest_enchantment} dà materiali da incantesimo, i bauli di equipaggiamento e il {chest_mixed} danno equipaggiamento.",
+                    "I <strong>bauli</strong> si aprono subito: il {chest_enchantment} dà materiali da incantesimo, il {chest_mixed} dà equipaggiamento.",
                     "Dall'<strong>{golem_egg}</strong> nasce un golem casuale.",
                     "I <strong>pacchetti di chiavi</strong> si comprano con i diamanti; ci sono pacchetti sia per le chiavi del dungeon sia per la {currency_abyss_key}.",
                     "Gli <strong>oggetti Infinity</strong> si comprano una volta sola e sopravvivono sia al {panel_awakening} sia all'{panel_ascension}.",
@@ -355,7 +405,7 @@ LANG = {
             "dek": "Dove segui la tua partita, come vengono custoditi i tuoi progressi e come li condividi.",
             "blocks": [
                 ("ul", [
-                    "La <strong>{panel_guide}</strong> (il pulsante del libro) raccoglie gli elementi, i minerali rari, i boss, gli abissi, le valute, i picconi, i compagni e i golem che hai trovato. Quelli non ancora scoperti restano sagome nere.",
+                    "La <strong>{panel_guide}</strong> (il pulsante del libro) raccoglie gli elementi, i minerali rari, i boss, gli abissi, le valute, i picconi, i compagni, i golem, le rune e le anime che hai trovato. Quelli non ancora scoperti restano sagome nere. La prima scheda spiega come funzionano i sistemi del gioco.",
                     "Le classifiche Steam, la schermata delle statistiche e il <strong>{panel_activity_log}</strong> mostrano i tuoi progressi. Il pannello <strong>{panel_updates}</strong> mostra le ultime note di aggiornamento.",
                     "Il pulsante <strong>{button_export_card}</strong> nelle impostazioni mostra la tua <strong>{panel_player_card}</strong> con le tue statistiche principali; puoi salvarla come immagine PNG e condividerla.",
                     "Con <strong>{setting_share_discord}</strong> attivo, i tuoi momenti più rari - piani profondi, bottini leggendari, vittorie contro i boss e nell'{panel_abyss}, scontri nell'Arena - compaiono nel canale #live del nostro server Discord. Vengono mostrati solo il tuo nome Steam e il momento; puoi disattivarlo nelle impostazioni.",

@@ -2,9 +2,9 @@ LANG = {
     "code": "id",
     "locale": {"group": ".", "decimal": ",", "percent": "{0}%"},
     "title": "Clicker Ore Game - Panduan Pemain",
-    "description": "Cara kerja tambang: beliung, pet, golem, pekerja, mantra, skill, karakter dan perlengkapan, Arena, Kebangkitan, Pendakian, bos, Jurang, dan toko - secara singkat.",
+    "description": "Cara kerja tambang: beliung, pet, golem, rune, jiwa, pekerja, mantra, skill, karakter dan perlengkapan, Arena, Kebangkitan, Pendakian, bos, Jurang, dan toko - secara singkat.",
     "headline": "Seluruh tambang,<br>secara singkat",
-    "subtitle": "Apa guna tiap sistem dan ke mana waktumu sebaiknya pergi. Tanpa angka, tanpa rumus - hanya yang perlu kamu tahu.",
+    "subtitle": "Apa guna tiap sistem, kapan terbukanya, dan ke mana waktumu sebaiknya pergi. Tanpa rumus - hanya yang perlu kamu tahu.",
     "footer": "Game berubah seiring pembaruan; panduan ini memberi gambaran umum. Harga barang yang dijual dengan uang asli ditampilkan Steam dalam mata uangmu sendiri.",
     "labels": {
         "contents": "Daftar isi",
@@ -44,6 +44,7 @@ LANG = {
         "craft_cost": "Buat (debu / serpihan / batu bijih)",
         "amount": "Jumlah",
         "chance": "Peluang",
+        "system": "Sistem",
     },
     "currencies": {
         "gold": ["Didapat dengan <b>memecah bijih</b>; pekerja, waktu offline, emas gratis tiap jam, tugas, balon emas, lompat waktu, dan {panel_lucky_spin} juga membawa emas.", "Dipakai untuk beliung, peningkatan, dan skill item."],
@@ -54,8 +55,9 @@ LANG = {
         "dungeon_key": ["Satu kunci gratis per hari di toko, selain itu dari berlian, paket toko, dan {panel_lucky_spin}.", "Dipakai untuk masuk pertarungan bos."],
         "abyss_key": ["Satu kunci gratis per hari di toko, selain itu dari berlian dan paket toko.", "Dipakai untuk masuk sesi {panel_abyss}."],
         "skill_stone": ["Berasal dari {panel_trader}, paket toko, dan {panel_lucky_spin}.", "Dipakai untuk memperkuat skill aktif."],
-        "ore_stone": ["Jatuh dari setiap bijih yang kamu pecah, juga dari pencapaian, bos, sesi {panel_abyss}, lompat waktu, dan {panel_lucky_spin}.", "Dipakai untuk penukaran beserta biayanya, pembuatan mantra, dan peningkatan pekerja."],
-        "elementium": ["Dibuat di {panel_trader} dari elemen yang kamu kumpulkan atau dari {currency_ore_stone}; menjual perlengkapan di {panel_smith} juga menghasilkannya.", "Dipakai untuk stat {panel_character} dan {panel_crystal} serta item di {panel_shop}."],
+        "ore_stone": ["Jatuh dari setiap bijih yang kamu pecah, juga dari pencapaian, bos, sesi {panel_abyss}, lompat waktu, dan {panel_lucky_spin}.", "Dipakai untuk penukaran beserta biayanya, pembuatan mantra, {panel_runes}, {rune_scrolls}, dan peningkatan pekerja."],
+        "elementium": ["Dibuat di {panel_trader} dari elemen yang kamu kumpulkan atau dari {currency_ore_stone}; menjual perlengkapan di {panel_smith} juga menghasilkannya, dan pekerja bisa menggalinya.", "Dipakai untuk stat {panel_character} dan {panel_crystal}, item di {panel_shop}, peti {panel_library}, dan {currency_ectoplasm}."],
+        "ectoplasm": ["Hanya dibuat di {panel_trader}, dari {currency_elementium}.", "Dipakai untuk memperkuat {panel_souls}."],
     },
     "sections": [
         {
@@ -69,24 +71,29 @@ LANG = {
                         "Klik setiap balon emas, {ore_gold_crystal}, dan titik lemah yang muncul, lalu mulai pakai skill pertamamu.",
                         "Ambil {panel_welcome_gifts} dan cek {daily_bonus} setiap hari kamu bermain.",
                         "Beli pet pertama begitu berlianmu cukup.",
+                        "Mainkan {panel_lucky_spin} dan selesaikan {panel_daily_missions}; keduanya terbuka sejak awal.",
                     ]],
                     ["Menengah", [
                         "Saat kemajuan melambat, lakukan {panel_awakening} dan dapatkan Esensi.",
-                        "Tugas, {panel_daily_missions}, {panel_lucky_spin}, {panel_trader}, pohon skill, dan peristiwa cuaca terbuka di fase ini.",
+                        "Tugas, {panel_trader}, {panel_runes}, pohon skill, dan peristiwa cuaca terbuka di fase ini.",
                         "Pilih berkah setiap kali ditawarkan, dan sebarkan Esensi, jangan menumpuknya di satu parameter.",
                     ]],
                     ["Akhir", [
                         "{panel_character}, {panel_equipment}-nya, dan {panel_arena} terbuka; elemen mulai menumpuk di {panel_inventory}-mu.",
                         "Lawan bos setiap kali kamu punya kunci, lalu mulai sesi {panel_abyss}.",
                         "Pekerja bergabung, slot mantra terbuka, dan {panel_smith} mulai memperkuat perlengkapanmu.",
+                        "Buka peti buku untuk {panel_library} dan mulai tulis {rune_scrolls}.",
                         "Terus tingkatkan zirah agar panas tidak memakan damage-mu.",
                     ]],
                     ["Jangka panjang", [
                         "Jauh lebih dalam, {panel_ascension} terbuka dan mereset seluruh siklus {panel_awakening}.",
                         "Sebagai gantinya kamu mendapat {currency_pure_essence}, yang membuat setiap sesi berikutnya permanen lebih cepat.",
+                        "{panel_souls} mulai melayang di tambang; mereka tidak pernah direset.",
                         "Bos yang sudah dikalahkan membuka tingkat {nightmare} tanpa akhir dengan hadiah lebih besar.",
                     ]],
                 ]),
+                ("p", "Tabel ini menunjukkan lantai yang harus kamu lewati agar tiap sistem terbuka."),
+                ("table", "unlocks"),
                 ("note", ["Perlu diketahui", "Angka tumbuh cepat; game beralih ke notasi singkat dulu, lalu ke notasi ilmiah. Tidak ada batas - yang berubah hanya cara penulisannya."]),
                 ("note", ["Tutorial singkat", "Setiap sistem baru diperkenalkan dengan tutorial singkat saat pertama kali terbuka. Langkah yang menggelapkan layar punya tombol lewati."]),
             ],
@@ -111,7 +118,7 @@ LANG = {
                     "Semakin tinggi {prestige_click_from_dps}, semakin besar bagian damage otomatis yang ikut ditambahkan ke setiap klik.",
                     "Setiap klik bisa menjadi <strong>kritis</strong> dan memukul jauh lebih keras. Peluang dan pengali kritis naik lewat skill, parameter {panel_awakening}, gelar, dan mantra. Begitu peluang kritis penuh, kelebihannya terus menaikkan damage kritismu.",
                     "<strong>Titik lemah</strong> yang terang sesekali muncul di bijih; klik di atasnya memukul jauh lebih keras daripada klik biasa.",
-                    "Golem, berkah, dan {daily_bonus} menambahkan penguatannya sendiri di atas semua itu. Panel {panel_effect_status} menampilkan setiap efek yang aktif beserta sumbernya.",
+                    "Golem, {panel_runes}, buku {panel_library}, berkah, dan {daily_bonus} menambahkan penguatannya sendiri di atas semua itu. Panel {panel_effect_status} menampilkan setiap efek yang aktif beserta sumbernya.",
                 ]),
             ],
         },
@@ -128,7 +135,7 @@ LANG = {
                     "Ketiganya punya skill sendiri yang terbuka seiring level; ada yang hanya membantu item itu, ada yang membantu seluruh keluarganya. Kartu yang semua skill-nya sudah dibeli akan bersinar.",
                 ]),
                 ("note", ["Lompatan besar", "Pada level tertentu kekuatan sebuah item melonjak besar. Mendorong satu item ke ambang berikutnya biasanya peningkatan terbaik."]),
-                ("warn", ["Setelah {panel_awakening}", "{panel_awakening} mengunci beliung lagi dan mereset peningkatan zirah dan pet serta penguasaan beliung. Pet-nya sendiri tetap milikmu."]),
+                ("warn", ["Setelah {panel_awakening}", "{panel_awakening} mengunci beliung lagi dan mereset peningkatan zirah dan pet. Pet-nya sendiri dan penguasaan beliung tetap milikmu."]),
             ],
         },
         {
@@ -141,6 +148,35 @@ LANG = {
                     "Golem tidak memberi damage sendiri; sebagai gantinya skill-nya memperkuatmu - damage, emas, kritis, {currency_ore_stone}, dan lainnya. Selama sebuah skill aktif, cincin berwarna golem itu berputar di bawah kakinya.",
                     "Golem naik level dari bijih yang kamu pecah. Menetaskan salinan golem yang sudah kamu miliki menaikkan bintangnya dan memperkuat skill-nya.",
                     "Golem tidak pernah direset - tidak oleh {panel_awakening}, tidak juga oleh {panel_ascension}.",
+                ]),
+            ],
+        },
+        {
+            "id": "runes",
+            "title": "{panel_runes} dan {panel_souls}",
+            "dek": "Kekuatan permanen yang tidak diambil {panel_awakening} mana pun.",
+            "blocks": [
+                ("ul", [
+                    "<strong>{panel_runes}</strong> adalah {rune_count} batu di dinding gua. Yang pertama terbuka di lantai {rune_first_floor}, yang terakhir di lantai {rune_last_floor}. Masing-masing memperkuat satu hal: damage klik, damage otomatis, emas, ketahanan panas, atau pengali kritis.",
+                    "Rune ditingkatkan dengan {currency_ore_stone} di halamannya sendiri, di samping pet. Di level tertentu kekuatannya melonjak besar.",
+                    "<strong>{rune_scrolls}</strong> ditulis di {panel_crafter} dengan {rune_ink}, yang jatuh dari bijih setelah lantai {rune_scroll_floor}, dan {currency_ore_stone}. Kamu menjiplak rune yang pudar dengan mouse sebelum waktu habis; makin akurat, makin kuat efek acak gulungannya.",
+                    "Gulungan dipasang pada rune. Setiap rune punya {rune_scroll_slot_count} slot gulungan yang terbuka seiring kamu menggali lebih dalam.",
+                    "<strong>{panel_souls}</strong> adalah {soul_count} hantu yang melayang di tambang, yang pertama mulai lantai {soul_first_floor}, yang terakhir mulai lantai {soul_last_floor}. Mereka menambah perolehan {currency_ore_stone}, damage titik lemah, peluang debu mantra, dan pendapatan offline, dan salah satunya membuat peningkatan lebih murah.",
+                    "Jiwa diperkuat dengan {currency_ectoplasm}, yang hanya dibuat {panel_trader} dari {currency_elementium}.",
+                ]),
+                ("note", ["Latihan dulu", "Bahan sebuah gulungan sudah terpakai sebelum kamu mulai menjiplak. Mode latihan gratis dan tanpa batas waktu."]),
+            ],
+        },
+        {
+            "id": "library",
+            "title": "{panel_library}",
+            "dek": "Rak buku yang selalu bekerja untukmu.",
+            "blocks": [
+                ("ul", [
+                    "{panel_library} terbuka di lantai {library_floor} dan memuat {library_book_count} buku. Setiap buku yang kamu temukan memberi bonus permanen, misalnya damage, emas, pendapatan pekerja, atau waktu lebih lama melawan bos; tidak ada yang perlu dipasang.",
+                    "Buku berasal dari {library_chest_count} jenis peti yang dibeli dengan {currency_elementium}. Peti yang lebih mahal berisi buku yang lebih langka.",
+                    "Salinan tambahan menaikkan bintang sebuah buku, sampai {library_max_stars}, dan memperkuat bonusnya. Buku yang bintangnya penuh tidak akan keluar lagi.",
+                    "Buku tidak pernah direset - tidak oleh {panel_awakening}, tidak pula oleh {panel_ascension}.",
                 ]),
             ],
         },
@@ -162,6 +198,7 @@ LANG = {
                     "Pekerja baru bergabung seiring kedalaman dan tidak pernah terkunci lagi.",
                     "Beri setiap pekerja sebuah beliung; pekerja tanpa beliung tidak menghasilkan apa pun. Menyerahkannya tidak mengurangi damage-mu sendiri.",
                     "Pendapatan tumbuh seiring kemajuanmu, menumpuk di satu wadah, dan menunggu sampai kamu mengambilnya. Pekerja ditingkatkan dengan {currency_ore_stone}.",
+                    "Seorang pekerja menggali emas atau {currency_elementium}; kamu bisa menggantinya gratis kapan saja.",
                 ]),
                 ("warn", ["Ambil sebelum {panel_awakening}", "Pekerja hanya menghasilkan saat game terbuka. {panel_awakening} menyimpan level mereka tetapi menghapus pendapatan yang belum diambil."]),
             ],
@@ -202,7 +239,7 @@ LANG = {
             "title": "Cuaca",
             "dek": "Tambang punya suasana hatinya sendiri.",
             "blocks": [
-                ("p", "Seiring kamu menggali lebih dalam, peristiwa cuaca terbuka di tambang utama. Masing-masing berlangsung beberapa saat dan membawa efek sampingnya sendiri; beberapa juga mengubah suhu lantai. Peristiwa tidak pernah tumpang tindih, dan selalu ada jeda tenang di antara dua peristiwa."),
+                ("p", "Seiring kamu menggali lebih dalam, peristiwa cuaca terbuka di tambang utama. Masing-masing berlangsung beberapa saat dan membawa efek sampingnya sendiri; beberapa juga mengubah suhu lantai. Peristiwa tidak pernah tumpang tindih, dan selalu ada jeda tenang di antara dua peristiwa. {weather_dust_storm} muncul mulai lantai {weather_dust_storm_floor}, {weather_heat_wave} mulai {weather_heat_wave_floor}, {weather_thunderstorm} mulai {weather_thunderstorm_floor}, dan {weather_blizzard} mulai {weather_blizzard_floor}."),
             ],
         },
         {
@@ -240,10 +277,11 @@ LANG = {
                 ("ul", [
                     "Kamu menyerang {panel_crystal} milik pemain lain dan mendapat atau kehilangan rating Arena. Pertarungan saat orang lain menyerangmu juga dihitung.",
                     "Kamu mendapat daftar lawan yang tetap; daftar itu bisa disegarkan gratis beberapa kali sehari dan dengan berlian setelahnya.",
+                    "Pemain dibagi ke dalam {arena_league_count} liga, dari {league_bronze} sampai {league_diamond}, dan setiap liga dibagi menjadi divisi. Kekuatan tertinggimu menentukan tempatmu saat musim dimulai. Jika kamu makin kuat selama musim, kamu bisa naik tetapi tidak pernah turun, dan rating-mu mulai lagi dari awal di divisi baru.",
                     "Kamu mendapat beberapa serangan gratis setiap hari. Setelah habis, kamu bisa terus menyerang dengan berlian.",
                     "Pihak yang lebih kuat biasanya menang; keberuntungan hanya berperan kecil.",
                     "Setelah setiap pertarungan, layar hasil menampilkan damage, serangan, kritis, dan hindaran, serta rating baru kedua pihak. <strong>{panel_match_history}</strong> menyimpan pertarungan terakhirmu.",
-                    "Musim berlangsung sebulan. Di akhir musim rating direset, pemain teratas mendapat berlian, tiga teratas memenangkan medali permanen, dan pemenangnya mendapat gelar juara musim.",
+                    "Musim berlangsung sebulan. Di akhir musim rating direset, pemain teratas di setiap divisi mendapat berlian; di divisi tertinggi, tiga teratas memenangkan medali permanen dan pemenangnya mendapat gelar juara musim. Kamu harus menyerang setidaknya sekali dalam semusim untuk masuk peringkat.",
                 ]),
             ],
         },
@@ -263,7 +301,7 @@ LANG = {
             "title": "{panel_trader}",
             "dek": "Tempat sumber daya berlebih berubah jadi sesuatu yang berguna.",
             "blocks": [
-                ("p", "Kamu bisa mengubah {currency_ore_stone} menjadi Esensi, {currency_skill_stone}, atau {currency_elementium}, mengubah elemen yang kamu kumpulkan menjadi {currency_elementium}, menukar material mantra dan {enhancement_stone} naik satu tingkat, dan membongkar mantra yang tidak kamu inginkan. Biaya konversi dibayar dengan {currency_ore_stone}. Penukaran {currency_skill_stone} adalah cara memperkuat skill tanpa membeli apa pun di toko."),
+                ("p", "Kamu bisa mengubah {currency_ore_stone} menjadi Esensi, {currency_skill_stone}, atau {currency_elementium}, mengubah elemen yang kamu kumpulkan menjadi {currency_elementium}, membuat {currency_ectoplasm} dari {currency_elementium}, menukar material mantra dan {enhancement_stone} naik satu tingkat, dan membongkar mantra yang tidak kamu inginkan. Biaya konversi dibayar dengan {currency_ore_stone}. Penukaran {currency_skill_stone} adalah cara memperkuat skill tanpa membeli apa pun di toko."),
             ],
         },
         {
@@ -291,8 +329,8 @@ LANG = {
             "blocks": [
                 ("ul", [
                     "Setelah melewati kedalaman tertentu kamu bisa melakukan {panel_awakening}. Setiap sesi dimulai lagi dari lantai pertama.",
-                    "<strong>Direset:</strong> emas, {currency_taskium}, kemajuan lantai, pembukaan, peningkatan, dan penguasaan beliung, peningkatan zirah dan pet, skill item, gelar, kemajuan tugas, waktu tunggu skill, berkah, beliung yang diberikan ke pekerja, dan pendapatan pekerja yang belum diambil.",
-                    "<strong>Dipertahankan:</strong> berlian, kunci, Esensi, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, parameter {panel_awakening} dan {panel_ascension}, pohon skill, golem, kemajuan bos dan {panel_abyss}, panel yang sudah terbuka, hadiah harian, level pekerja, {panel_character} beserta perlengkapannya, rating {panel_arena}-mu, dan semua yang ada di {panel_inventory}-mu.",
+                    "<strong>Direset:</strong> emas, {currency_taskium}, kemajuan lantai, pembukaan dan peningkatan beliung, peningkatan zirah dan pet, skill item, gelar, kemajuan tugas, waktu tunggu skill, berkah, beliung yang diberikan ke pekerja, dan pendapatan pekerja yang belum diambil.",
+                    "<strong>Dipertahankan:</strong> berlian, kunci, Esensi, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, parameter {panel_awakening} dan {panel_ascension}, penguasaan beliung, pohon skill, golem, rune, jiwa, {currency_ectoplasm}, buku {panel_library}, kontrak pilihan, kemajuan bos dan {panel_abyss}, panel yang sudah terbuka, hadiah harian, level pekerja, {panel_character} beserta perlengkapannya, rating {panel_arena}-mu, dan semua yang ada di {panel_inventory}-mu.",
                     "Esensi yang kamu dapat bergantung pada lantai terdalam yang kamu capai dan tumbuh cepat seiring kedalaman. Belanjakan pada parameter permanen.",
                     "Lantai otomatis dan pembelian otomatis ketahanan panas bisa tetap menyala setelah {panel_awakening} jika kamu memilihnya di pengaturan.",
                     "Tombol <strong>i</strong> di halaman ini membuka <strong>{panel_awakening_history}</strong>-mu.",
@@ -309,11 +347,23 @@ LANG = {
                 ("ul", [
                     "Capai lantai yang jauh lebih dalam dan {panel_ascension} terbuka; ia punya halaman sendiri di bawah tab prestise.",
                     "<strong>Direset:</strong> parameter {panel_awakening} dan Esensimu - seluruh siklus itu dimulai dari nol; beliung, lantai, dan peningkatan direset persis seperti pada {panel_awakening}.",
-                    "<strong>Dipertahankan:</strong> level {panel_awakening}-mu, berlian, kunci, kemajuan bos dan {panel_abyss}, golem, mantra dan perlengkapan, {panel_character}, pohon skill, pencapaian, level pekerja, dan {currency_pure_essence} yang sudah kamu kumpulkan.",
+                    "<strong>Dipertahankan:</strong> level {panel_awakening}-mu, berlian, kunci, kemajuan bos dan {panel_abyss}, golem, rune, jiwa, buku {panel_library}, penguasaan beliung, mantra dan perlengkapan, {panel_character}, pohon skill, pencapaian, level pekerja, dan {currency_pure_essence} yang sudah kamu kumpulkan.",
                     "Sebagai gantinya kamu mendapat <strong>{currency_pure_essence}</strong>. Ia membeli dua parameter: <strong>{ascension_awakening_parameter}</strong> memperbesar bonus setiap parameter {panel_awakening}, dan <strong>{ascension_essence_reward}</strong> menambah Esensi yang dibayarkan tiap {panel_awakening}.",
                     "Kedua parameter tumbuh di setiap level yang kamu beli.",
                 ]),
                 ("note", ["Kapan naik", "{panel_ascension} mempercepat bukan satu sesi, melainkan seluruh siklus. Ia sepadan begitu parameter Esensi jadi mahal dan {panel_awakening} berikutnya hanya menambah sedikit."]),
+            ],
+        },
+        {
+            "id": "contracts",
+            "title": "Kontrak",
+            "dek": "Sengaja persulit sesi berikutnya demi hadiah yang lebih besar.",
+            "blocks": [
+                ("ul", [
+                    "Tombol kontrak ada di halaman {panel_awakening} dan {panel_ascension}. Untuk masing-masing, kamu bisa memilih hingga {contract_max_selected} dari {contract_count} kontrak.",
+                    "Kontrak membuat sesi lebih sulit - misalnya bijih lebih keras, damage lebih lemah, emas lebih sedikit, lebih panas, atau lantai berwaktu lebih singkat - dan sebagai gantinya menambah Esensi atau {currency_pure_essence} yang kamu dapat di akhir sebesar {contract_reward_first} sampai {contract_reward_last}, tergantung kesulitannya.",
+                    "Pilihanmu berlaku mulai sesi berikutnya, bukan sesi yang sedang berjalan. Kontrak tetap aktif sampai kamu melepasnya.",
+                ]),
             ],
         },
         {
@@ -341,7 +391,7 @@ LANG = {
                     "<strong>{package_starter}</strong> hanya bisa dibeli sekali per akun.",
                     "<strong>Premium</strong> menaikkan damage, emas, dan penghasilan offline-mu selama periode tertentu.",
                     "<strong>Lompat waktu</strong> memajukan game beberapa jam; hasilnya dihitung dari kekuatanmu saat itu.",
-                    "<strong>Peti</strong> terbuka seketika: {chest_enchantment} memberi material mantra, peti perlengkapan dan {chest_mixed} memberi perlengkapan.",
+                    "<strong>Peti</strong> terbuka seketika: {chest_enchantment} memberi material mantra, {chest_mixed} memberi perlengkapan.",
                     "<strong>{golem_egg}</strong> menetaskan golem acak.",
                     "<strong>Paket kunci</strong> dibeli dengan berlian; ada paket untuk kunci dungeon maupun {currency_abyss_key}.",
                     "<strong>Item Infinity</strong> dibeli sekali dan bertahan melewati {panel_awakening} maupun {panel_ascension}.",
@@ -355,7 +405,7 @@ LANG = {
             "dek": "Tempat kamu memantau sesimu, bagaimana kemajuanmu dijaga, dan bagaimana kamu membagikannya.",
             "blocks": [
                 ("ul", [
-                    "<strong>{panel_guide}</strong> (tombol buku) mengumpulkan elemen, bijih langka, bos, jurang, mata uang, beliung, pet, dan golem yang sudah kamu temukan. Yang belum ditemukan tetap berupa siluet hitam.",
+                    "<strong>{panel_guide}</strong> (tombol buku) mengumpulkan elemen, bijih langka, bos, jurang, mata uang, beliung, pet, golem, rune, dan jiwa yang sudah kamu temukan. Yang belum ditemukan tetap berupa siluet hitam. Tab pertamanya menjelaskan cara kerja sistem-sistem dalam game.",
                     "Papan peringkat Steam, layar statistik, dan <strong>{panel_activity_log}</strong> menunjukkan kemajuanmu. Panel <strong>{panel_updates}</strong> menampilkan catatan pembaruan terbaru.",
                     "Tombol <strong>{button_export_card}</strong> di pengaturan menampilkan <strong>{panel_player_card}</strong>-mu beserta statistik utamamu; kamu bisa menyimpannya sebagai gambar PNG dan membagikannya.",
                     "Dengan <strong>{setting_share_discord}</strong> menyala, momen paling langkamu - lantai dalam, drop legendaris, kemenangan bos dan {panel_abyss}, pertarungan Arena - muncul di kanal #live server Discord kami. Hanya nama Steam-mu dan momen itu yang ditampilkan; kamu bisa mematikannya di pengaturan.",

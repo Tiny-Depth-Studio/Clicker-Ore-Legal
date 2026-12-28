@@ -2,9 +2,9 @@ LANG = {
     "code": "ko",
     "locale": {"group": ",", "decimal": ".", "percent": "{0}%"},
     "title": "Clicker Ore Game - 플레이어 가이드",
-    "description": "광산이 돌아가는 방식: 곡괭이, 펫, 골렘, 작업자, 인챈트, 스킬, 캐릭터와 장비, 아레나, 각성, 승화, 보스, 심연, 상점을 짧게 정리했습니다.",
+    "description": "광산이 돌아가는 방식: 곡괭이, 펫, 골렘, 룬, 영혼, 작업자, 인챈트, 스킬, 캐릭터와 장비, 아레나, 각성, 승화, 보스, 심연, 상점을 짧게 정리했습니다.",
     "headline": "광산 전체를,<br>짧게",
-    "subtitle": "어떤 시스템이 무엇을 하고 시간을 어디에 써야 하는지. 숫자도 공식도 없이 꼭 알아야 할 것만 담았습니다.",
+    "subtitle": "어떤 시스템이 무엇을 하고 언제 열리며 시간을 어디에 써야 하는지. 공식 없이 꼭 알아야 할 것만 담았습니다.",
     "footer": "게임은 업데이트로 달라집니다. 이 가이드는 전체 흐름을 보여 줍니다. 실제 결제 상품의 가격은 Steam이 여러분의 통화로 표시합니다.",
     "labels": {
         "contents": "목차",
@@ -44,6 +44,7 @@ LANG = {
         "craft_cost": "제작 (가루 / 조각 / 광석 스톤)",
         "amount": "수량",
         "chance": "확률",
+        "system": "시스템",
     },
     "currencies": {
         "gold": ["<b>광석을 캐서</b> 얻습니다. 작업자, 오프라인 시간, 매시간 무료 골드, 임무, 황금 풍선, 시간 건너뛰기, {panel_lucky_spin}도 골드를 줍니다.", "곡괭이, 강화, 아이템 스킬에 씁니다."],
@@ -54,8 +55,9 @@ LANG = {
         "dungeon_key": ["상점에서 하루 한 개는 무료이며, 그 외에는 다이아몬드, 상점 패키지, {panel_lucky_spin}에서 얻습니다.", "보스전에 입장할 때 씁니다."],
         "abyss_key": ["상점에서 하루 한 개는 무료이며, 그 외에는 다이아몬드와 상점 패키지로 얻습니다.", "{panel_abyss} 도전에 입장할 때 씁니다."],
         "skill_stone": ["{panel_trader}, 상점 패키지, {panel_lucky_spin}에서 얻습니다.", "액티브 스킬을 강화하는 데 씁니다."],
-        "ore_stone": ["캐는 광석마다 떨어지고 업적, 보스, {panel_abyss} 도전, 시간 건너뛰기, {panel_lucky_spin}에서도 나옵니다.", "교환과 그 수수료, 인챈트 제작, 작업자 강화에 씁니다."],
-        "elementium": ["{panel_trader}에서 모은 원소나 {currency_ore_stone}으로 만듭니다. {panel_smith}에게 장비를 팔아도 얻습니다.", "{panel_character}와 {panel_crystal} 능력치, {panel_shop}의 아이템에 씁니다."],
+        "ore_stone": ["캐는 광석마다 떨어지고 업적, 보스, {panel_abyss} 도전, 시간 건너뛰기, {panel_lucky_spin}에서도 나옵니다.", "교환과 그 수수료, 인챈트 제작, {panel_runes}, {rune_scrolls}, 작업자 강화에 씁니다."],
+        "elementium": ["{panel_trader}에서 모은 원소나 {currency_ore_stone}으로 만듭니다. {panel_smith}에게 장비를 팔아도 얻고, 작업자가 캘 수도 있습니다.", "{panel_character}와 {panel_crystal} 능력치, {panel_shop}의 아이템, {panel_library} 상자, {currency_ectoplasm}에 씁니다."],
+        "ectoplasm": ["{panel_trader}에서 {currency_elementium}으로만 만듭니다.", "{panel_souls} 강화에 씁니다."],
     },
     "sections": [
         {
@@ -69,24 +71,29 @@ LANG = {
                         "황금 풍선, {ore_gold_crystal}, 약점은 보이는 대로 클릭하고, 첫 스킬을 쓰기 시작하세요.",
                         "플레이하는 날마다 {panel_welcome_gifts}을 받고 {daily_bonus}를 확인하세요.",
                         "살 여유가 생기면 첫 펫을 구입하세요.",
+                        "{panel_lucky_spin}을 돌리고 {panel_daily_missions}을 끝내세요. 둘 다 일찍 열립니다.",
                     ]],
                     ["중반", [
                         "진행이 느려지면 {panel_awakening}을 하고 정수를 얻으세요.",
-                        "임무, {panel_daily_missions}, {panel_lucky_spin}, {panel_trader}, 스킬 트리, 날씨 이벤트가 이 무렵에 열립니다.",
+                        "임무, {panel_trader}, {panel_runes}, 스킬 트리, 날씨 이벤트가 이 무렵에 열립니다.",
                         "축복이 제시되면 꼭 고르고, 정수를 한 매개변수에 몰지 말고 나눠서 쓰세요.",
                     ]],
                     ["후반", [
                         "{panel_character}, 그 {panel_equipment}, {panel_arena}가 열리고, {panel_inventory}에 원소가 쌓이기 시작합니다.",
                         "열쇠가 있을 때 보스에 도전하고, 이어서 {panel_abyss} 도전을 시작하세요.",
                         "작업자가 합류하고, 인챈트 슬롯이 열리며, {panel_smith}가 장비를 제련해 주기 시작합니다.",
+                        "{panel_library}의 책 상자를 열고 {rune_scrolls}를 쓰기 시작하세요.",
                         "열이 피해를 갉아먹지 않도록 갑옷 강화도 계속하세요.",
                     ]],
                     ["장기전", [
                         "훨씬 더 깊은 층에서 {panel_ascension}가 열리며 {panel_awakening} 순환 전체를 초기화합니다.",
                         "대신 {currency_pure_essence}를 얻고, 이후의 모든 회차가 영구적으로 빨라집니다.",
+                        "{panel_souls}이 광산을 떠다니기 시작합니다. 영혼은 절대 초기화되지 않습니다.",
                         "쓰러뜨린 보스는 보상이 더 큰 끝없는 {nightmare} 단계를 엽니다.",
                     ]],
                 ]),
+                ("p", "각 시스템이 열리려면 지나야 하는 층을 표로 정리했습니다."),
+                ("table", "unlocks"),
                 ("note", ["알아 두면 좋은 점", "숫자는 빠르게 커집니다. 게임은 먼저 축약 표기로, 다음에는 지수 표기로 바꿉니다. 상한이 있는 것이 아니라 표기 방식만 달라집니다."]),
                 ("note", ["짧은 튜토리얼", "새 시스템은 처음 열릴 때 짧은 튜토리얼로 소개됩니다. 화면이 어두워지는 단계에는 건너뛰기 버튼이 있습니다."]),
             ],
@@ -111,7 +118,7 @@ LANG = {
                     "{prestige_click_from_dps}이 올라갈수록 자동 피해의 일부가 클릭에도 더해집니다.",
                     "모든 클릭은 <strong>치명타</strong>가 되어 훨씬 세게 들어갈 수 있습니다. 치명타 확률과 배율은 스킬, {panel_awakening} 매개변수, 칭호, 인챈트로 올라갑니다. 치명타 확률이 가득 차면 넘치는 만큼 치명타 피해가 계속 올라갑니다.",
                     "가끔 광석에 밝게 빛나는 <strong>약점</strong>이 나타납니다. 그곳을 클릭하면 보통 클릭보다 훨씬 세게 들어갑니다.",
-                    "골렘, 축복, {daily_bonus}가 그 위에 각자의 강화를 더합니다. {panel_effect_status} 패널은 활성화된 모든 효과와 그 출처를 보여 줍니다.",
+                    "골렘, {panel_runes}, {panel_library}의 책, 축복, {daily_bonus}가 그 위에 각자의 강화를 더합니다. {panel_effect_status} 패널은 활성화된 모든 효과와 그 출처를 보여 줍니다.",
                 ]),
             ],
         },
@@ -128,7 +135,7 @@ LANG = {
                     "셋 다 레벨에 따라 열리는 고유 스킬이 있습니다. 해당 아이템에만 도움이 되는 것도, 계열 전체에 도움이 되는 것도 있습니다. 스킬을 모두 구매한 카드는 빛납니다.",
                 ]),
                 ("note", ["큰 도약", "특정 레벨에서 아이템의 힘이 크게 뜁니다. 한 아이템을 다음 문턱까지 밀어 올리는 것이 대개 가장 좋은 강화입니다."]),
-                ("warn", ["{panel_awakening} 이후", "{panel_awakening}은 곡괭이를 다시 잠그고 갑옷과 펫 강화, 곡괭이 숙련도를 초기화합니다. 펫 자체는 그대로 남습니다."]),
+                ("warn", ["{panel_awakening} 이후", "{panel_awakening}은 곡괭이를 다시 잠그고 갑옷과 펫 강화를 초기화합니다. 펫 자체와 곡괭이 숙련도는 그대로 남습니다."]),
             ],
         },
         {
@@ -141,6 +148,35 @@ LANG = {
                     "골렘은 직접 피해를 주지 않고, 대신 스킬로 여러분을 강화합니다. 피해, 골드, 치명타, {currency_ore_stone} 등입니다. 스킬이 발동하는 동안 골렘의 발밑에서 그 골렘의 색을 띤 고리가 돕니다.",
                     "골렘은 부순 광석으로 레벨이 오릅니다. 이미 가진 골렘이 한 번 더 부화하면 별이 오르고 스킬이 강해집니다.",
                     "골렘은 절대 초기화되지 않습니다. {panel_awakening}에도, {panel_ascension}에도 마찬가지입니다.",
+                ]),
+            ],
+        },
+        {
+            "id": "runes",
+            "title": "{panel_runes}과 {panel_souls}",
+            "dek": "{panel_awakening}으로도 사라지지 않는 영구적인 힘.",
+            "blocks": [
+                ("ul", [
+                    "<strong>{panel_runes}</strong>은 동굴 벽에 있는 돌 {rune_count}개입니다. 첫 번째는 {rune_first_floor}층, 마지막은 {rune_last_floor}층에서 열립니다. 각각 클릭 피해, 자동 피해, 골드, 내열, 치명타 배율 중 하나를 강화합니다.",
+                    "룬은 펫 옆의 전용 페이지에서 {currency_ore_stone}으로 강화합니다. 특정 레벨에서는 힘이 크게 뛰어오릅니다.",
+                    "<strong>{rune_scrolls}</strong>는 {rune_scroll_floor}층을 지나면 광석에서 떨어지는 {rune_ink}와 {currency_ore_stone}으로 {panel_crafter}에게서 씁니다. 시간이 다 되기 전에 흐릿한 룬을 마우스로 따라 그리며, 정확할수록 두루마리의 무작위 효과가 강해집니다.",
+                    "두루마리는 룬에 장착합니다. 룬마다 깊이 내려갈수록 열리는 두루마리 슬롯이 {rune_scroll_slot_count}개 있습니다.",
+                    "<strong>{panel_souls}</strong>은 광산을 떠다니는 유령 {soul_count}마리로, 첫 번째는 {soul_first_floor}층, 마지막은 {soul_last_floor}층부터 나타납니다. {currency_ore_stone} 수입, 약점 피해, 인챈트 가루 확률, 오프라인 수입을 늘려 주고, 그중 하나는 강화 비용을 낮춰 줍니다.",
+                    "영혼은 {currency_ectoplasm}으로 강화하며, 이것은 {panel_trader}만 {currency_elementium}으로 만듭니다.",
+                ]),
+                ("note", ["먼저 연습하세요", "두루마리 재료는 그리기 시작하기 전에 소모됩니다. 연습 모드는 무료이고 시간제한도 없습니다."]),
+            ],
+        },
+        {
+            "id": "library",
+            "title": "{panel_library}",
+            "dek": "언제나 나를 위해 일하는 책장.",
+            "blocks": [
+                ("ul", [
+                    "{panel_library}은 {library_floor}층에서 열리고 책 {library_book_count}권이 있습니다. 찾은 책마다 피해량, 골드, 작업자 수입, 보스전 시간 증가 같은 영구 보너스를 주며, 따로 장착할 필요가 없습니다.",
+                    "책은 {currency_elementium}으로 사는 상자 {library_chest_count}종류에서 나옵니다. 비싼 상자일수록 더 희귀한 책이 들어 있습니다.",
+                    "같은 책이 또 나오면 별이 최대 {library_max_stars}개까지 오르고 보너스가 강해집니다. 별이 가득 찬 책은 더 이상 나오지 않습니다.",
+                    "책은 {panel_awakening}으로도 {panel_ascension}로도 초기화되지 않습니다.",
                 ]),
             ],
         },
@@ -162,6 +198,7 @@ LANG = {
                     "깊이 내려갈수록 새 작업자가 합류하며 다시 잠기지 않습니다.",
                     "작업자마다 곡괭이를 주세요. 곡괭이가 없으면 아무것도 벌지 못합니다. 넘겨줘도 내 피해량은 줄지 않습니다.",
                     "수입은 진행에 따라 커지고, 한곳에 쌓여 회수할 때까지 기다립니다. 작업자는 {currency_ore_stone}으로 강화합니다.",
+                    "작업자는 골드나 {currency_elementium} 중 하나를 캡니다. 언제든 무료로 바꿀 수 있습니다.",
                 ]),
                 ("warn", ["{panel_awakening} 전에 회수", "작업자는 게임이 켜져 있을 때만 법니다. {panel_awakening}은 레벨은 남기지만 회수하지 않은 수입은 지웁니다."]),
             ],
@@ -202,7 +239,7 @@ LANG = {
             "title": "날씨",
             "dek": "광산에도 나름의 기분이 있습니다.",
             "blocks": [
-                ("p", "깊이 내려갈수록 메인 광산에서 날씨 이벤트가 열립니다. 각 이벤트는 한동안 이어지며 고유한 부가 효과를 가져오고, 일부는 층의 온도도 바꿉니다. 이벤트는 겹치지 않으며, 두 이벤트 사이에는 항상 조용한 시간이 있습니다."),
+                ("p", "깊이 내려갈수록 메인 광산에서 날씨 이벤트가 열립니다. 각 이벤트는 한동안 이어지며 고유한 부가 효과를 가져오고, 일부는 층의 온도도 바꿉니다. 이벤트는 겹치지 않으며, 두 이벤트 사이에는 항상 조용한 시간이 있습니다. {weather_dust_storm}은 {weather_dust_storm_floor}층, {weather_heat_wave}은 {weather_heat_wave_floor}층, {weather_thunderstorm}는 {weather_thunderstorm_floor}층, {weather_blizzard}는 {weather_blizzard_floor}층부터 나타납니다."),
             ],
         },
         {
@@ -240,10 +277,11 @@ LANG = {
                 ("ul", [
                     "다른 플레이어의 {panel_crystal}을 공격해 아레나 점수를 얻거나 잃습니다. 다른 플레이어가 나를 공격한 경기도 반영됩니다.",
                     "상대는 고정된 목록으로 주어집니다. 목록은 하루 몇 번까지 무료로, 그 뒤에는 다이아몬드로 갱신할 수 있습니다.",
+                    "플레이어는 {league_bronze}부터 {league_diamond}까지 {arena_league_count}개 리그로 나뉘고, 각 리그는 다시 디비전으로 나뉩니다. 시즌이 시작될 때 가장 높았던 전투력으로 자리가 정해집니다. 시즌 중에 강해지면 올라갈 수는 있어도 내려가지는 않으며, 새 디비전에서는 점수가 처음부터 시작됩니다.",
                     "매일 무료 공격이 몇 번 주어집니다. 다 쓰면 다이아몬드로 계속 공격할 수 있습니다.",
                     "대개 더 강한 쪽이 이깁니다. 운은 아주 조금만 작용합니다.",
                     "전투가 끝날 때마다 결과 화면에 피해, 타격 수, 치명타, 회피와 양쪽의 새 점수가 표시됩니다. <strong>{panel_match_history}</strong>에는 최근 경기가 남습니다.",
-                    "시즌은 한 달 동안 이어집니다. 시즌이 끝나면 점수가 초기화되고, 상위 플레이어는 다이아몬드를 받으며, 상위 세 명은 영구 메달을, 우승자는 시즌 챔피언 칭호를 받습니다.",
+                    "시즌은 한 달 동안 이어집니다. 시즌이 끝나면 점수가 초기화되고, 각 디비전의 상위 플레이어가 다이아몬드를 받습니다. 가장 높은 디비전에서는 상위 세 명이 영구 메달을, 우승자가 시즌 챔피언 칭호를 받습니다. 순위에 오르려면 시즌 중 한 번 이상 공격해야 합니다.",
                 ]),
             ],
         },
@@ -263,7 +301,7 @@ LANG = {
             "title": "{panel_trader}",
             "dek": "남는 자원이 쓸모 있는 것으로 바뀌는 곳.",
             "blocks": [
-                ("p", "{currency_ore_stone}을 정수, {currency_skill_stone}, {currency_elementium}으로 바꾸고, 모은 원소를 {currency_elementium}으로 바꾸고, 인챈트 재료와 {enhancement_stone}을 한 단계 위로 교환하고, 필요 없는 인챈트를 분해할 수 있습니다. 교환 수수료는 {currency_ore_stone}으로 냅니다. {currency_skill_stone} 교환은 상점에서 아무것도 사지 않고 스킬을 강화하는 길입니다."),
+                ("p", "{currency_ore_stone}을 정수, {currency_skill_stone}, {currency_elementium}으로 바꾸고, 모은 원소를 {currency_elementium}으로 바꾸고, {currency_elementium}으로 {currency_ectoplasm}을 만들고, 인챈트 재료와 {enhancement_stone}을 한 단계 위로 교환하고, 필요 없는 인챈트를 분해할 수 있습니다. 교환 수수료는 {currency_ore_stone}으로 냅니다. {currency_skill_stone} 교환은 상점에서 아무것도 사지 않고 스킬을 강화하는 길입니다."),
             ],
         },
         {
@@ -291,8 +329,8 @@ LANG = {
             "blocks": [
                 ("ul", [
                     "일정 깊이를 넘으면 {panel_awakening}을 할 수 있습니다. 모든 회차는 다시 첫 층에서 시작합니다.",
-                    "<strong>초기화되는 것:</strong> 골드, {currency_taskium}, 층 진행, 곡괭이 해금과 강화와 숙련도, 갑옷과 펫 강화, 아이템 스킬, 칭호, 임무 진행, 스킬 재사용 대기시간, 축복, 작업자 곡괭이 배치, 회수하지 않은 작업자 수입.",
-                    "<strong>유지되는 것:</strong> 다이아몬드, 열쇠, 정수, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, {panel_awakening}과 {panel_ascension} 매개변수, 스킬 트리, 골렘, 보스와 {panel_abyss} 진행, 해금된 패널, 일일 보상, 작업자 레벨, {panel_character}와 그 장비, {panel_arena} 점수, 그리고 {panel_inventory}의 모든 것.",
+                    "<strong>초기화되는 것:</strong> 골드, {currency_taskium}, 층 진행, 곡괭이 해금과 강화, 갑옷과 펫 강화, 아이템 스킬, 칭호, 임무 진행, 스킬 재사용 대기시간, 축복, 작업자 곡괭이 배치, 회수하지 않은 작업자 수입.",
+                    "<strong>유지되는 것:</strong> 다이아몬드, 열쇠, 정수, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, {panel_awakening}과 {panel_ascension} 매개변수, 곡괭이 숙련도, 스킬 트리, 골렘, {panel_runes}, {panel_souls}, {currency_ectoplasm}, {panel_library}의 책, 선택한 계약, 보스와 {panel_abyss} 진행, 해금된 패널, 일일 보상, 작업자 레벨, {panel_character}와 그 장비, {panel_arena} 점수, 그리고 {panel_inventory}의 모든 것.",
                     "얻는 정수는 도달한 가장 깊은 층에 따라 정해지며 깊이에 따라 빠르게 커집니다. 영구 매개변수에 쓰세요.",
                     "설정에서 선택하면 자동 층 이동과 열 저항 자동 구매를 {panel_awakening} 이후에도 켜 둘 수 있습니다.",
                     "페이지의 <strong>i</strong> 버튼을 누르면 <strong>{panel_awakening_history}</strong>이 열립니다.",
@@ -309,11 +347,23 @@ LANG = {
                 ("ul", [
                     "훨씬 더 깊은 층에 도달하면 {panel_ascension}가 열리고, 프레스티지 탭 안에 전용 페이지가 생깁니다.",
                     "<strong>초기화되는 것:</strong> {panel_awakening} 매개변수와 정수 — 그 순환이 처음부터 다시 시작됩니다. 곡괭이, 층, 강화도 {panel_awakening}과 똑같이 초기화됩니다.",
-                    "<strong>유지되는 것:</strong> {panel_awakening} 레벨, 다이아몬드, 열쇠, 보스와 {panel_abyss} 진행, 골렘, 인챈트와 장비, {panel_character}, 스킬 트리, 업적, 작업자 레벨, 모아 둔 {currency_pure_essence}.",
+                    "<strong>유지되는 것:</strong> {panel_awakening} 레벨, 다이아몬드, 열쇠, 보스와 {panel_abyss} 진행, 골렘, {panel_runes}, {panel_souls}, {panel_library}의 책, 곡괭이 숙련도, 인챈트와 장비, {panel_character}, 스킬 트리, 업적, 작업자 레벨, 모아 둔 {currency_pure_essence}.",
                     "대신 <strong>{currency_pure_essence}</strong>를 얻습니다. 매개변수는 두 가지입니다. <strong>{ascension_awakening_parameter}</strong>는 모든 {panel_awakening} 매개변수의 보너스를 키우고, <strong>{ascension_essence_reward}</strong>은 {panel_awakening}마다 받는 정수를 늘립니다.",
                     "두 매개변수 모두 레벨을 살 때마다 커집니다.",
                 ]),
                 ("note", ["언제 승화할까", "{panel_ascension}는 한 회차가 아니라 순환 전체를 빠르게 합니다. 정수 매개변수가 비싸지고 한 번 더 {panel_awakening}을 해도 별로 늘지 않을 때가 적기입니다."]),
+            ],
+        },
+        {
+            "id": "contracts",
+            "title": "계약",
+            "dek": "더 큰 보상을 위해 다음 회차를 일부러 어렵게 만드세요.",
+            "blocks": [
+                ("ul", [
+                    "계약 버튼은 {panel_awakening}과 {panel_ascension} 페이지에 있습니다. 각각 계약 {contract_count}개 중 최대 {contract_max_selected}개까지 고를 수 있습니다.",
+                    "계약은 회차를 어렵게 만듭니다. 예를 들어 광석이 단단해지거나, 피해량이나 골드가 줄거나, 더 뜨거워지거나, 제한 시간이 있는 층이 짧아집니다. 대신 마지막에 얻는 정수나 {currency_pure_essence}가 난이도에 따라 {contract_reward_first}에서 {contract_reward_last}까지 늘어납니다.",
+                    "선택은 지금 회차가 아니라 다음 회차부터 적용됩니다. 계약은 직접 해제할 때까지 유지됩니다.",
+                ]),
             ],
         },
         {
@@ -341,7 +391,7 @@ LANG = {
                     "<strong>{package_starter}</strong>는 계정당 한 번만 살 수 있습니다.",
                     "<strong>프리미엄</strong>은 정해진 기간 동안 피해, 골드, 오프라인 수익을 올려 줍니다.",
                     "<strong>시간 건너뛰기</strong>는 게임을 몇 시간 앞으로 돌립니다. 보상은 지금의 전투력으로 계산됩니다.",
-                    "<strong>상자</strong>는 바로 열립니다. {chest_enchantment}는 인챈트 재료를, 장비 상자와 {chest_mixed}는 장비를 줍니다.",
+                    "<strong>상자</strong>는 바로 열립니다. {chest_enchantment}는 인챈트 재료를, {chest_mixed}는 장비를 줍니다.",
                     "<strong>{golem_egg}</strong>에서는 무작위 골렘이 부화합니다.",
                     "<strong>열쇠 묶음</strong>은 다이아몬드로 삽니다. 던전 열쇠용과 {currency_abyss_key}용 묶음이 모두 있습니다.",
                     "<strong>Infinity 아이템</strong>은 한 번 사면 {panel_awakening}에도 {panel_ascension}에도 사라지지 않습니다.",
@@ -355,7 +405,7 @@ LANG = {
             "dek": "회차를 확인하는 곳, 진행이 지켜지는 방식, 그리고 그것을 공유하는 방법.",
             "blocks": [
                 ("ul", [
-                    "<strong>{panel_guide}</strong>(책 버튼)에는 발견한 원소, 희귀 광석, 보스, 심연, 재화, 곡괭이, 펫, 골렘이 모입니다. 아직 발견하지 못한 것은 검은 실루엣으로 남습니다.",
+                    "<strong>{panel_guide}</strong>(책 버튼)에는 발견한 원소, 희귀 광석, 보스, 심연, 재화, 곡괭이, 펫, 골렘, 룬, 영혼이 모입니다. 아직 발견하지 못한 것은 검은 실루엣으로 남습니다. 첫 번째 탭은 게임의 시스템이 어떻게 돌아가는지 설명합니다.",
                     "Steam 순위표, 통계 화면, <strong>{panel_activity_log}</strong>에서 진행 상황을 볼 수 있습니다. <strong>{panel_updates}</strong> 패널은 최신 업데이트 소식을 보여 줍니다.",
                     "설정의 <strong>{button_export_card}</strong> 버튼을 누르면 주요 능력치가 담긴 <strong>{panel_player_card}</strong>가 표시됩니다. PNG 이미지로 저장해 공유할 수 있습니다.",
                     "<strong>{setting_share_discord}</strong>를 켜 두면 가장 희귀한 순간(깊은 층, 전설 아이템 획득, 보스와 {panel_abyss} 승리, 아레나 전투)이 저희 Discord 서버의 #live 채널에 올라갑니다. Steam 이름과 그 순간만 표시되며, 설정에서 끌 수 있습니다.",

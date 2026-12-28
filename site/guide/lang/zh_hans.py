@@ -2,9 +2,9 @@ LANG = {
     "code": "zh_hans",
     "locale": {"group": ",", "decimal": ".", "percent": "{0}%"},
     "title": "Clicker Ore Game - 玩家指南",
-    "description": "矿井是怎么运作的：十字镐、宠物、魔像、工人、附魔、技能、角色与装备、竞技场、觉醒、升华、首领、深渊和商店，简明扼要。",
+    "description": "矿井是怎么运作的：十字镐、宠物、魔像、符文、灵魂、工人、附魔、技能、角色与装备、竞技场、觉醒、升华、首领、深渊和商店，简明扼要。",
     "headline": "整座矿井，<br>一文讲完",
-    "subtitle": "每个系统有什么用，时间该花在哪里。没有数字和公式，只讲你需要知道的。",
+    "subtitle": "每个系统有什么用、什么时候开放，时间该花在哪里。没有公式，只讲你需要知道的。",
     "footer": "游戏会随更新变化；本指南提供整体概览。以真实货币出售的商品，价格由 Steam 以你所在地区的货币显示。",
     "labels": {
         "contents": "目录",
@@ -44,6 +44,7 @@ LANG = {
         "craft_cost": "制作（粉尘 / 碎片 / 矿石结晶）",
         "amount": "数量",
         "chance": "几率",
+        "system": "系统",
     },
     "currencies": {
         "gold": ["靠<b>敲碎矿石</b>获得；工人、离线时间、每小时免费金币、任务、黄金气球、时间跳跃和{panel_lucky_spin}也会带来金币。", "用于十字镐、升级和物品技能。"],
@@ -54,8 +55,9 @@ LANG = {
         "dungeon_key": ["商店每天一把免费，此外来自钻石、商店礼包和{panel_lucky_spin}。", "用于进入首领战。"],
         "abyss_key": ["商店每天一把免费，此外来自钻石和商店礼包。", "用于进入{panel_abyss}挑战。"],
         "skill_stone": ["来自{panel_trader}、商店礼包和{panel_lucky_spin}。", "用于强化主动技能。"],
-        "ore_stone": ["每块敲碎的矿石都会掉落，成就、首领、{panel_abyss}挑战、时间跳跃和{panel_lucky_spin}也会给。", "用于兑换及其手续费、制作附魔和升级工人。"],
-        "elementium": ["在{panel_trader}处用收集到的元素或{currency_ore_stone}制成；在{panel_smith}处出售装备也能获得。", "用于{panel_character}和{panel_crystal}的属性，以及{panel_shop}里的物品。"],
+        "ore_stone": ["每块敲碎的矿石都会掉落，成就、首领、{panel_abyss}挑战、时间跳跃和{panel_lucky_spin}也会给。", "用于兑换及其手续费、制作附魔、{panel_runes}、{rune_scrolls}和升级工人。"],
+        "elementium": ["在{panel_trader}处用收集到的元素或{currency_ore_stone}制成；在{panel_smith}处出售装备也能获得，工人也可以开采。", "用于{panel_character}和{panel_crystal}的属性、{panel_shop}里的物品、{panel_library}的宝箱和{currency_ectoplasm}。"],
+        "ectoplasm": ["只能在{panel_trader}处用{currency_elementium}制成。", "用于强化{panel_souls}。"],
     },
     "sections": [
         {
@@ -69,24 +71,29 @@ LANG = {
                         "看到黄金气球、{ore_gold_crystal}和弱点就点，并开始使用最初的技能。",
                         "每个游戏日都领取{panel_welcome_gifts}，并看看{daily_bonus}。",
                         "买得起时就买下第一只宠物。",
+                        "转一转{panel_lucky_spin}，完成{panel_daily_missions}；两者都很早开放。",
                     ]],
                     ["中期", [
                         "进度变慢时做一次{panel_awakening}，换取精华。",
-                        "任务、{panel_daily_missions}、{panel_lucky_spin}、{panel_trader}、技能树和天气事件都在这个阶段开放。",
+                        "任务、{panel_trader}、{panel_runes}、技能树和天气事件都在这个阶段开放。",
                         "每次有祝福可选时都选一个，并把精华分散投入，别全堆在一个参数上。",
                     ]],
                     ["后期", [
                         "{panel_character}、它的{panel_equipment}和{panel_arena}陆续开放；元素开始在{panel_inventory}里堆积。",
                         "有钥匙时就去打首领，之后开始{panel_abyss}挑战。",
                         "工人加入，附魔槽开放，{panel_smith}也开始为你强化装备。",
+                        "打开{panel_library}的书籍宝箱，开始书写{rune_scrolls}。",
                         "继续升级护甲，别让高温吃掉你的伤害。",
                     ]],
                     ["长期", [
                         "在更深的地方会解锁{panel_ascension}，它会重置整个{panel_awakening}循环。",
                         "作为交换你会获得{currency_pure_essence}，让之后每一轮都永久变快。",
+                        "{panel_souls}开始在矿井里飘荡；它们永远不会重置。",
                         "被击败的首领会开放无尽的{nightmare}层级，奖励更丰厚。",
                     ]],
                 ]),
+                ("p", "下表列出每个系统开放前需要越过的楼层。"),
+                ("table", "unlocks"),
                 ("note", ["值得一提", "数字增长很快；游戏会先切换到简写，再切换到科学记数法。并没有上限，变的只是写法。"]),
                 ("note", ["简短教程", "每个新系统第一次开放时，都会有一段简短的教程来介绍。会让屏幕变暗的步骤带有跳过按钮。"]),
             ],
@@ -111,7 +118,7 @@ LANG = {
                     "{prestige_click_from_dps}越高，自动伤害中就有越大一部分也会加到每次点击上。",
                     "每次点击都可能<strong>暴击</strong>，打出高得多的伤害。暴击率和暴击倍率会随技能、{panel_awakening}参数、称号和附魔提升。暴击率满了之后，多出的部分会继续提高你的暴击伤害。",
                     "矿石上时不时会出现一个发亮的<strong>弱点</strong>；点它造成的伤害比普通点击高得多。",
-                    "魔像、祝福和{daily_bonus}还会在此之上叠加各自的增益。{panel_effect_status}面板会列出每个生效中的效果及其来源。",
+                    "魔像、{panel_runes}、{panel_library}的书籍、祝福和{daily_bonus}还会在此之上叠加各自的增益。{panel_effect_status}面板会列出每个生效中的效果及其来源。",
                 ]),
             ],
         },
@@ -128,7 +135,7 @@ LANG = {
                     "三者都有随等级开放的专属技能；有的只帮该物品，有的惠及整个系列。技能全部买齐的卡片会发光。",
                 ]),
                 ("note", ["大跨步", "在特定等级上，物品的威力会出现一次大跳跃。把一件物品推到下一个门槛，通常是最划算的升级。"]),
-                ("warn", ["{panel_awakening}之后", "{panel_awakening}会重新锁住十字镐，并重置护甲和宠物的升级以及十字镐熟练度。宠物本身仍然属于你。"]),
+                ("warn", ["{panel_awakening}之后", "{panel_awakening}会重新锁住十字镐，并重置护甲和宠物的升级。宠物本身和十字镐熟练度都会保留。"]),
             ],
         },
         {
@@ -141,6 +148,35 @@ LANG = {
                     "魔像自己不造成伤害，而是用技能强化你——伤害、金币、暴击、{currency_ore_stone}等等。技能生效期间，魔像脚下会转动一个它自己颜色的光环。",
                     "魔像会随你敲碎的矿石升级。再孵化出一个已拥有的魔像，会提升它的星级并强化它的技能。",
                     "魔像永远不会被重置——{panel_awakening}不会，{panel_ascension}也不会。",
+                ]),
+            ],
+        },
+        {
+            "id": "runes",
+            "title": "{panel_runes}与{panel_souls}",
+            "dek": "任何{panel_awakening}都带不走的永久力量。",
+            "blocks": [
+                ("ul", [
+                    "<strong>{panel_runes}</strong>是洞壁上的{rune_count}块石头。第一块在第{rune_first_floor}层开放，最后一块在第{rune_last_floor}层。每块只强化一项：点击伤害、自动伤害、金币、耐热或暴击倍率。",
+                    "符文在宠物旁边的专属页面用{currency_ore_stone}升级。到达特定等级时，威力会大幅跃升。",
+                    "<strong>{rune_scrolls}</strong>在{panel_crafter}处书写，需要{rune_ink}和{currency_ore_stone}；越过第{rune_scroll_floor}层后，矿石会掉落{rune_ink}。你要在时间结束前用鼠标描摹褪色的符文，描得越准，卷轴的随机效果就越强。",
+                    "卷轴装备在符文上。每个符文有{rune_scroll_slot_count}个卷轴槽，随着你越挖越深依次开放。",
+                    "<strong>{panel_souls}</strong>是在矿井里飘荡的{soul_count}个幽灵，第一个从第{soul_first_floor}层出现，最后一个从第{soul_last_floor}层出现。它们提高{currency_ore_stone}收入、弱点伤害、附魔粉尘几率和离线收益，其中一个还能降低升级花费。",
+                    "灵魂用{currency_ectoplasm}强化，只有{panel_trader}能用{currency_elementium}制作它。",
+                ]),
+                ("note", ["先练习", "卷轴的材料在你开始描摹之前就已消耗。练习模式免费，也没有时间限制。"]),
+            ],
+        },
+        {
+            "id": "library",
+            "title": "{panel_library}",
+            "dek": "一架始终为你效力的书。",
+            "blocks": [
+                ("ul", [
+                    "{panel_library}在第{library_floor}层开放，共有{library_book_count}本书。找到的每本书都会给出永久加成，例如伤害、金币、工人收益或更长的首领战时间；不需要装备任何东西。",
+                    "书籍来自{library_chest_count}种用{currency_elementium}购买的宝箱。越贵的宝箱，书越稀有。",
+                    "重复的书会提升星级，最高{library_max_stars}星，加成也随之增强。满星的书不会再掉落。",
+                    "书籍永远不会重置，无论是{panel_awakening}还是{panel_ascension}。",
                 ]),
             ],
         },
@@ -162,6 +198,7 @@ LANG = {
                     "越往深处会有新工人加入，而且不会再被锁住。",
                     "给每个工人一把十字镐；没有十字镐的工人什么也赚不到。把十字镐交出去不会降低你自己的伤害。",
                     "收益随你的进度增长，积在池子里，等你去领取。工人用{currency_ore_stone}升级。",
+                    "工人要么挖金币，要么挖{currency_elementium}；你随时可以免费切换。",
                 ]),
                 ("warn", ["{panel_awakening}之前记得领取", "工人只在游戏开着时赚取收益。{panel_awakening}会保留他们的等级，但会清空未领取的收益。"]),
             ],
@@ -202,7 +239,7 @@ LANG = {
             "title": "天气",
             "dek": "矿井也有自己的脾气。",
             "blocks": [
-                ("p", "随着你越挖越深，主矿场里会解锁天气事件。每个事件都会持续一段时间，并带来各自的附加效果；有些还会改变楼层温度。事件之间不会重叠，两个事件之间总会有一段平静期。"),
+                ("p", "随着你越挖越深，主矿场里会解锁天气事件。每个事件都会持续一段时间，并带来各自的附加效果；有些还会改变楼层温度。事件之间不会重叠，两个事件之间总会有一段平静期。{weather_dust_storm}从第{weather_dust_storm_floor}层开始出现，{weather_heat_wave}从第{weather_heat_wave_floor}层，{weather_thunderstorm}从第{weather_thunderstorm_floor}层，{weather_blizzard}从第{weather_blizzard_floor}层。"),
             ],
         },
         {
@@ -240,10 +277,11 @@ LANG = {
                 ("ul", [
                     "你进攻其他玩家的{panel_crystal}，赢得或失去竞技场积分。别人进攻你的对战同样计入。",
                     "你会得到一份固定的对手名单；每天可以免费刷新几次，之后用钻石刷新。",
+                    "玩家分布在从{league_bronze}到{league_diamond}的{arena_league_count}个联赛中，每个联赛又分为若干段位。赛季开始时，由你的最高战力决定所在位置。赛季中变强可以晋升，但绝不会下降；到了新段位，积分会重新开始。",
                     "每天有几次免费进攻机会。用完之后，可以用钻石继续进攻。",
                     "通常是更强的一方获胜；运气只占很小的一部分。",
                     "每场战斗后，结果界面会显示伤害、攻击次数、暴击和闪避，以及双方的新积分。<strong>{panel_match_history}</strong>会保存你最近的对战。",
-                    "每个赛季持续一个月。赛季结束时积分重置，排名靠前的玩家获得钻石，前三名获得永久奖章，第一名还会获得赛季冠军称号。",
+                    "每个赛季持续一个月。赛季结束时积分重置，每个段位排名靠前的玩家获得钻石；在最高段位，前三名获得永久奖章，第一名还会获得赛季冠军称号。每个赛季至少要进攻一次才会进入排名。",
                 ]),
             ],
         },
@@ -263,7 +301,7 @@ LANG = {
             "title": "{panel_trader}",
             "dek": "把多余资源换成有用东西的地方。",
             "blocks": [
-                ("p", "你可以把{currency_ore_stone}换成精华、{currency_skill_stone}或{currency_elementium}，把收集到的元素变成{currency_elementium}，把附魔材料和{enhancement_stone}向上兑换一档，也能分解不想要的附魔。兑换手续费用{currency_ore_stone}支付。换{currency_skill_stone}是不在商店买任何东西也能强化技能的途径。"),
+                ("p", "你可以把{currency_ore_stone}换成精华、{currency_skill_stone}或{currency_elementium}，把收集到的元素变成{currency_elementium}，用{currency_elementium}制作{currency_ectoplasm}，把附魔材料和{enhancement_stone}向上兑换一档，也能分解不想要的附魔。兑换手续费用{currency_ore_stone}支付。换{currency_skill_stone}是不在商店买任何东西也能强化技能的途径。"),
             ],
         },
         {
@@ -291,8 +329,8 @@ LANG = {
             "blocks": [
                 ("ul", [
                     "越过一定深度后就可以进行{panel_awakening}。每一轮都会重新从第一层开始。",
-                    "<strong>会重置：</strong>金币、{currency_taskium}、楼层进度、十字镐的解锁、升级与熟练度、护甲和宠物升级、物品技能、称号、任务进度、技能冷却、祝福、工人的十字镐分配，以及未领取的工人收益。",
-                    "<strong>会保留：</strong>钻石、钥匙、精华、{currency_pure_essence}、{currency_skill_stone}、{currency_ore_stone}、{currency_elementium}、{panel_awakening}与{panel_ascension}参数、技能树、魔像、首领和{panel_abyss}进度、已解锁的面板、每日奖励、工人等级、{panel_character}及其装备、你的{panel_arena}积分，以及{panel_inventory}里的所有东西。",
+                    "<strong>会重置：</strong>金币、{currency_taskium}、楼层进度、十字镐的解锁与升级、护甲和宠物升级、物品技能、称号、任务进度、技能冷却、祝福、工人的十字镐分配，以及未领取的工人收益。",
+                    "<strong>会保留：</strong>钻石、钥匙、精华、{currency_pure_essence}、{currency_skill_stone}、{currency_ore_stone}、{currency_elementium}、{panel_awakening}与{panel_ascension}参数、十字镐熟练度、技能树、魔像、{panel_runes}、{panel_souls}、{currency_ectoplasm}、{panel_library}的书籍、已选的契约、首领和{panel_abyss}进度、已解锁的面板、每日奖励、工人等级、{panel_character}及其装备、你的{panel_arena}积分，以及{panel_inventory}里的所有东西。",
                     "获得的精华取决于你到达过的最深楼层，并随深度迅速增长。把它花在永久参数上。",
                     "如果在设置中选择保留，自动楼层和自动购买耐热在{panel_awakening}之后也可以保持开启。",
                     "页面上的<strong>i</strong>按钮会打开你的<strong>{panel_awakening_history}</strong>。",
@@ -309,11 +347,23 @@ LANG = {
                 ("ul", [
                     "到达深得多的楼层后会解锁{panel_ascension}；它在声望标签页下有自己的页面。",
                     "<strong>会重置：</strong>你的{panel_awakening}参数和精华——那个循环从零开始；十字镐、楼层和升级也和{panel_awakening}一样重置。",
-                    "<strong>会保留：</strong>你的{panel_awakening}等级、钻石、钥匙、首领和{panel_abyss}进度、魔像、附魔与装备、{panel_character}、技能树、成就、工人等级，以及攒下的{currency_pure_essence}。",
+                    "<strong>会保留：</strong>你的{panel_awakening}等级、钻石、钥匙、首领和{panel_abyss}进度、魔像、{panel_runes}、{panel_souls}、{panel_library}的书籍、十字镐熟练度、附魔与装备、{panel_character}、技能树、成就、工人等级，以及攒下的{currency_pure_essence}。",
                     "作为交换你会获得<strong>{currency_pure_essence}</strong>。它可以投入两项参数：<strong>{ascension_awakening_parameter}</strong>放大每一项{panel_awakening}参数的加成，<strong>{ascension_essence_reward}</strong>提高每次{panel_awakening}给出的精华。",
                     "两项参数都会随你购买的每一级而增长。",
                 ]),
                 ("note", ["什么时候升华", "{panel_ascension}加速的不是单独一轮，而是整个循环。当精华参数变贵、再做一次{panel_awakening}也提升不大时，就值得了。"]),
+            ],
+        },
+        {
+            "id": "contracts",
+            "title": "契约",
+            "dek": "故意让下一轮更难，换取更丰厚的奖励。",
+            "blocks": [
+                ("ul", [
+                    "契约按钮在{panel_awakening}和{panel_ascension}页面上。两边各自最多可以从{contract_count}份契约中选择{contract_max_selected}份。",
+                    "契约会让这一轮更难，例如矿石更硬、伤害更低、金币更少、温度更高或限时楼层更短；作为回报，最后获得的精华或{currency_pure_essence}会按难度提高{contract_reward_first}到{contract_reward_last}。",
+                    "你的选择从下一轮开始生效，而不是当前这一轮。契约会一直有效，直到你取消为止。",
+                ]),
             ],
         },
         {
@@ -341,7 +391,7 @@ LANG = {
                     "<strong>{package_starter}</strong>每个账号只能购买一次。",
                     "<strong>会员</strong>在规定期限内提升你的伤害、金币和离线收益。",
                     "<strong>时间跳跃</strong>把游戏快进几个小时；结算按你当前的实力计算。",
-                    "<strong>宝箱</strong>立即开启：{chest_enchantment}给出附魔材料，装备宝箱和{chest_mixed}给出装备。",
+                    "<strong>宝箱</strong>立即开启：{chest_enchantment}给出附魔材料，{chest_mixed}给出装备。",
                     "<strong>{golem_egg}</strong>会孵化出一个随机魔像。",
                     "<strong>钥匙礼包</strong>用钻石购买；地下城钥匙和{currency_abyss_key}都有对应礼包。",
                     "<strong>Infinity 物品</strong>只需买一次，{panel_awakening}和{panel_ascension}都不会让它消失。",
@@ -355,7 +405,7 @@ LANG = {
             "dek": "在哪里查看这一轮、进度如何被保住，以及如何分享它。",
             "blocks": [
                 ("ul", [
-                    "<strong>{panel_guide}</strong>（书本按钮）收录你找到过的元素、稀有矿石、首领、深渊、货币、十字镐、宠物和魔像。尚未发现的会保持黑色剪影。",
+                    "<strong>{panel_guide}</strong>（书本按钮）收录你找到过的元素、稀有矿石、首领、深渊、货币、十字镐、宠物、魔像、符文和灵魂。尚未发现的会保持黑色剪影。第一个标签页讲解游戏各系统的运作方式。",
                     "Steam 排行榜、统计界面和<strong>{panel_activity_log}</strong>都会显示你的进度。<strong>{panel_updates}</strong>面板会显示最新的更新说明。",
                     "设置中的<strong>{button_export_card}</strong>按钮会显示带有你主要数据的<strong>{panel_player_card}</strong>；你可以把它保存为 PNG 图片并分享。",
                     "开启<strong>{setting_share_discord}</strong>后，你最稀有的时刻——深层楼层、传说掉落、首领与{panel_abyss}胜利、竞技场战斗——会出现在我们 Discord 服务器的 #live 频道里。只会显示你的 Steam 名称和那个时刻；你可以在设置中关闭它。",

@@ -2,9 +2,9 @@ LANG = {
     "code": "ja",
     "locale": {"group": ",", "decimal": ".", "percent": "{0}%"},
     "title": "Clicker Ore Game - プレイヤーガイド",
-    "description": "鉱山の仕組み：ツルハシ、ペット、ゴーレム、作業員、エンチャント、スキル、キャラクターと装備、アリーナ、覚醒、昇華、ボス、深淵、ショップを手短に。",
+    "description": "鉱山の仕組み：ツルハシ、ペット、ゴーレム、ルーン、ソウル、作業員、エンチャント、スキル、キャラクターと装備、アリーナ、覚醒、昇華、ボス、深淵、ショップを手短に。",
     "headline": "鉱山のすべてを、<br>手短に",
-    "subtitle": "どのシステムが何のためにあり、時間をどこに使うべきか。数字も計算式もなし、必要なことだけ。",
+    "subtitle": "どのシステムが何のためにあり、いつ開き、時間をどこに使うべきか。計算式はなし、必要なことだけ。",
     "footer": "ゲームはアップデートで変わります。このガイドは全体像を示すものです。実際のお金で売られる商品の価格は、Steamがあなたの通貨で表示します。",
     "labels": {
         "contents": "目次",
@@ -44,6 +44,7 @@ LANG = {
         "craft_cost": "作成（ダスト / 欠片 / 鉱石ストーン）",
         "amount": "数量",
         "chance": "確率",
+        "system": "システム",
     },
     "currencies": {
         "gold": ["<b>鉱石を砕いて</b>手に入ります。作業員、オフライン時間、毎時の無料ゴールド、タスク、黄金の風船、タイムスキップ、{panel_lucky_spin}からもゴールドが入ります。", "ツルハシ、強化、アイテムスキルに使います。"],
@@ -54,8 +55,9 @@ LANG = {
         "dungeon_key": ["ショップで一日一個は無料。ほかにダイヤ、ショップのパック、{panel_lucky_spin}から。", "ボス戦に入るために使います。"],
         "abyss_key": ["ショップで一日一個は無料。ほかにダイヤとショップのパックから。", "{panel_abyss}に挑むために使います。"],
         "skill_stone": ["{panel_trader}、ショップのパック、{panel_lucky_spin}から手に入ります。", "アクティブスキルの強化に使います。"],
-        "ore_stone": ["砕いた鉱石すべてから、さらに実績、ボス、{panel_abyss}の挑戦、タイムスキップ、{panel_lucky_spin}から手に入ります。", "交換とその手数料、エンチャント作成、作業員の強化に使います。"],
-        "elementium": ["{panel_trader}で、集めた元素か{currency_ore_stone}から作ります。{panel_smith}で装備を売っても手に入ります。", "{panel_character}と{panel_crystal}のステータス、{panel_shop}のアイテムに使います。"],
+        "ore_stone": ["砕いた鉱石すべてから、さらに実績、ボス、{panel_abyss}の挑戦、タイムスキップ、{panel_lucky_spin}から手に入ります。", "交換とその手数料、エンチャント作成、{panel_runes}、{rune_scrolls}、作業員の強化に使います。"],
+        "elementium": ["{panel_trader}で、集めた元素か{currency_ore_stone}から作ります。{panel_smith}で装備を売っても手に入り、作業員に掘らせることもできます。", "{panel_character}と{panel_crystal}のステータス、{panel_shop}のアイテム、{panel_library}の宝箱、{currency_ectoplasm}に使います。"],
+        "ectoplasm": ["{panel_trader}で{currency_elementium}からのみ作れます。", "{panel_souls}の強化に使います。"],
     },
     "sections": [
         {
@@ -69,24 +71,29 @@ LANG = {
                         "黄金の風船、{ore_gold_crystal}、弱点は見つけ次第クリックし、最初のスキルを使い始めましょう。",
                         "プレイする日は毎日{panel_welcome_gifts}を受け取り、{daily_bonus}を確認しましょう。",
                         "買えるようになったら最初のペットを買いましょう。",
+                        "{panel_lucky_spin}を回し、{panel_daily_missions}をこなしましょう。どちらも早くに開きます。",
                     ]],
                     ["中盤", [
                         "進みが鈍ってきたら{panel_awakening}を行い、エッセンスを獲得します。",
-                        "タスク、{panel_daily_missions}、{panel_lucky_spin}、{panel_trader}、スキルツリー、天候イベントがこの時期に開きます。",
+                        "タスク、{panel_trader}、{panel_runes}、スキルツリー、天候イベントがこの時期に開きます。",
                         "祝福が提示されたら必ず選びましょう。エッセンスは一つのパラメータに積まず、分けて使いましょう。",
                     ]],
                     ["終盤", [
                         "{panel_character}とその{panel_equipment}、{panel_arena}が開き、{panel_inventory}に元素が貯まり始めます。",
                         "キーがあるときはボスに挑み、その後{panel_abyss}の挑戦を始めましょう。",
                         "作業員が加わり、エンチャントスロットが開き、{panel_smith}が装備の精錬を始めます。",
+                        "{panel_library}の本の宝箱を開け、{rune_scrolls}を書き始めましょう。",
                         "熱にダメージを削られないよう、アーマーの強化も続けてください。",
                     ]],
                     ["長期", [
                         "さらに深い階で{panel_ascension}が解放され、{panel_awakening}のループ全体をリセットします。",
                         "その代わりに{currency_pure_essence}が手に入り、以後のプレイが恒久的に速くなります。",
+                        "{panel_souls}が鉱山を漂い始めます。リセットされることはありません。",
                         "倒したボスでは果てしない{nightmare}の段階が開き、報酬も大きくなります。",
                     ]],
                 ]),
+                ("p", "各システムが開くために通過する必要のある階を表にまとめました。"),
+                ("table", "unlocks"),
                 ("note", ["知っておくと便利", "数値は急速に大きくなります。ゲームはまず短縮表記に、さらに指数表記に切り替わります。上限があるわけではなく、書き方が変わるだけです。"]),
                 ("note", ["短いチュートリアル", "新しいシステムは、初めて開いたときに短いチュートリアルで紹介されます。画面が暗くなるステップにはスキップボタンがあります。"]),
             ],
@@ -111,7 +118,7 @@ LANG = {
                     "{prestige_click_from_dps}が上がるほど、自動ダメージの一部がクリックにも上乗せされます。",
                     "どのクリックも<strong>クリティカル</strong>になり、はるかに強く当たることがあります。クリティカル率と倍率はスキル、{panel_awakening}パラメータ、称号、エンチャントで伸びます。クリティカル率が上限に達すると、超過分がクリティカルダメージを上げ続けます。",
                     "鉱石にはときどき明るく光る<strong>弱点</strong>が現れます。そこをクリックすると、通常のクリックよりはるかに強く当たります。",
-                    "ゴーレム、祝福、{daily_bonus}がさらに独自の強化を上乗せします。{panel_effect_status}パネルには、有効な効果とその発生源がすべて表示されます。",
+                    "ゴーレム、{panel_runes}、{panel_library}の本、祝福、{daily_bonus}がさらに独自の強化を上乗せします。{panel_effect_status}パネルには、有効な効果とその発生源がすべて表示されます。",
                 ]),
             ],
         },
@@ -128,7 +135,7 @@ LANG = {
                     "どれもレベルで開くスキルを持ちます。そのアイテムだけに効くものと、系統全体に効くものがあります。スキルをすべて購入したカードは光ります。",
                 ]),
                 ("note", ["大きな跳ね上がり", "特定のレベルでアイテムの力は大きく跳ね上がります。一つのアイテムを次のしきい値まで押し上げるのが、たいてい最良の強化です。"]),
-                ("warn", ["{panel_awakening}のあと", "{panel_awakening}はツルハシを再びロックし、アーマーとペットの強化、ツルハシの熟練度をリセットします。ペット自体はあなたのものとして残ります。"]),
+                ("warn", ["{panel_awakening}のあと", "{panel_awakening}はツルハシを再びロックし、アーマーとペットの強化をリセットします。ペット自体とツルハシの熟練度は残ります。"]),
             ],
         },
         {
@@ -141,6 +148,35 @@ LANG = {
                     "ゴーレム自身はダメージを与えず、代わりにそのスキルがあなたを強化します。ダメージ、ゴールド、クリティカル、{currency_ore_stone}などです。スキルの発動中は、ゴーレムの足元でそのゴーレムの色のリングが回ります。",
                     "ゴーレムは砕いた鉱石でレベルアップします。すでに持っているゴーレムをもう一体孵化させると、スターが上がりスキルが強くなります。",
                     "ゴーレムがリセットされることはありません。{panel_awakening}でも{panel_ascension}でもです。",
+                ]),
+            ],
+        },
+        {
+            "id": "runes",
+            "title": "{panel_runes}と{panel_souls}",
+            "dek": "{panel_awakening}でも失われない、永続する力。",
+            "blocks": [
+                ("ul", [
+                    "<strong>{panel_runes}</strong>は洞窟の壁にある{rune_count}つの石です。最初の石は{rune_first_floor}階、最後の石は{rune_last_floor}階で開きます。それぞれが、クリックダメージ、自動ダメージ、ゴールド、耐熱、クリティカル倍率のうち一つを強化します。",
+                    "ルーンはペットの隣にある専用ページで、{currency_ore_stone}を使って強化します。特定のレベルで力が大きく跳ね上がります。",
+                    "<strong>{rune_scrolls}</strong>は{panel_crafter}で、{rune_scroll_floor}階を過ぎると鉱石から落ちる{rune_ink}と{currency_ore_stone}を使って書きます。制限時間内に薄れたルーンをマウスでなぞり、正確なほど巻物のランダム効果が強くなります。",
+                    "巻物はルーンに装備します。各ルーンには、深く潜るにつれて開く巻物スロットが{rune_scroll_slot_count}つあります。",
+                    "<strong>{panel_souls}</strong>は鉱山を漂う{soul_count}体の幽霊で、最初の一体は{soul_first_floor}階、最後の一体は{soul_last_floor}階から現れます。{currency_ore_stone}の獲得量、弱点ダメージ、エンチャントの粉の確率、オフライン収入を増やし、一体は強化費用を下げてくれます。",
+                    "ソウルは{currency_ectoplasm}で強化します。これは{panel_trader}が{currency_elementium}からのみ作ります。",
+                ]),
+                ("note", ["まずは練習", "巻物の素材は、なぞり始める前に消費されます。練習モードは無料で、時間制限もありません。"]),
+            ],
+        },
+        {
+            "id": "library",
+            "title": "{panel_library}",
+            "dek": "いつもあなたのために働く本の棚。",
+            "blocks": [
+                ("ul", [
+                    "{panel_library}は{library_floor}階で開き、{library_book_count}冊の本が収まります。見つけた本はそれぞれ、ダメージ、ゴールド、作業員の収入、ボス戦の時間延長などの永続ボーナスをくれます。装備する必要はありません。",
+                    "本は{currency_elementium}で買う{library_chest_count}種類の宝箱から出ます。高い宝箱ほど珍しい本が入っています。",
+                    "同じ本が重なると星が最大{library_max_stars}まで上がり、ボーナスが強くなります。星が最大になった本はもう出ません。",
+                    "本は{panel_awakening}でも{panel_ascension}でもリセットされません。",
                 ]),
             ],
         },
@@ -162,6 +198,7 @@ LANG = {
                     "深く潜るほど新しい作業員が加わり、その後ロックされることはありません。",
                     "各作業員にツルハシを渡しましょう。ツルハシのない作業員は何も稼ぎません。渡してもあなた自身のダメージは下がりません。",
                     "収入は進行に応じて増え、プールに溜まり、回収するまで待っています。作業員は{currency_ore_stone}で強化します。",
+                    "作業員が掘るのはゴールドか{currency_elementium}のどちらかです。いつでも無料で切り替えられます。",
                 ]),
                 ("warn", ["{panel_awakening}の前に回収", "作業員が稼ぐのはゲームを開いている間だけです。{panel_awakening}はレベルを残しますが、未回収の収入は消します。"]),
             ],
@@ -202,7 +239,7 @@ LANG = {
             "title": "天候",
             "dek": "鉱山には鉱山の気分があります。",
             "blocks": [
-                ("p", "深く潜るにつれて、メイン鉱山で天候イベントが解放されます。各イベントはしばらく続き、それぞれ独自の副次効果をもたらします。階の温度を変えるものもあります。イベントが重なることはなく、二つのイベントの間には必ず静かな期間があります。"),
+                ("p", "深く潜るにつれて、メイン鉱山で天候イベントが解放されます。各イベントはしばらく続き、それぞれ独自の副次効果をもたらします。階の温度を変えるものもあります。イベントが重なることはなく、二つのイベントの間には必ず静かな期間があります。{weather_dust_storm}は{weather_dust_storm_floor}階、{weather_heat_wave}は{weather_heat_wave_floor}階、{weather_thunderstorm}は{weather_thunderstorm_floor}階、{weather_blizzard}は{weather_blizzard_floor}階から発生します。"),
             ],
         },
         {
@@ -240,10 +277,11 @@ LANG = {
                 ("ul", [
                     "ほかのプレイヤーの{panel_crystal}を攻撃し、アリーナのレートを得たり失ったりします。ほかのプレイヤーに攻撃された試合もレートに反映されます。",
                     "対戦相手は固定のリストで表示されます。リストは一日に数回まで無料で、その後はダイヤで更新できます。",
+                    "プレイヤーは{league_bronze}から{league_diamond}まで{arena_league_count}つのリーグに分かれ、各リーグはさらにディビジョンに分かれます。シーズン開始時の所属は、あなたの最高戦力で決まります。シーズン中に強くなると上がることはありますが、下がることはなく、新しいディビジョンではレートが最初からになります。",
                     "毎日、無料の攻撃が数回あります。使い切ったあとも、ダイヤで攻撃を続けられます。",
                     "たいていは強いほうが勝ちます。運が左右するのはわずかです。",
                     "戦闘のたびに結果画面が開き、ダメージ、攻撃回数、クリティカル、回避と、両者の新しいレートを表示します。<strong>{panel_match_history}</strong>には最近の試合が残ります。",
-                    "シーズンは一か月続きます。終了時にはレートがリセットされ、上位のプレイヤーはダイヤを獲得し、上位三名は永久メダルを、一位はシーズンチャンピオンの称号を手にします。",
+                    "シーズンは一か月続きます。終了時にはレートがリセットされ、各ディビジョンの上位プレイヤーがダイヤを獲得します。最上位ディビジョンでは上位三名が永久メダルを、一位がシーズンチャンピオンの称号を手にします。順位がつくには、シーズン中に一度は攻撃する必要があります。",
                 ]),
             ],
         },
@@ -263,7 +301,7 @@ LANG = {
             "title": "{panel_trader}",
             "dek": "余った資源が役に立つものに変わる場所。",
             "blocks": [
-                ("p", "{currency_ore_stone}をエッセンス、{currency_skill_stone}、{currency_elementium}に替えられるほか、集めた元素を{currency_elementium}に変え、エンチャント素材と{enhancement_stone}を一つ上のランクに交換し、不要なエンチャントを分解できます。交換の手数料は{currency_ore_stone}で支払います。{currency_skill_stone}への交換は、ショップで何も買わずにスキルを強化する手段です。"),
+                ("p", "{currency_ore_stone}をエッセンス、{currency_skill_stone}、{currency_elementium}に替えられるほか、集めた元素を{currency_elementium}に変え、{currency_elementium}から{currency_ectoplasm}を作り、エンチャント素材と{enhancement_stone}を一つ上のランクに交換し、不要なエンチャントを分解できます。交換の手数料は{currency_ore_stone}で支払います。{currency_skill_stone}への交換は、ショップで何も買わずにスキルを強化する手段です。"),
             ],
         },
         {
@@ -291,8 +329,8 @@ LANG = {
             "blocks": [
                 ("ul", [
                     "一定の深さを超えると{panel_awakening}を行えます。各周回はまた最初の階から始まります。",
-                    "<strong>リセットされるもの：</strong>ゴールド、{currency_taskium}、階層の進行、ツルハシの解放・強化・熟練度、アーマーとペットの強化、アイテムスキル、称号、タスクの進行、スキルのクールダウン、祝福、作業員に渡したツルハシ、未回収の作業員収入。",
-                    "<strong>残るもの：</strong>ダイヤ、キー、エッセンス、{currency_pure_essence}、{currency_skill_stone}、{currency_ore_stone}、{currency_elementium}、{panel_awakening}と{panel_ascension}のパラメータ、スキルツリー、ゴーレム、ボスと{panel_abyss}の進行、解放済みのパネル、デイリー報酬、作業員のレベル、{panel_character}とその装備、{panel_arena}のレート、そして{panel_inventory}の中のすべて。",
+                    "<strong>リセットされるもの：</strong>ゴールド、{currency_taskium}、階層の進行、ツルハシの解放・強化、アーマーとペットの強化、アイテムスキル、称号、タスクの進行、スキルのクールダウン、祝福、作業員に渡したツルハシ、未回収の作業員収入。",
+                    "<strong>残るもの：</strong>ダイヤ、キー、エッセンス、{currency_pure_essence}、{currency_skill_stone}、{currency_ore_stone}、{currency_elementium}、{panel_awakening}と{panel_ascension}のパラメータ、ツルハシの熟練度、スキルツリー、ゴーレム、{panel_runes}、{panel_souls}、{currency_ectoplasm}、{panel_library}の本、選んだ契約、ボスと{panel_abyss}の進行、解放済みのパネル、デイリー報酬、作業員のレベル、{panel_character}とその装備、{panel_arena}のレート、そして{panel_inventory}の中のすべて。",
                     "得られるエッセンスは到達した最深階で決まり、深さとともに急速に増えます。永続パラメータに使いましょう。",
                     "設定で選んでおけば、自動階層移動と熱耐性の自動購入を{panel_awakening}のあともオンのままにできます。",
                     "ページの<strong>i</strong>ボタンで<strong>{panel_awakening_history}</strong>が開きます。",
@@ -309,11 +347,23 @@ LANG = {
                 ("ul", [
                     "はるかに深い階に到達すると{panel_ascension}が解放され、プレステージタブの中に専用ページができます。",
                     "<strong>リセットされるもの：</strong>{panel_awakening}パラメータとエッセンス。そのループはゼロから始まり、ツルハシ・階層・強化も{panel_awakening}と同じようにリセットされます。",
-                    "<strong>残るもの：</strong>{panel_awakening}レベル、ダイヤ、キー、ボスと{panel_abyss}の進行、ゴーレム、エンチャントと装備、{panel_character}、スキルツリー、実績、作業員のレベル、貯めた{currency_pure_essence}。",
+                    "<strong>残るもの：</strong>{panel_awakening}レベル、ダイヤ、キー、ボスと{panel_abyss}の進行、ゴーレム、{panel_runes}、{panel_souls}、{panel_library}の本、ツルハシの熟練度、エンチャントと装備、{panel_character}、スキルツリー、実績、作業員のレベル、貯めた{currency_pure_essence}。",
                     "代わりに<strong>{currency_pure_essence}</strong>が手に入ります。使い道は二つのパラメータです。<strong>{ascension_awakening_parameter}</strong>はすべての{panel_awakening}パラメータのボーナスを増幅し、<strong>{ascension_essence_reward}</strong>は{panel_awakening}ごとのエッセンスを増やします。",
                     "どちらのパラメータも、レベルを買うたびに伸びます。",
                 ]),
                 ("note", ["昇華のタイミング", "{panel_ascension}が速くするのは一周回ではなく、ループ全体です。エッセンスのパラメータが高くなり、もう一度{panel_awakening}してもあまり伸びなくなった頃が狙い目です。"]),
+            ],
+        },
+        {
+            "id": "contracts",
+            "title": "契約",
+            "dek": "次の周回をあえて難しくして、より大きな報酬を。",
+            "blocks": [
+                ("ul", [
+                    "契約ボタンは{panel_awakening}と{panel_ascension}のページにあります。それぞれで、{contract_count}種類の契約から最大{contract_max_selected}つまで選べます。",
+                    "契約は周回を難しくします。たとえば鉱石が硬くなる、ダメージやゴールドが減る、暑くなる、制限時間つきの階が短くなるなどです。その代わり、最後に得るエッセンスや{currency_pure_essence}が、難度に応じて{contract_reward_first}から{contract_reward_last}増えます。",
+                    "選択は今の周回ではなく、次の周回から有効になります。契約は外すまで続きます。",
+                ]),
             ],
         },
         {
@@ -341,7 +391,7 @@ LANG = {
                     "<strong>{package_starter}</strong>はアカウントごとに一度だけ購入できます。",
                     "<strong>プレミアム</strong>は一定期間、ダメージ・ゴールド・オフライン収益を引き上げます。",
                     "<strong>タイムスキップ</strong>はゲームを数時間進めます。報酬はその時点の強さで計算されます。",
-                    "<strong>宝箱</strong>はすぐに開きます。{chest_enchantment}はエンチャント素材を、装備の宝箱と{chest_mixed}は装備をくれます。",
+                    "<strong>宝箱</strong>はすぐに開きます。{chest_enchantment}はエンチャント素材を、{chest_mixed}は装備をくれます。",
                     "<strong>{golem_egg}</strong>からはランダムなゴーレムが孵化します。",
                     "<strong>キーパック</strong>はダイヤで買えます。ダンジョンキー用と{currency_abyss_key}用の両方があります。",
                     "<strong>Infinityアイテム</strong>は一度買えば、{panel_awakening}でも{panel_ascension}でも失われません。",
@@ -355,7 +405,7 @@ LANG = {
             "dek": "周回を確認する場所、進行が守られる仕組み、そしてそれを共有する方法。",
             "blocks": [
                 ("ul", [
-                    "<strong>{panel_guide}</strong>（本のボタン）には、見つけた元素、レア鉱石、ボス、深淵、通貨、ツルハシ、ペット、ゴーレムが集められます。未発見のものは黒いシルエットのままです。",
+                    "<strong>{panel_guide}</strong>（本のボタン）には、見つけた元素、レア鉱石、ボス、深淵、通貨、ツルハシ、ペット、ゴーレム、ルーン、ソウルが集められます。未発見のものは黒いシルエットのままです。最初のタブでは、ゲームの各システムの仕組みを説明しています。",
                     "Steamのリーダーボード、統計画面、<strong>{panel_activity_log}</strong>で進行を確認できます。<strong>{panel_updates}</strong>パネルには最新のアップデート情報が表示されます。",
                     "設定の<strong>{button_export_card}</strong>ボタンを押すと、主要なステータスを載せた<strong>{panel_player_card}</strong>が表示されます。PNG画像として保存して共有できます。",
                     "<strong>{setting_share_discord}</strong>をオンにすると、あなたの最もレアな瞬間（深い階、レジェンダリーのドロップ、ボスと{panel_abyss}での勝利、アリーナでの戦い）が、私たちのDiscordサーバーの#liveチャンネルに表示されます。表示されるのはあなたのSteam名とその瞬間だけで、設定でオフにできます。",

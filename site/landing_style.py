@@ -98,6 +98,7 @@ THEME = """
   .cur-abysskey { --dot: #8f7fd6; }
   .cur-pureessence { --dot: #d7bff5; }
   .cur-elementium { --dot: #e07f9e; }
+  .cur-ectoplasm { --dot: #8fe3b4; }
 """
 
 CSS = BASE_CSS + THEME

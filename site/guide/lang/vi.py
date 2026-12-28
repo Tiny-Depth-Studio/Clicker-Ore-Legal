@@ -2,9 +2,9 @@ LANG = {
     "code": "vi",
     "locale": {"group": ".", "decimal": ",", "percent": "{0}%"},
     "title": "Clicker Ore Game - Hướng dẫn người chơi",
-    "description": "Mỏ vận hành thế nào: cuốc chim, thú cưng, golem, công nhân, phù phép, kỹ năng, nhân vật và trang bị, Đấu trường, Thức tỉnh, Thăng hoa, trùm, Vực thẳm và cửa hàng - ngắn gọn.",
+    "description": "Mỏ vận hành thế nào: cuốc chim, thú cưng, golem, rune, linh hồn, công nhân, phù phép, kỹ năng, nhân vật và trang bị, Đấu trường, Thức tỉnh, Thăng hoa, trùm, Vực thẳm và cửa hàng - ngắn gọn.",
     "headline": "Toàn bộ khu mỏ,<br>gói gọn",
-    "subtitle": "Mỗi hệ thống dùng để làm gì và nên dồn thời gian vào đâu. Không con số, không công thức - chỉ những điều bạn cần biết.",
+    "subtitle": "Mỗi hệ thống dùng để làm gì, mở ra khi nào và nên dồn thời gian vào đâu. Không công thức - chỉ những điều bạn cần biết.",
     "footer": "Trò chơi thay đổi theo bản cập nhật; hướng dẫn này chỉ đưa ra bức tranh chung. Giá các vật phẩm bán bằng tiền thật do Steam hiển thị theo tiền tệ của bạn.",
     "labels": {
         "contents": "Mục lục",
@@ -44,6 +44,7 @@ LANG = {
         "craft_cost": "Chế tạo (bụi / mảnh / đá quặng)",
         "amount": "Số lượng",
         "chance": "Tỉ lệ",
+        "system": "Hệ thống",
     },
     "currencies": {
         "gold": ["Kiếm được bằng cách <b>đập quặng</b>; công nhân, thời gian ngoại tuyến, vàng miễn phí mỗi giờ, nhiệm vụ, bóng bay vàng, tua thời gian và {panel_lucky_spin} cũng mang lại vàng.", "Dùng cho cuốc chim, nâng cấp và kỹ năng vật phẩm."],
@@ -54,8 +55,9 @@ LANG = {
         "dungeon_key": ["Mỗi ngày một chìa miễn phí trong cửa hàng, ngoài ra từ kim cương, gói trong cửa hàng và {panel_lucky_spin}.", "Dùng để vào trận đấu trùm."],
         "abyss_key": ["Mỗi ngày một chìa miễn phí trong cửa hàng, ngoài ra từ kim cương và gói trong cửa hàng.", "Dùng để vào lượt {panel_abyss}."],
         "skill_stone": ["Đến từ {panel_trader}, gói trong cửa hàng và {panel_lucky_spin}.", "Dùng để tăng sức mạnh cho kỹ năng chủ động."],
-        "ore_stone": ["Rơi từ mọi viên quặng bạn đập, ngoài ra từ thành tựu, trùm, các lượt {panel_abyss}, tua thời gian và {panel_lucky_spin}.", "Dùng để trao đổi và trả phí trao đổi, chế tạo phù phép và nâng cấp công nhân."],
-        "elementium": ["Được tạo ở {panel_trader} từ nguyên tố bạn thu thập hoặc từ {currency_ore_stone}; bán trang bị ở {panel_smith} cũng cho nó.", "Dùng cho chỉ số của {panel_character} và {panel_crystal} cùng vật phẩm trong {panel_shop}."],
+        "ore_stone": ["Rơi từ mọi viên quặng bạn đập, ngoài ra từ thành tựu, trùm, các lượt {panel_abyss}, tua thời gian và {panel_lucky_spin}.", "Dùng để trao đổi và trả phí trao đổi, chế tạo phù phép, {panel_runes}, {rune_scrolls} và nâng cấp công nhân."],
+        "elementium": ["Được tạo ở {panel_trader} từ nguyên tố bạn thu thập hoặc từ {currency_ore_stone}; bán trang bị ở {panel_smith} cũng cho nó, và công nhân cũng có thể đào.", "Dùng cho chỉ số của {panel_character} và {panel_crystal}, vật phẩm trong {panel_shop}, rương của {panel_library} và {currency_ectoplasm}."],
+        "ectoplasm": ["Chỉ được tạo ở {panel_trader}, từ {currency_elementium}.", "Dùng để cường hóa {panel_souls}."],
     },
     "sections": [
         {
@@ -69,24 +71,29 @@ LANG = {
                         "Thấy bóng bay vàng, {ore_gold_crystal} và điểm yếu thì nhấp ngay, rồi bắt đầu dùng những kỹ năng đầu tiên.",
                         "Nhận {panel_welcome_gifts} và xem {daily_bonus} vào mỗi ngày bạn chơi.",
                         "Đủ kim cương thì mua thú cưng đầu tiên.",
+                        "Quay {panel_lucky_spin} và hoàn thành {panel_daily_missions}; cả hai đều mở sớm.",
                     ]],
                     ["Giai đoạn giữa", [
                         "Khi tiến độ chậm lại, hãy thực hiện {panel_awakening} để nhận Tinh Chất.",
-                        "Nhiệm vụ, {panel_daily_missions}, {panel_lucky_spin}, {panel_trader}, cây kỹ năng và sự kiện thời tiết mở ra trong giai đoạn này.",
+                        "Nhiệm vụ, {panel_trader}, {panel_runes}, cây kỹ năng và sự kiện thời tiết mở ra trong giai đoạn này.",
                         "Hãy chọn một phước lành mỗi khi được đưa ra, và rải Tinh Chất ra thay vì dồn hết vào một chỉ số.",
                     ]],
                     ["Giai đoạn cuối", [
                         "{panel_character} cùng {panel_equipment} của nó và {panel_arena} mở ra; nguyên tố bắt đầu chất đầy {panel_inventory} của bạn.",
                         "Có chìa khóa thì đánh trùm, sau đó bắt đầu các lượt {panel_abyss}.",
                         "Công nhân gia nhập, ô phù phép mở ra và {panel_smith} bắt đầu cường hóa trang bị của bạn.",
+                        "Mở rương sách cho {panel_library} và bắt đầu viết {rune_scrolls}.",
                         "Tiếp tục nâng cấp giáp để sức nóng không ăn mất sát thương của bạn.",
                     ]],
                     ["Đường dài", [
                         "Sâu hơn nhiều, {panel_ascension} mở khóa và đặt lại toàn bộ vòng lặp {panel_awakening}.",
                         "Đổi lại bạn nhận {currency_pure_essence}, thứ làm mọi lượt chơi sau nhanh hơn vĩnh viễn.",
+                        "{panel_souls} bắt đầu trôi lượn trong mỏ; chúng không bao giờ bị đặt lại.",
                         "Những trùm đã hạ mở ra các bậc {nightmare} vô tận với phần thưởng lớn hơn.",
                     ]],
                 ]),
+                ("p", "Bảng dưới đây cho biết tầng bạn phải vượt qua để mỗi hệ thống mở ra."),
+                ("table", "unlocks"),
                 ("note", ["Nên biết", "Các con số lớn rất nhanh; trò chơi chuyển sang ký hiệu rút gọn trước, rồi sang ký hiệu khoa học. Không có giới hạn - chỉ cách viết thay đổi."]),
                 ("note", ["Hướng dẫn ngắn", "Mỗi hệ thống mới đều được giới thiệu bằng một hướng dẫn ngắn khi mở lần đầu. Các bước làm tối màn hình đều có nút bỏ qua."]),
             ],
@@ -111,7 +118,7 @@ LANG = {
                     "{prestige_click_from_dps} càng cao thì phần sát thương tự động được cộng thêm vào mỗi lần nhấp càng lớn.",
                     "Mỗi lần nhấp đều có thể <strong>chí mạng</strong> và đánh mạnh hơn nhiều. Tỉ lệ và hệ số chí mạng tăng nhờ kỹ năng, chỉ số {panel_awakening}, danh hiệu và phù phép. Khi tỉ lệ chí mạng đã đầy, phần dư sẽ tiếp tục tăng sát thương chí mạng của bạn.",
                     "Thỉnh thoảng một <strong>điểm yếu</strong> sáng rực xuất hiện trên quặng; nhấp vào đó đánh mạnh hơn nhiều so với cú nhấp thường.",
-                    "Golem, phước lành và {daily_bonus} còn cộng thêm những cú tăng lực riêng. Bảng {panel_effect_status} liệt kê mọi hiệu ứng đang hoạt động và nguồn gốc của chúng.",
+                    "Golem, {panel_runes}, sách trong {panel_library}, phước lành và {daily_bonus} còn cộng thêm những cú tăng lực riêng. Bảng {panel_effect_status} liệt kê mọi hiệu ứng đang hoạt động và nguồn gốc của chúng.",
                 ]),
             ],
         },
@@ -128,7 +135,7 @@ LANG = {
                     "Cả ba đều có kỹ năng riêng mở theo cấp; có kỹ năng chỉ giúp chính vật phẩm đó, có kỹ năng giúp cả dòng. Thẻ đã mua đủ mọi kỹ năng sẽ phát sáng.",
                 ]),
                 ("note", ["Bước nhảy lớn", "Ở một số cấp, sức mạnh của vật phẩm nhảy vọt. Đẩy một vật phẩm tới ngưỡng tiếp theo thường là nâng cấp đáng giá nhất."]),
-                ("warn", ["Sau {panel_awakening}", "{panel_awakening} khóa lại cuốc chim và đặt lại nâng cấp giáp, thú cưng cùng độ thành thạo cuốc chim. Bản thân thú cưng vẫn là của bạn."]),
+                ("warn", ["Sau {panel_awakening}", "{panel_awakening} khóa lại cuốc chim và đặt lại nâng cấp giáp và thú cưng. Bản thân thú cưng và độ thành thạo cuốc chim vẫn là của bạn."]),
             ],
         },
         {
@@ -141,6 +148,35 @@ LANG = {
                     "Golem không tự gây sát thương; thay vào đó kỹ năng của chúng tăng sức mạnh cho bạn - sát thương, vàng, chí mạng, {currency_ore_stone} và hơn thế nữa. Khi một kỹ năng đang kích hoạt, một vòng sáng mang màu của golem sẽ xoay dưới chân nó.",
                     "Golem lên cấp nhờ quặng bạn đập vỡ. Nở thêm một bản sao của golem bạn đã có sẽ tăng sao của nó và làm kỹ năng của nó mạnh hơn.",
                     "Golem không bao giờ bị đặt lại - không bởi {panel_awakening}, cũng không bởi {panel_ascension}.",
+                ]),
+            ],
+        },
+        {
+            "id": "runes",
+            "title": "{panel_runes} và {panel_souls}",
+            "dek": "Sức mạnh vĩnh viễn mà không lần {panel_awakening} nào lấy đi được.",
+            "blocks": [
+                ("ul", [
+                    "<strong>{panel_runes}</strong> là {rune_count} viên đá trên vách hang. Viên đầu tiên mở ở tầng {rune_first_floor}, viên cuối ở tầng {rune_last_floor}. Mỗi viên tăng đúng một thứ: sát thương nhấp, sát thương tự động, vàng, kháng nhiệt hoặc hệ số chí mạng.",
+                    "Rune được nâng cấp bằng {currency_ore_stone} ở trang riêng, bên cạnh thú cưng. Ở một số cấp nhất định, sức mạnh của chúng nhảy vọt.",
+                    "<strong>{rune_scrolls}</strong> được viết ở {panel_crafter} bằng {rune_ink}, thứ rơi từ quặng sau tầng {rune_scroll_floor}, và {currency_ore_stone}. Bạn dùng chuột tô theo những nét rune đã mờ trước khi hết giờ; càng chính xác, hiệu ứng ngẫu nhiên của cuộn giấy càng mạnh.",
+                    "Cuộn giấy được gắn vào rune. Mỗi rune có {rune_scroll_slot_count} ô cuộn giấy, mở dần khi bạn xuống sâu hơn.",
+                    "<strong>{panel_souls}</strong> là {soul_count} bóng ma trôi lượn trong mỏ, bóng đầu tiên từ tầng {soul_first_floor}, bóng cuối cùng từ tầng {soul_last_floor}. Chúng tăng lượng {currency_ore_stone} nhận được, sát thương điểm yếu, tỉ lệ rơi bụi phù phép và thu nhập ngoại tuyến, còn một bóng giúp nâng cấp rẻ hơn.",
+                    "Linh hồn được cường hóa bằng {currency_ectoplasm}, thứ chỉ {panel_trader} làm ra từ {currency_elementium}.",
+                ]),
+                ("note", ["Hãy luyện tập trước", "Nguyên liệu của cuộn giấy bị tiêu hao trước khi bạn bắt đầu tô. Chế độ luyện tập miễn phí và không giới hạn thời gian."]),
+            ],
+        },
+        {
+            "id": "library",
+            "title": "{panel_library}",
+            "dek": "Một kệ sách luôn làm việc cho bạn.",
+            "blocks": [
+                ("ul", [
+                    "{panel_library} mở ở tầng {library_floor} và có {library_book_count} cuốn sách. Mỗi cuốn tìm được cho một phần thưởng vĩnh viễn, chẳng hạn sát thương, vàng, thu nhập công nhân hoặc thêm thời gian đánh trùm; không cần trang bị gì cả.",
+                    "Sách đến từ {library_chest_count} loại rương mua bằng {currency_elementium}. Rương càng đắt, sách càng hiếm.",
+                    "Bản trùng giúp tăng sao của cuốn sách, tối đa {library_max_stars} sao, và làm phần thưởng mạnh hơn. Cuốn đã đủ sao sẽ không rơi nữa.",
+                    "Sách không bao giờ bị đặt lại - dù là {panel_awakening} hay {panel_ascension}.",
                 ]),
             ],
         },
@@ -162,6 +198,7 @@ LANG = {
                     "Càng xuống sâu càng có công nhân mới gia nhập và không bao giờ bị khóa lại.",
                     "Hãy giao cho mỗi công nhân một cây cuốc chim; công nhân không có cuốc chim thì không kiếm được gì. Giao cuốc chim đi không làm giảm sát thương của chính bạn.",
                     "Thu nhập tăng theo tiến độ của bạn, dồn vào một kho và chờ đến khi bạn thu. Công nhân được nâng cấp bằng {currency_ore_stone}.",
+                    "Mỗi công nhân đào vàng hoặc {currency_elementium}; bạn có thể đổi qua lại miễn phí bất cứ lúc nào.",
                 ]),
                 ("warn", ["Thu trước khi {panel_awakening}", "Công nhân chỉ kiếm được khi trò chơi đang mở. {panel_awakening} giữ nguyên cấp của họ nhưng xóa phần thu nhập chưa thu."]),
             ],
@@ -202,7 +239,7 @@ LANG = {
             "title": "Thời tiết",
             "dek": "Khu mỏ cũng có tâm trạng riêng.",
             "blocks": [
-                ("p", "Khi bạn xuống sâu hơn, các sự kiện thời tiết mở khóa ở khu mỏ chính. Mỗi sự kiện kéo dài một lúc và mang theo hiệu ứng phụ riêng; một số còn thay đổi nhiệt độ của tầng. Các sự kiện không bao giờ chồng lên nhau, và giữa hai sự kiện luôn có một khoảng yên tĩnh."),
+                ("p", "Khi bạn xuống sâu hơn, các sự kiện thời tiết mở khóa ở khu mỏ chính. Mỗi sự kiện kéo dài một lúc và mang theo hiệu ứng phụ riêng; một số còn thay đổi nhiệt độ của tầng. Các sự kiện không bao giờ chồng lên nhau, và giữa hai sự kiện luôn có một khoảng yên tĩnh. {weather_dust_storm} xuất hiện từ tầng {weather_dust_storm_floor}, {weather_heat_wave} từ tầng {weather_heat_wave_floor}, {weather_thunderstorm} từ tầng {weather_thunderstorm_floor} và {weather_blizzard} từ tầng {weather_blizzard_floor}."),
             ],
         },
         {
@@ -240,10 +277,11 @@ LANG = {
                 ("ul", [
                     "Bạn tấn công {panel_crystal} của người chơi khác và giành hoặc mất điểm Đấu trường. Những trận người khác tấn công bạn cũng được tính.",
                     "Bạn nhận một danh sách đối thủ cố định; có thể làm mới miễn phí vài lần mỗi ngày và bằng kim cương sau đó.",
+                    "Người chơi được chia vào {arena_league_count} giải, từ {league_bronze} đến {league_diamond}, và mỗi giải lại chia thành các hạng. Sức mạnh cao nhất của bạn quyết định vị trí khi mùa giải bắt đầu. Nếu mạnh lên trong mùa, bạn có thể thăng hạng nhưng không bao giờ xuống hạng, và điểm sẽ bắt đầu lại ở hạng mới.",
                     "Mỗi ngày bạn có vài lượt tấn công miễn phí. Khi hết, bạn có thể tiếp tục tấn công bằng kim cương.",
                     "Bên mạnh hơn thường thắng; may mắn chỉ đóng vai trò nhỏ.",
                     "Sau mỗi trận, màn hình kết quả hiển thị sát thương, số đòn đánh, chí mạng và né tránh, cùng điểm mới của hai bên. <strong>{panel_match_history}</strong> lưu các trận gần đây của bạn.",
-                    "Mỗi mùa giải kéo dài một tháng. Khi kết thúc, điểm được đặt lại, những người chơi đứng đầu nhận kim cương, ba người đứng đầu giành huy chương vĩnh viễn và người thắng nhận danh hiệu nhà vô địch mùa giải.",
+                    "Mỗi mùa giải kéo dài một tháng. Khi kết thúc, điểm được đặt lại, những người chơi đứng đầu mỗi hạng nhận kim cương; ở hạng cao nhất, ba người đứng đầu giành huy chương vĩnh viễn và người thắng nhận danh hiệu nhà vô địch mùa giải. Bạn phải tấn công ít nhất một lần trong mùa để được xếp hạng.",
                 ]),
             ],
         },
@@ -263,7 +301,7 @@ LANG = {
             "title": "{panel_trader}",
             "dek": "Nơi tài nguyên dư thừa trở thành thứ có ích.",
             "blocks": [
-                ("p", "Bạn có thể đổi {currency_ore_stone} thành Tinh Chất, {currency_skill_stone} hoặc {currency_elementium}, biến nguyên tố đã thu thập thành {currency_elementium}, đổi nguyên liệu phù phép và {enhancement_stone} lên một bậc, và tháo rời những phù phép không cần. Phí chuyển đổi được trả bằng {currency_ore_stone}. Phép đổi lấy {currency_skill_stone} là cách tăng sức mạnh kỹ năng mà không phải mua gì trong cửa hàng."),
+                ("p", "Bạn có thể đổi {currency_ore_stone} thành Tinh Chất, {currency_skill_stone} hoặc {currency_elementium}, biến nguyên tố đã thu thập thành {currency_elementium}, làm {currency_ectoplasm} từ {currency_elementium}, đổi nguyên liệu phù phép và {enhancement_stone} lên một bậc, và tháo rời những phù phép không cần. Phí chuyển đổi được trả bằng {currency_ore_stone}. Phép đổi lấy {currency_skill_stone} là cách tăng sức mạnh kỹ năng mà không phải mua gì trong cửa hàng."),
             ],
         },
         {
@@ -291,8 +329,8 @@ LANG = {
             "blocks": [
                 ("ul", [
                     "Khi vượt qua một độ sâu nhất định, bạn có thể thực hiện {panel_awakening}. Mỗi lượt chơi bắt đầu lại từ tầng một.",
-                    "<strong>Bị đặt lại:</strong> vàng, {currency_taskium}, tiến độ tầng, việc mở khóa, nâng cấp và thành thạo của cuốc chim, nâng cấp giáp và thú cưng, kỹ năng vật phẩm, danh hiệu, tiến độ nhiệm vụ, thời gian hồi kỹ năng, phước lành, cuốc chim đã giao cho công nhân và thu nhập công nhân chưa thu.",
-                    "<strong>Được giữ lại:</strong> kim cương, chìa khóa, Tinh Chất, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, chỉ số {panel_awakening} và {panel_ascension}, cây kỹ năng, golem, tiến độ trùm và {panel_abyss}, các bảng đã mở khóa, phần thưởng hằng ngày, cấp công nhân, {panel_character} cùng trang bị của nó, điểm {panel_arena} của bạn và mọi thứ trong {panel_inventory}.",
+                    "<strong>Bị đặt lại:</strong> vàng, {currency_taskium}, tiến độ tầng, việc mở khóa và nâng cấp cuốc chim, nâng cấp giáp và thú cưng, kỹ năng vật phẩm, danh hiệu, tiến độ nhiệm vụ, thời gian hồi kỹ năng, phước lành, cuốc chim đã giao cho công nhân và thu nhập công nhân chưa thu.",
+                    "<strong>Được giữ lại:</strong> kim cương, chìa khóa, Tinh Chất, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, chỉ số {panel_awakening} và {panel_ascension}, độ thành thạo cuốc chim, cây kỹ năng, golem, rune, linh hồn, {currency_ectoplasm}, sách trong {panel_library}, hợp đồng đã chọn, tiến độ trùm và {panel_abyss}, các bảng đã mở khóa, phần thưởng hằng ngày, cấp công nhân, {panel_character} cùng trang bị của nó, điểm {panel_arena} của bạn và mọi thứ trong {panel_inventory}.",
                     "Lượng Tinh Chất bạn nhận phụ thuộc vào tầng sâu nhất đã tới và tăng rất nhanh theo độ sâu. Hãy tiêu nó vào các chỉ số vĩnh viễn.",
                     "Tầng tự động và tự động mua kháng nhiệt có thể vẫn bật sau {panel_awakening} nếu bạn chọn như vậy trong cài đặt.",
                     "Nút <strong>i</strong> trên trang này mở <strong>{panel_awakening_history}</strong> của bạn.",
@@ -309,11 +347,23 @@ LANG = {
                 ("ul", [
                     "Tới được một tầng sâu hơn nhiều thì {panel_ascension} mở khóa; nó có trang riêng nằm dưới thẻ danh vọng.",
                     "<strong>Bị đặt lại:</strong> các chỉ số {panel_awakening} và Tinh Chất của bạn - cả vòng lặp đó bắt đầu lại từ con số không; cuốc chim, tầng và nâng cấp cũng đặt lại đúng như khi {panel_awakening}.",
-                    "<strong>Được giữ lại:</strong> cấp {panel_awakening} của bạn, kim cương, chìa khóa, tiến độ trùm và {panel_abyss}, golem, phù phép và trang bị, {panel_character}, cây kỹ năng, thành tựu, cấp công nhân và số {currency_pure_essence} đã tích.",
+                    "<strong>Được giữ lại:</strong> cấp {panel_awakening} của bạn, kim cương, chìa khóa, tiến độ trùm và {panel_abyss}, golem, rune, linh hồn, sách trong {panel_library}, độ thành thạo cuốc chim, phù phép và trang bị, {panel_character}, cây kỹ năng, thành tựu, cấp công nhân và số {currency_pure_essence} đã tích.",
                     "Đổi lại bạn nhận <strong>{currency_pure_essence}</strong>. Nó mua hai chỉ số: <strong>{ascension_awakening_parameter}</strong> khuếch đại phần thưởng của mọi chỉ số {panel_awakening}, còn <strong>{ascension_essence_reward}</strong> tăng lượng Tinh Chất mà mỗi {panel_awakening} trả về.",
                     "Cả hai chỉ số đều tăng theo mỗi cấp bạn mua.",
                 ]),
                 ("note", ["Khi nào nên thăng hoa", "{panel_ascension} tăng tốc không phải một lượt chơi mà cả vòng lặp. Nó đáng giá khi các chỉ số mua bằng Tinh Chất đã đắt và thêm một {panel_awakening} nữa cũng chẳng thêm được bao nhiêu."]),
+            ],
+        },
+        {
+            "id": "contracts",
+            "title": "Hợp đồng",
+            "dek": "Cố ý làm lượt chơi sau khó hơn để nhận phần thưởng lớn hơn.",
+            "blocks": [
+                ("ul", [
+                    "Nút hợp đồng nằm ở trang {panel_awakening} và {panel_ascension}. Với mỗi trang, bạn có thể chọn tối đa {contract_max_selected} trong {contract_count} hợp đồng.",
+                    "Hợp đồng làm lượt chơi khó hơn - chẳng hạn quặng cứng hơn, sát thương yếu hơn, ít vàng hơn, nóng hơn hoặc tầng tính giờ ngắn hơn - và đổi lại tăng Tinh Chất hoặc {currency_pure_essence} bạn nhận ở cuối thêm {contract_reward_first} đến {contract_reward_last}, tùy độ khó.",
+                    "Lựa chọn của bạn có hiệu lực từ lượt chơi sau, không phải lượt hiện tại. Hợp đồng được giữ cho đến khi bạn gỡ bỏ.",
+                ]),
             ],
         },
         {
@@ -341,7 +391,7 @@ LANG = {
                     "<strong>{package_starter}</strong> mỗi tài khoản chỉ mua được một lần.",
                     "<strong>Premium</strong> tăng sát thương, vàng và thu nhập ngoại tuyến của bạn trong một khoảng thời gian định sẵn.",
                     "<strong>Tua thời gian</strong> tua trò chơi tới vài giờ; phần trả về được tính theo sức mạnh hiện tại của bạn.",
-                    "<strong>Rương</strong> mở ngay lập tức: {chest_enchantment} cho nguyên liệu phù phép, rương trang bị và {chest_mixed} cho trang bị.",
+                    "<strong>Rương</strong> mở ngay lập tức: {chest_enchantment} cho nguyên liệu phù phép, {chest_mixed} cho trang bị.",
                     "<strong>{golem_egg}</strong> nở ra một golem ngẫu nhiên.",
                     "<strong>Gói chìa khóa</strong> mua bằng kim cương; có gói cho cả chìa khóa hầm ngục lẫn {currency_abyss_key}.",
                     "<strong>Vật phẩm Vô cực</strong> chỉ mua một lần và không mất đi qua cả {panel_awakening} lẫn {panel_ascension}.",
@@ -355,7 +405,7 @@ LANG = {
             "dek": "Nơi bạn theo dõi lượt chơi của mình, cách tiến độ được giữ gìn và cách bạn chia sẻ nó.",
             "blocks": [
                 ("ul", [
-                    "<strong>{panel_guide}</strong> (nút hình cuốn sách) tập hợp các nguyên tố, quặng hiếm, trùm, vực thẳm, tiền tệ, cuốc chim, thú cưng và golem bạn đã tìm thấy. Những thứ chưa khám phá vẫn chỉ là bóng đen.",
+                    "<strong>{panel_guide}</strong> (nút hình cuốn sách) tập hợp các nguyên tố, quặng hiếm, trùm, vực thẳm, tiền tệ, cuốc chim, thú cưng, golem, rune và linh hồn bạn đã tìm thấy. Những thứ chưa khám phá vẫn chỉ là bóng đen. Thẻ đầu tiên giải thích cách các hệ thống trong trò chơi hoạt động.",
                     "Bảng xếp hạng Steam, màn hình thống kê và <strong>{panel_activity_log}</strong> cho thấy tiến độ của bạn. Bảng <strong>{panel_updates}</strong> hiển thị ghi chú cập nhật mới nhất.",
                     "Nút <strong>{button_export_card}</strong> trong cài đặt hiển thị <strong>{panel_player_card}</strong> với các chỉ số chính của bạn; bạn có thể lưu nó thành ảnh PNG và chia sẻ.",
                     "Khi bật <strong>{setting_share_discord}</strong>, những khoảnh khắc hiếm nhất của bạn - tầng sâu, vật phẩm huyền thoại rơi ra, chiến thắng trùm và {panel_abyss}, các trận Đấu trường - sẽ xuất hiện trong kênh #live của máy chủ Discord của chúng tôi. Chỉ tên Steam của bạn và khoảnh khắc đó được hiển thị; bạn có thể tắt nó trong cài đặt.",

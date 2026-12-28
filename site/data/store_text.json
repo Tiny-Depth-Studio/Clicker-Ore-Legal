@@ -1,7 +1,7 @@
 {
  "clicker-ore": {
   "en": {
-   "short": "Grab your pickaxe, descend into the depths, and become the master of wealth! 45 pickaxes, 270 skills, bosses, the Abyss, the Arena, weather events and blessings. Your mine keeps working even while you're away.",
+   "short": "Grab your pickaxe and dig into the depths! 45 pickaxes, 270 skills, pets, golems, runes and souls, bosses, the Abyss and Arena leagues. Free to play, and your mine keeps working while you're away.",
    "features": [
     {
      "title": "45 Pickaxes, 270 Skills",
@@ -10,6 +10,22 @@
     {
      "title": "8 Active Skills",
      "text": "Branch them in the Skill Tree, build your own style"
+    },
+    {
+     "title": "Runes and Rune Scrolls",
+     "text": "Five runes on the cave wall; draw scrolls by hand and put them on your runes"
+    },
+    {
+     "title": "Souls and Ectoplasm",
+     "text": "Five ghosts in the mine that boost Ore Stone, weak spot damage and offline earnings"
+    },
+    {
+     "title": "5 Pets and Golems",
+     "text": "Pets mine beside you; summoned golems stand in the mine and cast buffs"
+    },
+    {
+     "title": "Library",
+     "text": "Open Elementium chests, collect books and raise their stars on your shelf"
     },
     {
      "title": "Weak Spot",
@@ -24,37 +40,21 @@
      "text": "Two prestige layers, choices that change every run"
     },
     {
-     "title": "10 Bosses",
-     "text": "Enter with a Dungeon Key, win before time runs out"
+     "title": "10 Bosses and Nightmare Tiers",
+     "text": "Enter with a Dungeon Key, then push into endless Nightmare tiers"
     },
     {
      "title": "The Abyss",
      "text": "A timed chain of stones, rewards that grow as you go deeper"
     },
     {
-     "title": "Arena",
-     "text": "Fight other players, monthly seasons"
-    },
-    {
-     "title": "Golems",
-     "text": "Hatch them from Golem Eggs; every golem you own stands in the mine and powers you up with its skills"
-    },
-    {
-     "title": "Nightmare Tiers",
-     "text": "Beat a boss to open its endless Nightmare tiers, with a stronger boss and bigger rewards each time"
-    },
-    {
-     "title": "Contracts",
-     "text": "Make your next run harder on purpose and earn more Essence and Pure Essence"
-    },
-    {
-     "title": "Wall Inscriptions",
-     "text": "Riddles on the cave wall point to a floor where a gold crystal waits"
+     "title": "Arena Leagues",
+     "text": "Five leagues from Bronze to Diamond, up to three tiers each, monthly seasons"
     }
    ]
   },
   "tr": {
-   "short": "Kazmanı kap, derinlere in, servetin efendisi ol! 45 kazma, 270 beceri, bosslar, Uçurum, Arena, hava olayları ve kutsamalar. Sen yokken bile madenin çalışır.",
+   "short": "Kazmanı kap, derinlere in! 45 kazma, 270 beceri, petler, golemler, rünler ve ruhlar, bosslar, Uçurum ve Arena ligleri. Ücretsiz oynanır ve sen yokken bile madenin çalışmaya devam eder.",
    "features": [
     {
      "title": "45 Kazma, 270 Beceri",
@@ -63,6 +63,22 @@
     {
      "title": "8 Aktif Beceri",
      "text": "Beceri Ağacında dallandır, kendi tarzını kur"
+    },
+    {
+     "title": "Rünler ve Rün Parşömenleri",
+     "text": "Mağara duvarında beş rün; parşömenleri elinle çiz ve rünlerine tak"
+    },
+    {
+     "title": "Ruhlar ve Ektoplazma",
+     "text": "Madende Cevher Taşı kazancını, zayıf nokta hasarını ve çevrimdışı kazancı artıran beş hayalet"
+    },
+    {
+     "title": "5 Pet ve Golemler",
+     "text": "Petler yanında kazar; çağırdığın golemler madende durur ve güçlendirmeler yapar"
+    },
+    {
+     "title": "Kütüphane",
+     "text": "Elementium sandıkları aç, kitap topla ve rafındaki kitapların yıldızlarını yükselt"
     },
     {
      "title": "Zayıf Nokta",
@@ -77,37 +93,21 @@
      "text": "İki prestij katmanı, her koşuyu değiştiren seçimler"
     },
     {
-     "title": "10 Boss",
-     "text": "Zindan anahtarıyla gir, süre dolmadan yen"
+     "title": "10 Boss ve Kâbus Kademeleri",
+     "text": "Zindan Anahtarıyla gir, ardından sonsuz Kâbus kademelerine ilerle"
     },
     {
      "title": "Uçurum",
      "text": "Süreli taş zinciri, derinleştikçe büyüyen ödüller"
     },
     {
-     "title": "Arena",
-     "text": "Oyunculara karşı dövüş, aylık sezonlar"
-    },
-    {
-     "title": "Golemler",
-     "text": "Golem Yumurtası'ndan çıkar; sahip olduğun her golem madende yanında durur ve yetenekleriyle seni güçlendirir"
-    },
-    {
-     "title": "Kâbus Kademeleri",
-     "text": "Bir boss'u yen, sonsuz Kâbus kademeleri açılsın; her kademede boss güçlenir, ödül büyür"
-    },
-    {
-     "title": "Kontratlar",
-     "text": "Sonraki turu bilerek zorlaştır, daha fazla Öz ve Saf Öz kazan"
-    },
-    {
-     "title": "Duvar Yazıtları",
-     "text": "Mağara duvarındaki bilmeceler seni bir altın kristalinin beklediği kata götürür"
+     "title": "Arena Ligleri",
+     "text": "Bronz'dan Elmas'a beş lig, her birinde en fazla üç kademe, aylık sezonlar"
     }
    ]
   },
   "fr": {
-   "short": "Prends ta pioche, descends dans les profondeurs et deviens le maître de la fortune ! 45 pioches, 270 compétences, des boss, l'Abîme, l'Arène, des événements météo et des bénédictions. Ta mine continue de travailler même en ton absence.",
+   "short": "Prends ta pioche et creuse vers les profondeurs ! 45 pioches, 270 compétences, des familiers, des golems, des runes et des âmes, des boss, l'Abîme et les ligues de l'Arène. Free to play, et ta mine continue de travailler en ton absence.",
    "features": [
     {
      "title": "45 pioches, 270 compétences",
@@ -116,6 +116,22 @@
     {
      "title": "8 compétences actives",
      "text": "Fais-les évoluer dans l'Arbre de compétences, construis ton style"
+    },
+    {
+     "title": "Runes et parchemins runiques",
+     "text": "Cinq runes au mur de la grotte ; trace tes parchemins à la main et place-les sur tes runes"
+    },
+    {
+     "title": "Âmes et Ectoplasme",
+     "text": "Cinq fantômes dans la mine qui augmentent tes Pierres de minerai, tes dégâts au point faible et tes gains hors ligne"
+    },
+    {
+     "title": "5 familiers et des golems",
+     "text": "Les familiers minent à tes côtés ; les golems invoqués se tiennent dans la mine et lancent des bonus"
+    },
+    {
+     "title": "Bibliothèque",
+     "text": "Ouvre des coffres d'Elementium, collectionne des livres et fais monter leurs étoiles sur ton étagère"
     },
     {
      "title": "Point faible",
@@ -130,37 +146,21 @@
      "text": "Deux couches de prestige, des choix qui changent chaque partie"
     },
     {
-     "title": "10 boss",
-     "text": "Entre avec une clé de donjon, gagne avant la fin du temps"
+     "title": "10 boss et paliers de Cauchemar",
+     "text": "Entre avec une clé de donjon, puis enfonce-toi dans des paliers de Cauchemar infinis"
     },
     {
      "title": "L'Abîme",
      "text": "Une chaîne de pierres chronométrée, des récompenses qui grandissent avec la profondeur"
     },
     {
-     "title": "Arène",
-     "text": "Affronte d'autres joueurs, saisons mensuelles"
-    },
-    {
-     "title": "Golems",
-     "text": "Ils éclosent des Œufs de golem ; chaque golem possédé se tient dans la mine et vous renforce avec ses compétences"
-    },
-    {
-     "title": "Paliers de Cauchemar",
-     "text": "Battez un boss pour ouvrir ses paliers de Cauchemar infinis, avec un boss plus fort et de plus grosses récompenses"
-    },
-    {
-     "title": "Contrats",
-     "text": "Rendez volontairement la partie suivante plus dure et gagnez plus d'Essence et d'Essence pure"
-    },
-    {
-     "title": "Inscriptions murales",
-     "text": "Des énigmes sur la paroi de la grotte mènent à un étage où attend un cristal d'or"
+     "title": "Ligues de l'Arène",
+     "text": "Cinq ligues du Bronze au Diamant, jusqu'à trois divisions chacune, saisons mensuelles"
     }
    ]
   },
   "it": {
-   "short": "Prendi il piccone, scendi nelle profondità e diventa il signore della ricchezza! 45 picconi, 270 abilità, boss, l'Abisso, l'Arena, eventi meteo e benedizioni. La tua miniera lavora anche quando non ci sei.",
+   "short": "Prendi il piccone e scava nelle profondità! 45 picconi, 270 abilità, compagni, golem, rune e anime, boss, l'Abisso e le leghe dell'Arena. Free to play, e la tua miniera continua a lavorare anche quando non ci sei.",
    "features": [
     {
      "title": "45 picconi, 270 abilità",
@@ -169,6 +169,22 @@
     {
      "title": "8 abilità attive",
      "text": "Ramificale nell'Albero delle abilità, crea il tuo stile"
+    },
+    {
+     "title": "Rune e pergamene runiche",
+     "text": "Cinque rune sulla parete della grotta; disegna a mano le pergamene e applicale alle tue rune"
+    },
+    {
+     "title": "Anime ed Ectoplasma",
+     "text": "Cinque spettri nella miniera che aumentano Pietra di minerale, danni al punto debole e guadagni offline"
+    },
+    {
+     "title": "5 compagni e golem",
+     "text": "I compagni scavano al tuo fianco; i golem evocati stanno nella miniera e lanciano potenziamenti"
+    },
+    {
+     "title": "Biblioteca",
+     "text": "Apri forzieri di Elementium, colleziona libri e fai salire le loro stelle sul tuo scaffale"
     },
     {
      "title": "Punto debole",
@@ -183,37 +199,21 @@
      "text": "Due livelli di prestigio, scelte che cambiano ogni partita"
     },
     {
-     "title": "10 boss",
-     "text": "Entra con una chiave del dungeon, vinci prima che scada il tempo"
+     "title": "10 boss e livelli Incubo",
+     "text": "Entra con una chiave del dungeon, poi spingiti nei livelli Incubo infiniti"
     },
     {
      "title": "L'Abisso",
      "text": "Una catena di pietre a tempo, ricompense che crescono con la profondità"
     },
     {
-     "title": "Arena",
-     "text": "Combatti contro altri giocatori, stagioni mensili"
-    },
-    {
-     "title": "Golem",
-     "text": "Nascono dalle Uova di golem; ogni golem che possiedi sta nella miniera e ti potenzia con le sue abilità"
-    },
-    {
-     "title": "Livelli Incubo",
-     "text": "Sconfiggi un boss per aprire i suoi livelli Incubo infiniti, con un boss più forte e ricompense più grandi"
-    },
-    {
-     "title": "Contratti",
-     "text": "Rendi apposta più difficile la partita successiva e guadagna più Essenza ed Essenza pura"
-    },
-    {
-     "title": "Iscrizioni sui muri",
-     "text": "Gli enigmi sulla parete della grotta indicano un piano dove ti aspetta un cristallo d'oro"
+     "title": "Leghe dell'Arena",
+     "text": "Cinque leghe dal Bronzo al Diamante, fino a tre divisioni ciascuna, stagioni mensili"
     }
    ]
   },
   "de": {
-   "short": "Schnapp dir deine Spitzhacke, steig in die Tiefe hinab und werde zum Herrn des Reichtums! 45 Spitzhacken, 270 Fertigkeiten, Bosse, der Abgrund, die Arena, Wetterereignisse und Segen. Deine Mine arbeitet sogar, wenn du nicht da bist.",
+   "short": "Schnapp dir deine Spitzhacke und grab dich in die Tiefe! 45 Spitzhacken, 270 Fertigkeiten, Begleiter, Golems, Runen und Seelen, Bosse, der Abgrund und Arena-Ligen. Free to Play, und deine Mine arbeitet weiter, während du weg bist.",
    "features": [
     {
      "title": "45 Spitzhacken, 270 Fertigkeiten",
@@ -222,6 +222,22 @@
     {
      "title": "8 aktive Fertigkeiten",
      "text": "Verzweige sie im Fertigkeitsbaum, finde deinen eigenen Stil"
+    },
+    {
+     "title": "Runen und Runenschriftrollen",
+     "text": "Fünf Runen an der Höhlenwand; zeichne Schriftrollen von Hand und lege sie auf deine Runen"
+    },
+    {
+     "title": "Seelen und Ektoplasma",
+     "text": "Fünf Geister in der Mine, die Erzstein, Schwachstellen-Schaden und Offline-Einnahmen steigern"
+    },
+    {
+     "title": "5 Begleiter und Golems",
+     "text": "Begleiter graben an deiner Seite; beschworene Golems stehen in der Mine und wirken Verstärkungen"
+    },
+    {
+     "title": "Bibliothek",
+     "text": "Öffne Elementium-Truhen, sammle Bücher und erhöhe ihre Sterne in deinem Regal"
     },
     {
      "title": "Schwachstelle",
@@ -236,37 +252,21 @@
      "text": "Zwei Prestige-Stufen, Entscheidungen, die jeden Durchlauf verändern"
     },
     {
-     "title": "10 Bosse",
-     "text": "Mit dem Verliesschlüssel hinein, gewinnen, bevor die Zeit abläuft"
+     "title": "10 Bosse und Albtraum-Stufen",
+     "text": "Mit dem Verliesschlüssel hinein, dann weiter in endlose Albtraum-Stufen"
     },
     {
      "title": "Der Abgrund",
      "text": "Eine zeitlich begrenzte Steinkette, Belohnungen, die mit der Tiefe wachsen"
     },
     {
-     "title": "Arena",
-     "text": "Kämpfe gegen andere Spieler, monatliche Saisons"
-    },
-    {
-     "title": "Golems",
-     "text": "Schlüpfen aus Golem-Eiern; jeder Golem steht im Bergwerk an deiner Seite und stärkt dich mit seinen Fähigkeiten"
-    },
-    {
-     "title": "Albtraum-Stufen",
-     "text": "Besiege einen Boss und öffne seine endlosen Albtraum-Stufen, mit stärkerem Boss und größeren Belohnungen"
-    },
-    {
-     "title": "Verträge",
-     "text": "Mach den nächsten Durchlauf absichtlich schwerer und verdiene mehr Essenz und reine Essenz"
-    },
-    {
-     "title": "Wandinschriften",
-     "text": "Rätsel an der Höhlenwand führen zu einer Etage, auf der ein Goldkristall wartet"
+     "title": "Arena-Ligen",
+     "text": "Fünf Ligen von Bronze bis Diamant, je bis zu drei Stufen, monatliche Saisons"
     }
    ]
   },
   "es": {
-   "short": "¡Coge tu pico, desciende a las profundidades y conviértete en el amo de la riqueza! 45 picos, 270 habilidades, jefes, el Abismo, la Arena, eventos de clima y bendiciones. Tu mina sigue trabajando incluso cuando no estás.",
+   "short": "¡Coge tu pico y excava hacia las profundidades! 45 picos, 270 habilidades, mascotas, gólems, runas y almas, jefes, el Abismo y las ligas de la Arena. Free to play, y tu mina sigue trabajando incluso cuando no estás.",
    "features": [
     {
      "title": "45 picos, 270 habilidades",
@@ -275,6 +275,22 @@
     {
      "title": "8 habilidades activas",
      "text": "Ramifícalas en el Árbol de habilidades, crea tu propio estilo"
+    },
+    {
+     "title": "Runas y pergaminos rúnicos",
+     "text": "Cinco runas en la pared de la cueva; dibuja los pergaminos a mano y colócalos en tus runas"
+    },
+    {
+     "title": "Almas y Ectoplasma",
+     "text": "Cinco fantasmas en la mina que aumentan la Piedra de mineral, el daño al punto débil y las ganancias sin conexión"
+    },
+    {
+     "title": "5 mascotas y gólems",
+     "text": "Las mascotas excavan a tu lado; los gólems invocados se quedan en la mina y lanzan potenciadores"
+    },
+    {
+     "title": "Biblioteca",
+     "text": "Abre cofres de Elementium, colecciona libros y sube sus estrellas en tu estantería"
     },
     {
      "title": "Punto débil",
@@ -289,37 +305,21 @@
      "text": "Dos capas de prestigio, decisiones que cambian cada partida"
     },
     {
-     "title": "10 jefes",
-     "text": "Entra con una llave de mazmorra, gana antes de que se acabe el tiempo"
+     "title": "10 jefes y niveles de Pesadilla",
+     "text": "Entra con una llave de mazmorra y luego adéntrate en niveles de Pesadilla infinitos"
     },
     {
      "title": "El Abismo",
      "text": "Una cadena de piedras contrarreloj, recompensas que crecen con la profundidad"
     },
     {
-     "title": "Arena",
-     "text": "Lucha contra otros jugadores, temporadas mensuales"
-    },
-    {
-     "title": "Gólems",
-     "text": "Salen de Huevos de gólem; cada gólem que tienes se queda en la mina y te potencia con sus habilidades"
-    },
-    {
-     "title": "Niveles de Pesadilla",
-     "text": "Vence a un jefe para abrir sus niveles de Pesadilla infinitos, con un jefe más fuerte y mejores recompensas"
-    },
-    {
-     "title": "Contratos",
-     "text": "Haz a propósito más difícil la siguiente partida y gana más Esencia y Esencia pura"
-    },
-    {
-     "title": "Inscripciones en la pared",
-     "text": "Los acertijos de la pared de la cueva llevan a un piso donde espera un cristal de oro"
+     "title": "Ligas de la Arena",
+     "text": "Cinco ligas de Bronce a Diamante, hasta tres divisiones cada una, temporadas mensuales"
     }
    ]
   },
   "es_la": {
-   "short": "¡Toma tu pico, desciende a las profundidades y conviértete en el amo de la riqueza! 45 picos, 270 habilidades, jefes, el Abismo, la Arena, eventos de clima y bendiciones. Tu mina sigue trabajando incluso cuando no estás.",
+   "short": "¡Toma tu pico y excava hacia las profundidades! 45 picos, 270 habilidades, mascotas, gólems, runas y almas, jefes, el Abismo y las ligas de la Arena. Free to play, y tu mina sigue trabajando incluso cuando no estás.",
    "features": [
     {
      "title": "45 picos, 270 habilidades",
@@ -328,6 +328,22 @@
     {
      "title": "8 habilidades activas",
      "text": "Ramifícalas en el Árbol de habilidades, crea tu propio estilo"
+    },
+    {
+     "title": "Runas y pergaminos rúnicos",
+     "text": "Cinco runas en la pared de la cueva; dibuja los pergaminos a mano y colócalos en tus runas"
+    },
+    {
+     "title": "Almas y Ectoplasma",
+     "text": "Cinco fantasmas en la mina que aumentan la Piedra de mineral, el daño al punto débil y las ganancias sin conexión"
+    },
+    {
+     "title": "5 mascotas y gólems",
+     "text": "Las mascotas excavan a tu lado; los gólems invocados se quedan en la mina y lanzan potenciadores"
+    },
+    {
+     "title": "Biblioteca",
+     "text": "Abre cofres de Elementium, colecciona libros y sube sus estrellas en tu librero"
     },
     {
      "title": "Punto débil",
@@ -342,45 +358,45 @@
      "text": "Dos capas de prestigio, decisiones que cambian cada partida"
     },
     {
-     "title": "10 jefes",
-     "text": "Entra con una llave de mazmorra, gana antes de que se acabe el tiempo"
+     "title": "10 jefes y niveles de Pesadilla",
+     "text": "Entra con una llave de mazmorra y luego adéntrate en niveles de Pesadilla infinitos"
     },
     {
      "title": "El Abismo",
      "text": "Una cadena de piedras contra reloj, recompensas que crecen con la profundidad"
     },
     {
-     "title": "Arena",
-     "text": "Pelea contra otros jugadores, temporadas mensuales"
-    },
-    {
-     "title": "Gólems",
-     "text": "Salen de Huevos de gólem; cada gólem que tienes se queda en la mina y te potencia con sus habilidades"
-    },
-    {
-     "title": "Niveles de Pesadilla",
-     "text": "Vence a un jefe para abrir sus niveles de Pesadilla infinitos, con un jefe más fuerte y mejores recompensas"
-    },
-    {
-     "title": "Contratos",
-     "text": "Haz a propósito más difícil la siguiente partida y gana más Esencia y Esencia pura"
-    },
-    {
-     "title": "Inscripciones en la pared",
-     "text": "Los acertijos de la pared de la cueva llevan a un piso donde espera un cristal de oro"
+     "title": "Ligas de la Arena",
+     "text": "Cinco ligas de Bronce a Diamante, hasta tres divisiones cada una, temporadas mensuales"
     }
    ]
   },
   "pt": {
-   "short": "Pega na tua picareta, desce às profundezas e torna-te o mestre da riqueza! 45 picaretas, 270 habilidades, chefes, o Abismo, a Arena, eventos de clima e bênçãos. A tua mina continua a trabalhar mesmo quando não estás.",
+   "short": "Pega na tua picareta e escava rumo às profundezas! 45 picaretas, 270 habilidades, mascotes, golens, runas e almas, chefes, o Abismo e as ligas da Arena. Free to play, e a tua mina continua a trabalhar mesmo quando não estás.",
    "features": [
     {
      "title": "45 picaretas, 270 habilidades",
-     "text": "Cada picareta tem a sua própria linha de habilidades e mestria"
+     "text": "Cada picareta tem a sua própria linha de habilidades e maestria"
     },
     {
      "title": "8 habilidades ativas",
      "text": "Ramifica-as na Árvore de habilidades, cria o teu estilo"
+    },
+    {
+     "title": "Runas e Pergaminhos rúnicos",
+     "text": "Cinco runas na parede da caverna; desenha os pergaminhos à mão e coloca-os nas tuas runas"
+    },
+    {
+     "title": "Almas e Ectoplasma",
+     "text": "Cinco fantasmas na mina que aumentam a Pedra de minério, o dano no ponto fraco e os ganhos offline"
+    },
+    {
+     "title": "5 mascotes e golens",
+     "text": "Os mascotes escavam ao teu lado; os golens invocados ficam na mina e lançam bónus"
+    },
+    {
+     "title": "Biblioteca",
+     "text": "Abre baús de Elementium, coleciona livros e sobe as suas estrelas na tua estante"
     },
     {
      "title": "Ponto fraco",
@@ -395,37 +411,21 @@
      "text": "Duas camadas de prestígio, escolhas que mudam cada partida"
     },
     {
-     "title": "10 chefes",
-     "text": "Entra com uma chave de masmorra, vence antes de o tempo acabar"
+     "title": "10 chefes e níveis de Pesadelo",
+     "text": "Entra com uma chave de masmorra e depois avança por níveis de Pesadelo infinitos"
     },
     {
      "title": "O Abismo",
      "text": "Uma cadeia de pedras contra o relógio, recompensas que crescem com a profundidade"
     },
     {
-     "title": "Arena",
-     "text": "Luta contra outros jogadores, temporadas mensais"
-    },
-    {
-     "title": "Golens",
-     "text": "Nascem de Ovos de golem; cada golem que tens fica na mina e reforça-te com as suas habilidades"
-    },
-    {
-     "title": "Níveis de Pesadelo",
-     "text": "Derrota um chefe para abrir os seus níveis de Pesadelo infinitos, com chefe mais forte e recompensas maiores"
-    },
-    {
-     "title": "Contratos",
-     "text": "Torna de propósito a partida seguinte mais difícil e ganha mais Essência e Essência pura"
-    },
-    {
-     "title": "Inscrições na parede",
-     "text": "Enigmas na parede da caverna levam a um piso onde espera um cristal de ouro"
+     "title": "Ligas da Arena",
+     "text": "Cinco ligas do Bronze ao Diamante, até três divisões cada uma, temporadas mensais"
     }
    ]
   },
   "pt_br": {
-   "short": "Pegue sua picareta, desça às profundezas e torne-se o mestre da riqueza! 45 picaretas, 270 habilidades, chefes, o Abismo, a Arena, eventos climáticos e bênçãos. Sua mina continua trabalhando mesmo quando você não está.",
+   "short": "Pegue sua picareta e cave rumo às profundezas! 45 picaretas, 270 habilidades, mascotes, golens, runas e almas, chefes, o Abismo e as ligas da Arena. Free to play, e sua mina continua trabalhando mesmo quando você não está.",
    "features": [
     {
      "title": "45 picaretas, 270 habilidades",
@@ -434,6 +434,22 @@
     {
      "title": "8 habilidades ativas",
      "text": "Ramifique-as na Árvore de habilidades, crie seu estilo"
+    },
+    {
+     "title": "Runas e Pergaminhos rúnicos",
+     "text": "Cinco runas na parede da caverna; desenhe pergaminhos à mão e coloque-os nas suas runas"
+    },
+    {
+     "title": "Almas e Ectoplasma",
+     "text": "Cinco fantasmas na mina que aumentam a Pedra de minério, o dano no ponto fraco e os ganhos offline"
+    },
+    {
+     "title": "5 mascotes e golens",
+     "text": "Os mascotes mineram ao seu lado; os golens invocados ficam na mina e lançam bônus"
+    },
+    {
+     "title": "Biblioteca",
+     "text": "Abra baús de Elementium, colecione livros e aumente as estrelas deles na sua estante"
     },
     {
      "title": "Ponto fraco",
@@ -448,37 +464,21 @@
      "text": "Duas camadas de prestígio, escolhas que mudam cada partida"
     },
     {
-     "title": "10 chefes",
-     "text": "Entre com uma chave de masmorra, vença antes que o tempo acabe"
+     "title": "10 chefes e níveis de Pesadelo",
+     "text": "Entre com uma chave de masmorra, depois avance por níveis de Pesadelo infinitos"
     },
     {
      "title": "O Abismo",
      "text": "Uma corrente de pedras contra o relógio, recompensas que crescem com a profundidade"
     },
     {
-     "title": "Arena",
-     "text": "Lute contra outros jogadores, temporadas mensais"
-    },
-    {
-     "title": "Golens",
-     "text": "Nascem de Ovos de golem; cada golem que você tem fica na mina e te fortalece com suas habilidades"
-    },
-    {
-     "title": "Níveis de Pesadelo",
-     "text": "Derrote um chefe para abrir seus níveis de Pesadelo infinitos, com chefe mais forte e recompensas maiores"
-    },
-    {
-     "title": "Contratos",
-     "text": "Deixe a próxima partida mais difícil de propósito e ganhe mais Essência e Essência pura"
-    },
-    {
-     "title": "Inscrições na parede",
-     "text": "Enigmas na parede da caverna levam a um andar onde um cristal de ouro espera"
+     "title": "Ligas da Arena",
+     "text": "Cinco ligas do Bronze ao Diamante, até três divisões cada, temporadas mensais"
     }
    ]
   },
   "nl": {
-   "short": "Pak je houweel, daal af in de diepte en word de meester van de rijkdom! 45 houwelen, 270 vaardigheden, bazen, de Afgrond, de Arena, weersgebeurtenissen en zegeningen. Je mijn blijft werken, zelfs als je er niet bent.",
+   "short": "Pak je houweel en graaf je een weg de diepte in! 45 houwelen, 270 vaardigheden, huisdieren, golems, runen en zielen, bazen, de Afgrond en Arena-competities. Gratis te spelen, en je mijn blijft werken terwijl je weg bent.",
    "features": [
     {
      "title": "45 houwelen, 270 vaardigheden",
@@ -487,6 +487,22 @@
     {
      "title": "8 actieve vaardigheden",
      "text": "Vertak ze in de vaardighedenboom, bouw je eigen stijl"
+    },
+    {
+     "title": "Runen en Runenrollen",
+     "text": "Vijf runen aan de grotwand; teken rollen met de hand en zet ze op je runen"
+    },
+    {
+     "title": "Zielen en Ectoplasma",
+     "text": "Vijf geesten in de mijn die Ertssteen, schade op zwakke plekken en offline-inkomsten verhogen"
+    },
+    {
+     "title": "5 huisdieren en golems",
+     "text": "Huisdieren hakken naast je; opgeroepen golems staan in de mijn en geven buffs"
+    },
+    {
+     "title": "Bibliotheek",
+     "text": "Open Elementium-kisten, verzamel boeken en geef ze meer sterren op je boekenplank"
     },
     {
      "title": "Zwakke plek",
@@ -501,37 +517,21 @@
      "text": "Twee prestige-lagen, keuzes die elke run veranderen"
     },
     {
-     "title": "10 bazen",
-     "text": "Ga naar binnen met een kerkersleutel, win voordat de tijd om is"
+     "title": "10 bazen en Nachtmerrieniveaus",
+     "text": "Ga naar binnen met een kerkersleutel en dring door tot eindeloze Nachtmerrieniveaus"
     },
     {
      "title": "De Afgrond",
      "text": "Een ketting van stenen tegen de klok, beloningen die groeien met de diepte"
     },
     {
-     "title": "Arena",
-     "text": "Vecht tegen andere spelers, maandelijkse seizoenen"
-    },
-    {
-     "title": "Golems",
-     "text": "Komen uit Golemeieren; elke golem die je hebt staat in de mijn en versterkt je met zijn vaardigheden"
-    },
-    {
-     "title": "Nachtmerrieniveaus",
-     "text": "Versla een baas om zijn eindeloze Nachtmerrieniveaus te openen, met een sterkere baas en grotere beloningen"
-    },
-    {
-     "title": "Contracten",
-     "text": "Maak de volgende run met opzet zwaarder en verdien meer essentie en pure essentie"
-    },
-    {
-     "title": "Muurinscripties",
-     "text": "Raadsels op de grotwand wijzen naar een verdieping waar een goudkristal wacht"
+     "title": "Arena-competities",
+     "text": "Vijf competities van Brons tot Diamant, elk met maximaal drie niveaus, maandelijkse seizoenen"
     }
    ]
   },
   "da": {
-   "short": "Grib din hakke, stig ned i dybet, og bliv rigdommens herre! 45 hakker, 270 færdigheder, bosser, Afgrunden, Arenaen, vejrbegivenheder og velsignelser. Din mine arbejder, selv når du ikke er der.",
+   "short": "Grib din hakke, og grav dig ned i dybet! 45 hakker, 270 færdigheder, kæledyr, golemmer, runer og sjæle, bosser, Afgrunden og Arena-ligaer. Gratis at spille, og din mine bliver ved med at arbejde, mens du er væk.",
    "features": [
     {
      "title": "45 hakker, 270 færdigheder",
@@ -540,6 +540,22 @@
     {
      "title": "8 aktive færdigheder",
      "text": "Forgren dem i færdighedstræet, byg din egen stil"
+    },
+    {
+     "title": "Runer og Runeruller",
+     "text": "Fem runer på hulevæggen; tegn ruller i hånden, og sæt dem på dine runer"
+    },
+    {
+     "title": "Sjæle og Ektoplasma",
+     "text": "Fem ånder i minen, der øger Malmsten, skade på svage punkter og offline-indtjening"
+    },
+    {
+     "title": "5 kæledyr og golemmer",
+     "text": "Kæledyrene hakker ved siden af dig; tilkaldte golemmer står i minen og giver buffs"
+    },
+    {
+     "title": "Bibliotek",
+     "text": "Åbn Elementium-kister, saml bøger, og giv dem flere stjerner på din hylde"
     },
     {
      "title": "Svagt punkt",
@@ -554,37 +570,21 @@
      "text": "To prestige-lag, valg der ændrer hvert løb"
     },
     {
-     "title": "10 bosser",
-     "text": "Gå ind med en fangekældernøgle, vind før tiden løber ud"
+     "title": "10 bosser og Mareridtstrin",
+     "text": "Gå ind med en fangekældernøgle, og kæmp dig videre ind i endeløse Mareridtstrin"
     },
     {
      "title": "Afgrunden",
      "text": "En kæde af sten på tid, belønninger der vokser med dybden"
     },
     {
-     "title": "Arena",
-     "text": "Kæmp mod andre spillere, månedlige sæsoner"
-    },
-    {
-     "title": "Golemmer",
-     "text": "Klækkes af Golem-æg; hver golem du ejer står i minen og styrker dig med sine evner"
-    },
-    {
-     "title": "Mareridtstrin",
-     "text": "Besejr en boss for at åbne dens endeløse Mareridtstrin med stærkere boss og større belønninger"
-    },
-    {
-     "title": "Kontrakter",
-     "text": "Gør næste runde sværere med vilje og tjen mere essens og ren essens"
-    },
-    {
-     "title": "Vægindskrifter",
-     "text": "Gåder på hulevæggen peger på en etage, hvor en guldkrystal venter"
+     "title": "Arena-ligaer",
+     "text": "Fem ligaer fra Bronze til Diamant, op til tre trin i hver, månedlige sæsoner"
     }
    ]
   },
   "no": {
-   "short": "Grip hakka, gå ned i dypet og bli rikdommens herre! 45 hakker, 270 ferdigheter, bosser, Avgrunnen, Arenaen, værhendelser og velsignelser. Gruven din jobber selv når du ikke er der.",
+   "short": "Grip hakka og grav deg ned i dypet! 45 hakker, 270 ferdigheter, kjæledyr, golemer, runer og sjeler, bosser, Avgrunnen og Arena-ligaer. Gratis å spille, og gruven din fortsetter å jobbe mens du er borte.",
    "features": [
     {
      "title": "45 hakker, 270 ferdigheter",
@@ -593,6 +593,22 @@
     {
      "title": "8 aktive ferdigheter",
      "text": "Forgren dem i ferdighetstreet, bygg din egen stil"
+    },
+    {
+     "title": "Runer og Runeruller",
+     "text": "Fem runer på huleveggen; tegn ruller for hånd og sett dem på runene dine"
+    },
+    {
+     "title": "Sjeler og Ektoplasma",
+     "text": "Fem ånder i gruven som øker Malmstein, skade mot svake punkter og offline-inntekt"
+    },
+    {
+     "title": "5 kjæledyr og golemer",
+     "text": "Kjæledyrene hakker ved siden av deg; tilkalte golemer står i gruven og gir buffs"
+    },
+    {
+     "title": "Bibliotek",
+     "text": "Åpne Elementium-kister, samle bøker og gi dem flere stjerner i bokhylla di"
     },
     {
      "title": "Svakt punkt",
@@ -607,37 +623,21 @@
      "text": "To prestisjelag, valg som endrer hver runde"
     },
     {
-     "title": "10 bosser",
-     "text": "Gå inn med en fangehullsnøkkel, vinn før tiden renner ut"
+     "title": "10 bosser og Marerittnivåer",
+     "text": "Gå inn med en fangehullsnøkkel og kjemp deg videre inn i endeløse Marerittnivåer"
     },
     {
      "title": "Avgrunnen",
      "text": "En kjede av steiner på tid, belønninger som vokser med dybden"
     },
     {
-     "title": "Arena",
-     "text": "Kjemp mot andre spillere, månedlige sesonger"
-    },
-    {
-     "title": "Golemer",
-     "text": "Klekkes fra Golemegg; hver golem du eier står i gruven og styrker deg med evnene sine"
-    },
-    {
-     "title": "Marerittnivåer",
-     "text": "Beseire en boss for å åpne dens endeløse Marerittnivåer med sterkere boss og større belønninger"
-    },
-    {
-     "title": "Kontrakter",
-     "text": "Gjør neste runde vanskeligere med vilje og tjen mer essens og ren essens"
-    },
-    {
-     "title": "Veggskrift",
-     "text": "Gåter på huleveggen peker mot en etasje der en gullkrystall venter"
+     "title": "Arena-ligaer",
+     "text": "Fem ligaer fra Bronse til Diamant, opptil tre nivåer i hver, månedlige sesonger"
     }
    ]
   },
   "sv": {
-   "short": "Ta din hacka, gå ner i djupet och bli rikedomens herre! 45 hackor, 270 färdigheter, bossar, Avgrunden, Arenan, väderhändelser och välsignelser. Din gruva arbetar även när du inte är där.",
+   "short": "Ta din hacka och gräv dig ner i djupet! 45 hackor, 270 färdigheter, husdjur, golemer, runor och själar, bossar, Avgrunden och Arenaligor. Gratis att spela, och din gruva fortsätter arbeta medan du är borta.",
    "features": [
     {
      "title": "45 hackor, 270 färdigheter",
@@ -646,6 +646,22 @@
     {
      "title": "8 aktiva färdigheter",
      "text": "Förgrena dem i färdighetsträdet, bygg din egen stil"
+    },
+    {
+     "title": "Runor och Runrullar",
+     "text": "Fem runor på grottväggen; rita rullar för hand och sätt dem på dina runor"
+    },
+    {
+     "title": "Själar och Ektoplasma",
+     "text": "Fem andar i gruvan som stärker Malmsten, skada mot svaga punkter och offlineinkomst"
+    },
+    {
+     "title": "5 husdjur och golemer",
+     "text": "Husdjuren hackar bredvid dig; frammanade golemer står i gruvan och ger buffar"
+    },
+    {
+     "title": "Bibliotek",
+     "text": "Öppna Elementium-kistor, samla böcker och ge dem fler stjärnor i din bokhylla"
     },
     {
      "title": "Svag punkt",
@@ -660,37 +676,21 @@
      "text": "Två prestigelager, val som förändrar varje runda"
     },
     {
-     "title": "10 bossar",
-     "text": "Gå in med en fängelsehålsnyckel, vinn innan tiden tar slut"
+     "title": "10 bossar och Mardrömsnivåer",
+     "text": "Gå in med en fängelsehålsnyckel och ta dig sedan vidare in i oändliga Mardrömsnivåer"
     },
     {
      "title": "Avgrunden",
      "text": "En kedja av stenar på tid, belöningar som växer med djupet"
     },
     {
-     "title": "Arena",
-     "text": "Slåss mot andra spelare, månatliga säsonger"
-    },
-    {
-     "title": "Golemer",
-     "text": "Kläcks ur Golemägg; varje golem du äger står i gruvan och stärker dig med sina förmågor"
-    },
-    {
-     "title": "Mardrömsnivåer",
-     "text": "Besegra en boss för att öppna dess oändliga Mardrömsnivåer med starkare boss och större belöningar"
-    },
-    {
-     "title": "Kontrakt",
-     "text": "Gör nästa runda svårare med flit och tjäna mer essens och ren essens"
-    },
-    {
-     "title": "Väggskrifter",
-     "text": "Gåtor på grottväggen pekar mot en våning där en guldkristall väntar"
+     "title": "Arenaligor",
+     "text": "Fem ligor från Brons till Diamant, upp till tre nivåer i varje, månatliga säsonger"
     }
    ]
   },
   "fi": {
-   "short": "Tartu hakkuun, laskeudu syvyyksiin ja ryhdy rikkauksien herraksi! 45 hakkua, 270 taitoa, pomoja, Syvyys, Areena, sääilmiöitä ja siunauksia. Kaivoksesi tekee töitä silloinkin, kun et ole paikalla.",
+   "short": "Tartu hakkuun ja kaiva tiesi syvyyksiin! 45 hakkua, 270 taitoa, lemmikkejä, golemeja, riimuja ja sieluja, pomoja, Syvyys ja Areenan liigat. Ilmainen pelata, ja kaivoksesi tekee töitä silloinkin, kun olet poissa.",
    "features": [
     {
      "title": "45 hakkua, 270 taitoa",
@@ -699,6 +699,22 @@
     {
      "title": "8 aktiivista taitoa",
      "text": "Haarauta ne taitopuussa, rakenna oma tyylisi"
+    },
+    {
+     "title": "Riimut ja Riimukääröt",
+     "text": "Viisi riimua luolan seinällä; piirrä kääröt käsin ja liitä ne riimuihisi"
+    },
+    {
+     "title": "Sielut ja Ektoplasma",
+     "text": "Viisi aavetta kaivoksessa, jotka kasvattavat Malmikiveä, heikon kohdan vahinkoa ja offline-tuloja"
+    },
+    {
+     "title": "5 lemmikkiä ja golemit",
+     "text": "Lemmikit louhivat vierelläsi; kutsutut golemit seisovat kaivoksessa ja antavat vahvistuksia"
+    },
+    {
+     "title": "Kirjasto",
+     "text": "Avaa Elementium-arkkuja, kerää kirjoja ja nosta niiden tähtiä hyllyssäsi"
     },
     {
      "title": "Heikko kohta",
@@ -713,37 +729,21 @@
      "text": "Kaksi prestiisitasoa ja valintoja, jotka muuttavat jokaisen kierroksen"
     },
     {
-     "title": "10 pomoa",
-     "text": "Astu sisään tyrmän avaimella, voita ennen kuin aika loppuu"
+     "title": "10 pomoa ja Painajaistasot",
+     "text": "Astu sisään tyrmän avaimella ja jatka loputtomille Painajaistasoille"
     },
     {
      "title": "Syvyys",
      "text": "Aikaa vastaan kulkeva kiviketju, syvyyden mukana kasvavat palkinnot"
     },
     {
-     "title": "Areena",
-     "text": "Taistele muita pelaajia vastaan, kuukausittaiset kaudet"
-    },
-    {
-     "title": "Golemit",
-     "text": "Kuoriutuvat Golemmunista; jokainen omistamasi golem seisoo kaivoksessa ja vahvistaa sinua taidoillaan"
-    },
-    {
-     "title": "Painajaistasot",
-     "text": "Voita pomo avataksesi sen loputtomat Painajaistasot: vahvempi pomo ja isommat palkinnot"
-    },
-    {
-     "title": "Sopimukset",
-     "text": "Tee seuraavasta kierroksesta tahallaan vaikeampi ja ansaitse enemmän essenssiä ja puhdasta essenssiä"
-    },
-    {
-     "title": "Seinäkirjoitukset",
-     "text": "Luolan seinän arvoitukset vievät kerrokseen, jossa kultakristalli odottaa"
+     "title": "Areenan liigat",
+     "text": "Viisi liigaa Pronssista Timanttiin, kussakin enintään kolme tasoa, kuukausittaiset kaudet"
     }
    ]
   },
   "pl": {
-   "short": "Chwyć kilof, zejdź w głąb i zostań panem bogactwa! 45 kilofów, 270 umiejętności, bossowie, Otchłań, Arena, zjawiska pogodowe i błogosławieństwa. Twoja kopalnia pracuje nawet wtedy, gdy cię nie ma.",
+   "short": "Chwyć kilof i kop w głąb! 45 kilofów, 270 umiejętności, pupile, golemy, runy i dusze, bossowie, Otchłań i ligi Areny. Free to play, a twoja kopalnia pracuje dalej, nawet gdy cię nie ma.",
    "features": [
     {
      "title": "45 kilofów, 270 umiejętności",
@@ -752,6 +752,22 @@
     {
      "title": "8 aktywnych umiejętności",
      "text": "Rozwijaj je w Drzewku umiejętności, stwórz swój styl"
+    },
+    {
+     "title": "Runy i runiczne zwoje",
+     "text": "Pięć run na ścianie jaskini; rysuj zwoje ręcznie i nakładaj je na runy"
+    },
+    {
+     "title": "Dusze i ektoplazma",
+     "text": "Pięć duchów w kopalni, które zwiększają Kamień rudy, obrażenia w słaby punkt i dochód offline"
+    },
+    {
+     "title": "5 pupili i golemy",
+     "text": "Pupile kopią u twojego boku; przyzwane golemy stoją w kopalni i rzucają wzmocnienia"
+    },
+    {
+     "title": "Biblioteka",
+     "text": "Otwieraj skrzynie za Elementium, zbieraj księgi i podnoś ich gwiazdki na swojej półce"
     },
     {
      "title": "Słaby punkt",
@@ -766,37 +782,21 @@
      "text": "Dwie warstwy prestiżu, wybory zmieniające każdą rozgrywkę"
     },
     {
-     "title": "10 bossów",
-     "text": "Wejdź z kluczem do lochu, wygraj przed końcem czasu"
+     "title": "10 bossów i poziomy Koszmaru",
+     "text": "Wejdź z kluczem do lochu, a potem schodź w nieskończone poziomy Koszmaru"
     },
     {
      "title": "Otchłań",
      "text": "Łańcuch kamieni na czas, nagrody rosnące z głębokością"
     },
     {
-     "title": "Arena",
-     "text": "Walki z innymi graczami, comiesięczne sezony"
-    },
-    {
-     "title": "Golemy",
-     "text": "Wykluwają się z Jaj golema; każdy posiadany golem stoi w kopalni i wzmacnia cię swoimi umiejętnościami"
-    },
-    {
-     "title": "Poziomy Koszmaru",
-     "text": "Pokonaj bossa, by otworzyć jego nieskończone poziomy Koszmaru z silniejszym bossem i większymi nagrodami"
-    },
-    {
-     "title": "Kontrakty",
-     "text": "Celowo utrudnij następne podejście i zdobywaj więcej Esencji i Czystej Esencji"
-    },
-    {
-     "title": "Napisy na ścianach",
-     "text": "Zagadki na ścianie jaskini wskazują piętro, na którym czeka złoty kryształ"
+     "title": "Ligi Areny",
+     "text": "Pięć lig od Brązowej po Diamentową, do trzech dywizji w każdej, comiesięczne sezony"
     }
    ]
   },
   "cs": {
-   "short": "Popadni krumpáč, sestup do hlubin a staň se pánem bohatství! 45 krumpáčů, 270 dovedností, bossové, Propast, Aréna, počasí a požehnání. Tvůj důl pracuje, i když nejsi u hry.",
+   "short": "Popadni krumpáč a prokopej se do hlubin! 45 krumpáčů, 270 dovedností, mazlíčci, golemové, runy a duše, bossové, Propast a ligy Arény. Hra zdarma a tvůj důl pracuje, i když nejsi u hry.",
    "features": [
     {
      "title": "45 krumpáčů, 270 dovedností",
@@ -805,6 +805,22 @@
     {
      "title": "8 aktivních dovedností",
      "text": "Rozvětvuj je ve stromu dovedností, vytvoř si vlastní styl"
+    },
+    {
+     "title": "Runy a Runové svitky",
+     "text": "Pět run na stěně jeskyně; kresli svitky ručně a nasazuj je na své runy"
+    },
+    {
+     "title": "Duše a Ektoplazma",
+     "text": "Pět duchů v dole, kteří zvyšují Rudný kámen, poškození slabých míst a offline výdělky"
+    },
+    {
+     "title": "5 mazlíčků a golemové",
+     "text": "Mazlíčci kopou vedle tebe; vyvolaní golemové stojí v dole a dávají posílení"
+    },
+    {
+     "title": "Knihovna",
+     "text": "Otevírej truhly s Elementiem, sbírej knihy a zvyšuj jejich hvězdy na své polici"
     },
     {
      "title": "Slabé místo",
@@ -819,37 +835,21 @@
      "text": "Dvě vrstvy prestiže a volby, které mění každou hru"
     },
     {
-     "title": "10 bossů",
-     "text": "Vstup s klíčem od kobky, vyhraj dřív, než vyprší čas"
+     "title": "10 bossů a stupně Noční můry",
+     "text": "Vstup s klíčem od kobky a pak se probojuj do nekonečných stupňů Noční můry"
     },
     {
      "title": "Propast",
      "text": "Řetěz kamenů na čas, odměny rostoucí s hloubkou"
     },
     {
-     "title": "Aréna",
-     "text": "Souboje s ostatními hráči, měsíční sezóny"
-    },
-    {
-     "title": "Golemové",
-     "text": "Líhnou se z Golemích vajec; každý tvůj golem stojí v dole a posiluje tě svými schopnostmi"
-    },
-    {
-     "title": "Stupně Noční můry",
-     "text": "Poraz bosse a otevři jeho nekonečné stupně Noční můry se silnějším bossem a většími odměnami"
-    },
-    {
-     "title": "Smlouvy",
-     "text": "Schválně si ztiž další běh a získej víc esence a čisté esence"
-    },
-    {
-     "title": "Nápisy na stěnách",
-     "text": "Hádanky na stěně jeskyně ukazují na patro, kde čeká zlatý krystal"
+     "title": "Ligy Arény",
+     "text": "Pět lig od Bronzu po Diamant, v každé až tři stupně, měsíční sezóny"
     }
    ]
   },
   "hu": {
-   "short": "Ragadd meg a csákányt, ereszkedj a mélybe, és légy a gazdagság ura! 45 csákány, 270 képesség, főellenségek, a Szakadék, az Aréna, időjárási események és áldások. A bányád akkor is dolgozik, amikor nem vagy ott.",
+   "short": "Ragadd meg a csákányt, és áss le a mélybe! 45 csákány, 270 képesség, kedvencek, gólemek, rúnák és lelkek, főellenségek, a Szakadék és az Aréna ligái. Ingyenesen játszható, és a bányád akkor is dolgozik, amikor nem vagy ott.",
    "features": [
     {
      "title": "45 csákány, 270 képesség",
@@ -858,6 +858,22 @@
     {
      "title": "8 aktív képesség",
      "text": "Ágaztasd el őket a képességfában, alakítsd ki a saját stílusod"
+    },
+    {
+     "title": "Rúnák és Rúnatekercsek",
+     "text": "Öt rúna a barlang falán; rajzolj tekercseket kézzel, és tedd őket a rúnáidra"
+    },
+    {
+     "title": "Lelkek és Ektoplazma",
+     "text": "Öt szellem a bányában, amely növeli az Érckövet, a gyenge pontra mért sebzést és az offline bevételt"
+    },
+    {
+     "title": "5 kedvenc és gólemek",
+     "text": "A kedvencek melletted bányásznak; az idézett gólemek a bányában állnak és erősítéseket adnak"
+    },
+    {
+     "title": "Könyvtár",
+     "text": "Nyiss Elementium-ládákat, gyűjts könyveket, és növeld a csillagaikat a polcodon"
     },
     {
      "title": "Gyenge pont",
@@ -872,37 +888,21 @@
      "text": "Két presztízsréteg, minden futást megváltoztató döntések"
     },
     {
-     "title": "10 főellenség",
-     "text": "Lépj be tömlöckulccsal, győzz, mielőtt lejár az idő"
+     "title": "10 főellenség és Rémálom-fokozatok",
+     "text": "Lépj be tömlöckulccsal, majd törj előre a végtelen Rémálom-fokozatokba"
     },
     {
      "title": "A Szakadék",
      "text": "Időre szóló kőlánc, a mélységgel növekvő jutalmak"
     },
     {
-     "title": "Aréna",
-     "text": "Harc más játékosok ellen, havi szezonok"
-    },
-    {
-     "title": "Gólemek",
-     "text": "Gólemtojásból kelnek ki; minden gólemed ott áll a bányában, és a képességeivel erősít"
-    },
-    {
-     "title": "Rémálom-fokozatok",
-     "text": "Győzz le egy bosst, és megnyílnak a végtelen Rémálom-fokozatai erősebb bosszal és nagyobb jutalommal"
-    },
-    {
-     "title": "Szerződések",
-     "text": "Nehezítsd meg szándékosan a következő kört, és szerezz több esszenciát és tiszta esszenciát"
-    },
-    {
-     "title": "Falfeliratok",
-     "text": "A barlang falán lévő rejtvények egy emeletre vezetnek, ahol aranykristály vár"
+     "title": "Aréna ligák",
+     "text": "Öt liga a Bronztól a Gyémántig, mindegyikben legfeljebb három fokozat, havi szezonok"
     }
    ]
   },
   "ro": {
-   "short": "Ia-ți târnăcopul, coboară în adâncuri și devino stăpânul bogăției! 45 de târnăcoape, 270 de abilități, boși, Abisul, Arena, fenomene meteo și binecuvântări. Mina ta lucrează chiar și când nu ești acolo.",
+   "short": "Ia-ți târnăcopul și sapă spre adâncuri! 45 de târnăcoape, 270 de abilități, animăluțe, golemi, rune și suflete, boși, Abisul și ligile Arenei. Gratuit, iar mina ta lucrează și când nu ești acolo.",
    "features": [
     {
      "title": "45 de târnăcoape, 270 de abilități",
@@ -911,6 +911,22 @@
     {
      "title": "8 abilități active",
      "text": "Ramifică-le în arborele de abilități, creează-ți stilul"
+    },
+    {
+     "title": "Rune și Pergamente de rună",
+     "text": "Cinci rune pe peretele peșterii; desenează pergamente de mână și pune-le pe rune"
+    },
+    {
+     "title": "Suflete și Ectoplasmă",
+     "text": "Cinci fantome în mină care cresc Piatra de minereu, daunele pe punctul slab și câștigurile offline"
+    },
+    {
+     "title": "5 animăluțe și golemi",
+     "text": "Animăluțele sapă lângă tine; golemii invocați stau în mină și oferă bonusuri"
+    },
+    {
+     "title": "Biblioteca",
+     "text": "Deschide cufere de Elementium, colecționează cărți și crește-le stelele pe raftul tău"
     },
     {
      "title": "Punctul slab",
@@ -925,37 +941,21 @@
      "text": "Două straturi de prestigiu, alegeri care schimbă fiecare joc"
     },
     {
-     "title": "10 boși",
-     "text": "Intră cu o cheie de temniță, câștigă înainte să expire timpul"
+     "title": "10 boși și treptele Coșmar",
+     "text": "Intră cu o cheie de temniță, apoi avansează în treptele Coșmar nesfârșite"
     },
     {
      "title": "Abisul",
      "text": "Un lanț de pietre contra cronometru, recompense care cresc cu adâncimea"
     },
     {
-     "title": "Arena",
-     "text": "Lupte cu alți jucători, sezoane lunare"
-    },
-    {
-     "title": "Golemi",
-     "text": "Ies din Ouă de golem; fiecare golem pe care îl ai stă în mină și te întărește cu abilitățile sale"
-    },
-    {
-     "title": "Treptele Coșmar",
-     "text": "Învinge un boss ca să-i deschizi treptele Coșmar nesfârșite, cu boss mai puternic și recompense mai mari"
-    },
-    {
-     "title": "Contracte",
-     "text": "Fă intenționat următoarea tură mai grea și câștigă mai multă esență și esență pură"
-    },
-    {
-     "title": "Inscripții pe pereți",
-     "text": "Ghicitorile de pe peretele peșterii arată un etaj unde te așteaptă un cristal de aur"
+     "title": "Ligile Arenei",
+     "text": "Cinci ligi de la Bronz la Diamant, cel mult trei trepte fiecare, sezoane lunare"
     }
    ]
   },
   "bg": {
-   "short": "Грабни кирката, слез в дълбините и стани господар на богатството! 45 кирки, 270 умения, босове, Бездната, Арената, метеорологични явления и благословии. Мината ти работи дори когато те няма.",
+   "short": "Грабни кирката и копай към дълбините! 45 кирки, 270 умения, любимци, големи, руни и души, босове, Бездната и лигите на Арената. Безплатна игра, а мината ти работи дори когато те няма.",
    "features": [
     {
      "title": "45 кирки, 270 умения",
@@ -964,6 +964,22 @@
     {
      "title": "8 активни умения",
      "text": "Разклонявай ги в дървото на уменията, създай свой стил"
+    },
+    {
+     "title": "Руни и Рунически свитъци",
+     "text": "Пет руни на стената на пещерата; рисувай свитъци на ръка и ги поставяй на руните си"
+    },
+    {
+     "title": "Души и Ектоплазма",
+     "text": "Пет призрака в мината, които увеличават Рудоносния камък, щетите по слабото място и офлайн печалбите"
+    },
+    {
+     "title": "5 любимци и големи",
+     "text": "Любимците копаят до теб; призованите големи стоят в мината и те подсилват"
+    },
+    {
+     "title": "Библиотека",
+     "text": "Отваряй сандъци с Елементиум, събирай книги и вдигай звездите им на рафта си"
     },
     {
      "title": "Слабо място",
@@ -978,37 +994,21 @@
      "text": "Два слоя престиж и избори, които променят всяка игра"
     },
     {
-     "title": "10 боса",
-     "text": "Влез с ключ за тъмницата, победи преди времето да изтече"
+     "title": "10 боса и нива на Кошмара",
+     "text": "Влез с ключ за тъмницата, после навлез в безкрайните нива на Кошмара"
     },
     {
      "title": "Бездната",
      "text": "Верига от камъни срещу времето, награди, които растат с дълбочината"
     },
     {
-     "title": "Арена",
-     "text": "Битки срещу други играчи, месечни сезони"
-    },
-    {
-     "title": "Големи",
-     "text": "Излюпват се от Яйца на голем; всеки твой голем стои в мината и те подсилва с уменията си"
-    },
-    {
-     "title": "Нива на Кошмара",
-     "text": "Победи бос, за да отключиш безкрайните му нива на Кошмара с по-силен бос и по-големи награди"
-    },
-    {
-     "title": "Договори",
-     "text": "Направи нарочно следващия рунд по-труден и печели повече есенция и чиста есенция"
-    },
-    {
-     "title": "Надписи по стените",
-     "text": "Гатанки по стената на пещерата сочат етаж, където те чака златен кристал"
+     "title": "Лиги на Арената",
+     "text": "Пет лиги от Бронз до Диамант, до три нива във всяка, месечни сезони"
     }
    ]
   },
   "el": {
-   "short": "Πιάσε την αξίνα σου, κατέβα στα βάθη και γίνε ο άρχοντας του πλούτου! 45 αξίνες, 270 ικανότητες, αρχηγοί, η Άβυσσος, η Αρένα, καιρικά φαινόμενα και ευλογίες. Το ορυχείο σου δουλεύει ακόμη κι όταν λείπεις.",
+   "short": "Πιάσε την αξίνα σου και σκάψε στα βάθη! 45 αξίνες, 270 ικανότητες, κατοικίδια, γκόλεμ, ρούνοι και ψυχές, αρχηγοί, η Άβυσσος και πρωταθλήματα Αρένας. Δωρεάν, και το ορυχείο σου δουλεύει ακόμη κι όταν λείπεις.",
    "features": [
     {
      "title": "45 αξίνες, 270 ικανότητες",
@@ -1017,6 +1017,22 @@
     {
      "title": "8 ενεργές ικανότητες",
      "text": "Διακλάδωσέ τες στο δέντρο ικανοτήτων, φτιάξε το δικό σου στυλ"
+    },
+    {
+     "title": "Ρούνοι και Πάπυροι Ρούνων",
+     "text": "Πέντε ρούνοι στον τοίχο της σπηλιάς· σχεδίασε παπύρους με το χέρι και βάλε τους στους ρούνους σου"
+    },
+    {
+     "title": "Ψυχές και Εκτόπλασμα",
+     "text": "Πέντε φαντάσματα στο ορυχείο που ενισχύουν την Πέτρα Μεταλλεύματος, τη ζημιά στο αδύναμο σημείο και τα κέρδη εκτός σύνδεσης"
+    },
+    {
+     "title": "5 κατοικίδια και γκόλεμ",
+     "text": "Τα κατοικίδια σκάβουν δίπλα σου· τα γκόλεμ που καλείς στέκονται στο ορυχείο και δίνουν ενισχύσεις"
+    },
+    {
+     "title": "Βιβλιοθήκη",
+     "text": "Άνοιξε σεντούκια με Elementium, συλλέξε βιβλία και ανέβασε τα αστέρια τους στο ράφι σου"
     },
     {
      "title": "Αδύναμο σημείο",
@@ -1031,37 +1047,21 @@
      "text": "Δύο επίπεδα prestige, επιλογές που αλλάζουν κάθε παιχνίδι"
     },
     {
-     "title": "10 αρχηγοί",
-     "text": "Μπες με κλειδί μπουντρουμιού, νίκησε πριν τελειώσει ο χρόνος"
+     "title": "10 αρχηγοί και βαθμίδες Εφιάλτη",
+     "text": "Μπες με κλειδί μπουντρουμιού και προχώρα στις ατελείωτες βαθμίδες Εφιάλτη"
     },
     {
      "title": "Η Άβυσσος",
      "text": "Αλυσίδα από πέτρες με χρονόμετρο, ανταμοιβές που μεγαλώνουν με το βάθος"
     },
     {
-     "title": "Αρένα",
-     "text": "Μάχες με άλλους παίκτες, μηνιαίες σεζόν"
-    },
-    {
-     "title": "Γκόλεμ",
-     "text": "Εκκολάπτονται από Αυγά γκόλεμ· κάθε γκόλεμ που έχεις στέκεται στο ορυχείο και σε δυναμώνει με τις ικανότητές του"
-    },
-    {
-     "title": "Βαθμίδες Εφιάλτη",
-     "text": "Νίκησε ένα αφεντικό για να ανοίξεις τις ατελείωτες βαθμίδες Εφιάλτη του, με δυνατότερο αφεντικό και μεγαλύτερες ανταμοιβές"
-    },
-    {
-     "title": "Συμβόλαια",
-     "text": "Κάνε επίτηδες τον επόμενο γύρο πιο δύσκολο και κέρδισε περισσότερη Ουσία και Καθαρή Ουσία"
-    },
-    {
-     "title": "Επιγραφές στους τοίχους",
-     "text": "Γρίφοι στον τοίχο της σπηλιάς δείχνουν έναν όροφο όπου περιμένει ένας χρυσός κρύσταλλος"
+     "title": "Πρωταθλήματα Αρένας",
+     "text": "Πέντε πρωταθλήματα από το Χάλκινο ως το Διαμαντένιο, έως τρεις κατηγορίες το καθένα, μηνιαίες σεζόν"
     }
    ]
   },
   "ru": {
-   "short": "Хватай кирку, спускайся в глубины и стань повелителем богатства! 45 кирок, 270 навыков, боссы, Бездна, Арена, погодные явления и благословения. Твоя шахта работает, даже когда тебя нет.",
+   "short": "Хватай кирку и копай вглубь! 45 кирок, 270 навыков, питомцы, големы, руны и души, боссы, Бездна и лиги Арены. Free to play, а твоя шахта продолжает работать, даже когда тебя нет.",
    "features": [
     {
      "title": "45 кирок, 270 навыков",
@@ -1070,6 +1070,22 @@
     {
      "title": "8 активных навыков",
      "text": "Развивай их в Дереве навыков, создай свой стиль"
+    },
+    {
+     "title": "Руны и рунические свитки",
+     "text": "Пять рун на стене пещеры; рисуй свитки от руки и накладывай их на руны"
+    },
+    {
+     "title": "Души и эктоплазма",
+     "text": "Пять призраков в шахте, которые увеличивают рудный камень, урон по слабому месту и офлайн-доход"
+    },
+    {
+     "title": "5 питомцев и големы",
+     "text": "Питомцы копают рядом с тобой; призванные големы стоят в шахте и накладывают усиления"
+    },
+    {
+     "title": "Библиотека",
+     "text": "Открывай сундуки за Elementium, собирай книги и повышай их звёзды на своей полке"
     },
     {
      "title": "Слабое место",
@@ -1084,37 +1100,21 @@
      "text": "Два слоя престижа и выбор, меняющий каждый забег"
     },
     {
-     "title": "10 боссов",
-     "text": "Войди с ключом подземелья, победи, пока не вышло время"
+     "title": "10 боссов и уровни Кошмара",
+     "text": "Войди с ключом подземелья, а затем пробивайся через бесконечные уровни Кошмара"
     },
     {
      "title": "Бездна",
      "text": "Цепочка камней на время, награды растут с глубиной"
     },
     {
-     "title": "Арена",
-     "text": "Сражения с другими игроками, ежемесячные сезоны"
-    },
-    {
-     "title": "Големы",
-     "text": "Вылупляются из Яиц голема; каждый ваш голем стоит в шахте и усиливает вас своими умениями"
-    },
-    {
-     "title": "Уровни Кошмара",
-     "text": "Победите босса, чтобы открыть его бесконечные уровни Кошмара с более сильным боссом и крупными наградами"
-    },
-    {
-     "title": "Контракты",
-     "text": "Нарочно усложните следующий забег и получайте больше Эссенции и Чистой эссенции"
-    },
-    {
-     "title": "Надписи на стенах",
-     "text": "Загадки на стене пещеры указывают на этаж, где ждёт золотой кристалл"
+     "title": "Лиги Арены",
+     "text": "Пять лиг от Бронзовой до Алмазной, до трёх дивизионов в каждой, ежемесячные сезоны"
     }
    ]
   },
   "uk": {
-   "short": "Хапай кирку, спускайся в глибини й стань володарем багатства! 45 кирок, 270 навичок, боси, Безодня, Арена, погодні явища та благословення. Твоя шахта працює, навіть коли тебе немає.",
+   "short": "Хапай кирку й прокопуйся в глибини! 45 кирок, 270 навичок, улюбленці, големи, руни й душі, боси, Безодня та ліги Арени. Гра безкоштовна, а твоя шахта працює, навіть коли тебе немає.",
    "features": [
     {
      "title": "45 кирок, 270 навичок",
@@ -1123,6 +1123,22 @@
     {
      "title": "8 активних навичок",
      "text": "Розвивай їх у Дереві умінь, створи свій стиль"
+    },
+    {
+     "title": "Руни та Рунічні сувої",
+     "text": "П'ять рун на стіні печери; малюй сувої власноруч і вставляй їх у руни"
+    },
+    {
+     "title": "Душі та Ектоплазма",
+     "text": "П'ять привидів у шахті, що посилюють Рудний Камінь, шкоду по слабкому місцю та офлайн-дохід"
+    },
+    {
+     "title": "5 улюбленців і големи",
+     "text": "Улюбленці копають поруч із тобою; закликані големи стоять у шахті й дають підсилення"
+    },
+    {
+     "title": "Бібліотека",
+     "text": "Відкривай скрині за Elementium, збирай книги й підвищуй їхні зірки на своїй полиці"
     },
     {
      "title": "Слабке місце",
@@ -1137,37 +1153,21 @@
      "text": "Два шари престижу й вибір, що змінює кожен забіг"
     },
     {
-     "title": "10 босів",
-     "text": "Увійди з ключем підземелля, переможи, доки не скінчився час"
+     "title": "10 босів і рівні Кошмару",
+     "text": "Увійди з ключем підземелля, а далі прорвись у нескінченні рівні Кошмару"
     },
     {
      "title": "Безодня",
      "text": "Ланцюг каменів на час, нагороди ростуть із глибиною"
     },
     {
-     "title": "Арена",
-     "text": "Бої з іншими гравцями, щомісячні сезони"
-    },
-    {
-     "title": "Големи",
-     "text": "Вилуплюються з Яєць голема; кожен ваш голем стоїть у шахті й посилює вас своїми вміннями"
-    },
-    {
-     "title": "Рівні Кошмару",
-     "text": "Переможіть боса, щоб відкрити його нескінченні рівні Кошмару з сильнішим босом і більшими нагородами"
-    },
-    {
-     "title": "Контракти",
-     "text": "Навмисно ускладніть наступний забіг і отримуйте більше Есенції та Чистої есенції"
-    },
-    {
-     "title": "Написи на стінах",
-     "text": "Загадки на стіні печери вказують на поверх, де чекає золотий кристал"
+     "title": "Ліги Арени",
+     "text": "П'ять ліг від Бронзової до Діамантової, до трьох дивізіонів у кожній, щомісячні сезони"
     }
    ]
   },
   "zh_hans": {
-   "short": "拿起镐子，深入地底，成为财富的主宰！45 把镐子、270 个技能、首领、深渊、竞技场、天气事件和祝福。即使你不在，矿山也会继续运作。",
+   "short": "拿起镐子，向地底深处挖掘！45 把镐子、270 个技能、宠物、魔像、符文与灵魂、首领、深渊和竞技场联赛。免费游玩，即使你不在，矿山也会继续运作。",
    "features": [
     {
      "title": "45 把镐子、270 个技能",
@@ -1176,6 +1176,22 @@
     {
      "title": "8 个主动技能",
      "text": "在技能树中分支发展，打造自己的风格"
+    },
+    {
+     "title": "符文与符文卷轴",
+     "text": "洞壁上的五个符文；亲手描摹卷轴并装备到符文上"
+    },
+    {
+     "title": "灵魂与灵质",
+     "text": "矿山中的五个幽灵，提升矿石结晶、弱点伤害和离线收益"
+    },
+    {
+     "title": "5 只宠物与魔像",
+     "text": "宠物在你身旁挖矿；召唤的魔像站在矿山里施加增益"
+    },
+    {
+     "title": "图书馆",
+     "text": "开启 Elementium 书箱，收集书籍，在书架上提升它们的星级"
     },
     {
      "title": "弱点",
@@ -1190,37 +1206,21 @@
      "text": "两层声望系统，每局都不同的选择"
     },
     {
-     "title": "10 位首领",
-     "text": "用地下城钥匙进入，在时间耗尽前取胜"
+     "title": "10 位首领与噩梦层级",
+     "text": "用地下城钥匙进入，然后挑战无尽的噩梦层级"
     },
     {
      "title": "深渊",
      "text": "限时岩石链，奖励随深度增长"
     },
     {
-     "title": "竞技场",
-     "text": "与其他玩家对战，月度赛季"
-    },
-    {
-     "title": "魔像",
-     "text": "从魔像蛋中孵化；你拥有的每个魔像都会站在矿井里，用技能为你增益"
-    },
-    {
-     "title": "噩梦层级",
-     "text": "击败首领即可开启它无尽的噩梦层级，首领更强，奖励更丰厚"
-    },
-    {
-     "title": "契约",
-     "text": "主动让下一轮更难，赚取更多精华和纯净精华"
-    },
-    {
-     "title": "墙上铭文",
-     "text": "洞壁上的谜题会指向一个藏着金水晶的楼层"
+     "title": "竞技场联赛",
+     "text": "从青铜到钻石的五个联赛，每个联赛最多三个段位，月度赛季"
     }
    ]
   },
   "zh_hant": {
-   "short": "拿起鎬子，深入地底，成為財富的主宰！45 把鎬子、270 個技能、首領、深淵、競技場、天氣事件和祝福。即使你不在，礦山也會繼續運作。",
+   "short": "拿起鎬子，向地底深處挖掘！45 把鎬子、270 個技能、寵物、魔像、符文與靈魂、首領、深淵和競技場聯賽。免費遊玩，即使你不在，礦山也會繼續運作。",
    "features": [
     {
      "title": "45 把鎬子、270 個技能",
@@ -1229,6 +1229,22 @@
     {
      "title": "8 個主動技能",
      "text": "在技能樹中分支發展，打造自己的風格"
+    },
+    {
+     "title": "符文與符文卷軸",
+     "text": "洞壁上的五個符文；親手描摹卷軸並裝備到符文上"
+    },
+    {
+     "title": "靈魂與靈質",
+     "text": "礦山中的五個幽靈，提升礦石結晶、弱點傷害和離線收益"
+    },
+    {
+     "title": "5 隻寵物與魔像",
+     "text": "寵物在你身旁挖礦；召喚的魔像站在礦山裡施加增益"
+    },
+    {
+     "title": "圖書館",
+     "text": "開啟 Elementium 書箱，收集書籍，在書架上提升它們的星級"
     },
     {
      "title": "弱點",
@@ -1243,37 +1259,21 @@
      "text": "兩層聲望系統，每局都不同的選擇"
     },
     {
-     "title": "10 位首領",
-     "text": "用地城鑰匙進入，在時間耗盡前取勝"
+     "title": "10 位首領與噩夢層級",
+     "text": "用地城鑰匙進入，然後挑戰無盡的噩夢層級"
     },
     {
      "title": "深淵",
      "text": "限時岩石鏈，獎勵隨深度成長"
     },
     {
-     "title": "競技場",
-     "text": "與其他玩家對戰，每月賽季"
-    },
-    {
-     "title": "魔像",
-     "text": "從魔像蛋中孵化；你擁有的每個魔像都會站在礦坑裡，用技能為你增益"
-    },
-    {
-     "title": "噩夢層級",
-     "text": "擊敗首領即可開啟它無盡的噩夢層級，首領更強，獎勵更豐厚"
-    },
-    {
-     "title": "契約",
-     "text": "主動讓下一輪更難，賺取更多精華與純淨精華"
-    },
-    {
-     "title": "牆上銘文",
-     "text": "洞壁上的謎題會指向一個藏著金水晶的樓層"
+     "title": "競技場聯賽",
+     "text": "從青銅到鑽石的五個聯賽，每個聯賽最多三個段位，每月賽季"
     }
    ]
   },
   "ja": {
-   "short": "ツルハシを手に深層へ潜り、富の支配者になろう！45本のツルハシ、270のスキル、ボス、深淵、アリーナ、天候イベント、そして祝福。あなたがいない間も鉱山は働き続けます。",
+   "short": "ツルハシを手に、深層へ掘り進もう！45本のツルハシ、270のスキル、ペット、ゴーレム、ルーンとソウル、ボス、深淵、そしてアリーナのリーグ。基本プレイ無料で、あなたがいない間も鉱山は働き続けます。",
    "features": [
     {
      "title": "45本のツルハシ、270のスキル",
@@ -1282,6 +1282,22 @@
     {
      "title": "8つのアクティブスキル",
      "text": "スキルツリーで分岐させ、自分だけのスタイルを作りましょう"
+    },
+    {
+     "title": "ルーンとルーンの巻物",
+     "text": "洞窟の壁に5つのルーン。巻物を手で書き、ルーンに付けましょう"
+    },
+    {
+     "title": "ソウルとエクトプラズム",
+     "text": "鉱山に漂う5つの霊が、鉱石ストーン、弱点ダメージ、オフライン収入を強化"
+    },
+    {
+     "title": "5体のペットとゴーレム",
+     "text": "ペットは隣で採掘し、召喚したゴーレムは鉱山に並んでバフをかけます"
+    },
+    {
+     "title": "図書館",
+     "text": "Elementiumで宝箱を開け、本を集めて本棚でスターを上げましょう"
     },
     {
      "title": "弱点",
@@ -1296,37 +1312,21 @@
      "text": "2層のプレステージと、毎回の展開を変える選択"
     },
     {
-     "title": "10体のボス",
-     "text": "ダンジョンキーで挑み、制限時間内に勝利"
+     "title": "10体のボスと悪夢段階",
+     "text": "ダンジョンキーで挑み、終わりのない悪夢段階へ"
     },
     {
      "title": "深淵",
      "text": "時間制限つきの岩の連鎖、深さに応じて増える報酬"
     },
     {
-     "title": "アリーナ",
-     "text": "他のプレイヤーとの対戦、月間シーズン"
-    },
-    {
-     "title": "ゴーレム",
-     "text": "ゴーレムの卵から誕生。所持しているゴーレムはすべて鉱山に並び、スキルであなたを強化します"
-    },
-    {
-     "title": "悪夢段階",
-     "text": "ボスを倒すと終わりのない悪夢段階が開放。段階ごとにボスは強く、報酬は大きくなります"
-    },
-    {
-     "title": "契約",
-     "text": "次の周回をあえて難しくして、より多くのエッセンスと純粋なエッセンスを獲得"
-    },
-    {
-     "title": "壁の碑文",
-     "text": "洞窟の壁の謎が、金のクリスタルが待つ階層を指し示します"
+     "title": "アリーナのリーグ",
+     "text": "ブロンズからダイヤモンドまでの5リーグ、各最大3ディビジョン、月間シーズン"
     }
    ]
   },
   "ko": {
-   "short": "곡괭이를 들고 깊은 곳으로 내려가 부의 지배자가 되세요! 곡괭이 45개, 스킬 270개, 보스, 심연, 아레나, 날씨 이벤트와 축복. 당신이 없는 동안에도 광산은 계속 일합니다.",
+   "short": "곡괭이를 들고 깊은 곳으로 파고드세요! 곡괭이 45개, 스킬 270개, 펫, 골렘, 룬과 영혼, 보스, 심연, 아레나 리그까지. 무료 플레이이며, 당신이 없는 동안에도 광산은 계속 일합니다.",
    "features": [
     {
      "title": "곡괭이 45개, 스킬 270개",
@@ -1335,6 +1335,22 @@
     {
      "title": "액티브 스킬 8개",
      "text": "스킬 트리에서 분기시켜 나만의 스타일을 만드세요"
+    },
+    {
+     "title": "룬과 룬 두루마리",
+     "text": "동굴 벽의 룬 다섯 개. 두루마리를 직접 그려 룬에 장착하세요"
+    },
+    {
+     "title": "영혼과 엑토플라즘",
+     "text": "광산의 유령 다섯이 광석 스톤, 약점 피해, 오프라인 수입을 강화합니다"
+    },
+    {
+     "title": "펫 5마리와 골렘",
+     "text": "펫은 곁에서 채굴하고, 소환한 골렘은 광산에 서서 버프를 겁니다"
+    },
+    {
+     "title": "도서관",
+     "text": "Elementium 상자를 열어 책을 모으고 책장에서 별을 올리세요"
     },
     {
      "title": "약점",
@@ -1349,37 +1365,21 @@
      "text": "2단계 프레스티지와 매번 판을 바꾸는 선택"
     },
     {
-     "title": "보스 10명",
-     "text": "던전 열쇠로 입장해 제한 시간 안에 승리"
+     "title": "보스 10명과 악몽 단계",
+     "text": "던전 열쇠로 입장한 뒤 끝없는 악몽 단계에 도전"
     },
     {
      "title": "심연",
      "text": "시간제한 바위 사슬, 깊이에 따라 커지는 보상"
     },
     {
-     "title": "아레나",
-     "text": "다른 플레이어와의 대결, 월간 시즌"
-    },
-    {
-     "title": "골렘",
-     "text": "골렘 알에서 부화합니다. 보유한 모든 골렘이 광산에 서서 스킬로 당신을 강화합니다"
-    },
-    {
-     "title": "악몽 단계",
-     "text": "보스를 처치하면 끝없는 악몽 단계가 열립니다. 단계마다 보스는 강해지고 보상은 커집니다"
-    },
-    {
-     "title": "계약",
-     "text": "다음 회차를 일부러 어렵게 만들고 더 많은 정수와 순수한 정수를 얻으세요"
-    },
-    {
-     "title": "벽의 비문",
-     "text": "동굴 벽의 수수께끼가 금 수정이 기다리는 층을 가리킵니다"
+     "title": "아레나 리그",
+     "text": "브론즈부터 다이아몬드까지 5개 리그, 리그마다 최대 3개 디비전, 월간 시즌"
     }
    ]
   },
   "th": {
-   "short": "คว้าอีเต้อ ลงไปในส่วนลึก แล้วกลายเป็นเจ้าแห่งความมั่งคั่ง! อีเต้อ 45 อัน สกิล 270 อย่าง บอส เหวลึก อารีน่า ปรากฏการณ์สภาพอากาศ และพร เหมืองของคุณทำงานต่อแม้คุณไม่อยู่",
+   "short": "คว้าอีเต้อแล้วขุดลงสู่ส่วนลึก! อีเต้อ 45 อัน สกิล 270 อย่าง สัตว์เลี้ยง โกเลม รูนและวิญญาณ บอส เหวลึก และลีกอารีน่า เล่นฟรี และเหมืองของคุณทำงานต่อแม้คุณไม่อยู่",
    "features": [
     {
      "title": "อีเต้อ 45 อัน สกิล 270 อย่าง",
@@ -1388,6 +1388,22 @@
     {
      "title": "สกิลแอคทีฟ 8 อย่าง",
      "text": "แตกแขนงในผังสกิล สร้างสไตล์ของคุณเอง"
+    },
+    {
+     "title": "รูนและม้วนคัมภีร์รูน",
+     "text": "รูนห้าอันบนผนังถ้ำ วาดม้วนคัมภีร์ด้วยมือแล้วใส่ให้รูนของคุณ"
+    },
+    {
+     "title": "วิญญาณและเอ็กโตพลาซึม",
+     "text": "ผีห้าตนในเหมืองที่เพิ่มศิลาแร่ ความเสียหายจุดอ่อน และรายได้ออฟไลน์"
+    },
+    {
+     "title": "สัตว์เลี้ยง 5 ตัวและโกเลม",
+     "text": "สัตว์เลี้ยงขุดอยู่ข้างคุณ โกเลมที่อัญเชิญมายืนอยู่ในเหมืองและให้บัฟ"
+    },
+    {
+     "title": "ห้องสมุด",
+     "text": "เปิดหีบด้วย Elementium สะสมหนังสือ และเพิ่มดาวให้หนังสือบนชั้นของคุณ"
     },
     {
      "title": "จุดอ่อน",
@@ -1402,37 +1418,21 @@
      "text": "ระบบเพรสทีจสองชั้น และตัวเลือกที่เปลี่ยนทุกรอบ"
     },
     {
-     "title": "บอส 10 ตัว",
-     "text": "เข้าด้วยกุญแจดันเจี้ยน ชนะให้ได้ก่อนหมดเวลา"
+     "title": "บอส 10 ตัวและระดับฝันร้าย",
+     "text": "เข้าด้วยกุญแจดันเจี้ยน แล้วบุกต่อสู่ระดับฝันร้ายไม่สิ้นสุด"
     },
     {
      "title": "เหวลึก",
      "text": "สายโซ่หินแบบจับเวลา รางวัลเพิ่มตามความลึก"
     },
     {
-     "title": "อารีน่า",
-     "text": "สู้กับผู้เล่นคนอื่น ซีซันรายเดือน"
-    },
-    {
-     "title": "โกเลม",
-     "text": "ฟักออกจากไข่โกเลม โกเลมทุกตัวที่คุณมีจะยืนอยู่ในเหมืองและเสริมพลังให้คุณด้วยสกิลของมัน"
-    },
-    {
-     "title": "ระดับฝันร้าย",
-     "text": "เอาชนะบอสเพื่อเปิดระดับฝันร้ายไม่สิ้นสุด บอสแข็งแกร่งขึ้นและรางวัลใหญ่ขึ้นทุกระดับ"
-    },
-    {
-     "title": "สัญญา",
-     "text": "ตั้งใจทำให้รอบถัดไปยากขึ้น เพื่อรับเอสเซนซ์และเอสเซนซ์บริสุทธิ์มากขึ้น"
-    },
-    {
-     "title": "จารึกบนผนัง",
-     "text": "ปริศนาบนผนังถ้ำจะชี้ไปยังชั้นที่มีคริสตัลทองรออยู่"
+     "title": "ลีกอารีน่า",
+     "text": "ห้าลีกตั้งแต่บรอนซ์ถึงไดมอนด์ ลีกละไม่เกินสามดิวิชัน ซีซันรายเดือน"
     }
    ]
   },
   "vi": {
-   "short": "Cầm cuốc lên, xuống tận lòng đất và trở thành chúa tể của sự giàu có! 45 cây cuốc, 270 kỹ năng, trùm, Vực thẳm, Đấu trường, sự kiện thời tiết và phước lành. Khu mỏ vẫn làm việc ngay cả khi bạn vắng mặt.",
+   "short": "Cầm cuốc lên và đào xuống lòng đất! 45 cây cuốc, 270 kỹ năng, thú cưng, golem, rune và linh hồn, trùm, Vực thẳm và các giải Đấu trường. Chơi miễn phí, và khu mỏ vẫn làm việc ngay cả khi bạn vắng mặt.",
    "features": [
     {
      "title": "45 cây cuốc, 270 kỹ năng",
@@ -1441,6 +1441,22 @@
     {
      "title": "8 kỹ năng chủ động",
      "text": "Phân nhánh trong Cây kỹ năng, tạo phong cách riêng"
+    },
+    {
+     "title": "Rune và Cuộn giấy rune",
+     "text": "Năm rune trên vách hang; tự tay vẽ cuộn giấy và gắn vào rune của bạn"
+    },
+    {
+     "title": "Linh hồn và Ngoại chất",
+     "text": "Năm hồn ma trong mỏ tăng Đá Quặng, sát thương điểm yếu và thu nhập ngoại tuyến"
+    },
+    {
+     "title": "5 thú cưng và golem",
+     "text": "Thú cưng đào cạnh bạn; golem được triệu hồi đứng trong mỏ và tạo buff"
+    },
+    {
+     "title": "Thư viện",
+     "text": "Mở rương bằng Elementium, sưu tầm sách và nâng sao cho chúng trên kệ của bạn"
     },
     {
      "title": "Điểm yếu",
@@ -1455,37 +1471,21 @@
      "text": "Hai tầng danh vọng, lựa chọn thay đổi mỗi lượt chơi"
     },
     {
-     "title": "10 trùm",
-     "text": "Vào bằng Chìa Khóa Hầm Ngục, chiến thắng trước khi hết giờ"
+     "title": "10 trùm và bậc Ác mộng",
+     "text": "Vào bằng Chìa Khóa Hầm Ngục, rồi tiến vào các bậc Ác mộng vô tận"
     },
     {
      "title": "Vực thẳm",
      "text": "Chuỗi đá tính giờ, phần thưởng tăng theo độ sâu"
     },
     {
-     "title": "Đấu trường",
-     "text": "Đấu với người chơi khác, mùa giải hằng tháng"
-    },
-    {
-     "title": "Golem",
-     "text": "Nở ra từ Trứng golem; mỗi golem bạn sở hữu đứng trong mỏ và tăng sức mạnh cho bạn bằng kỹ năng của nó"
-    },
-    {
-     "title": "Bậc Ác mộng",
-     "text": "Đánh bại trùm để mở các bậc Ác mộng vô tận, trùm mạnh hơn và phần thưởng lớn hơn"
-    },
-    {
-     "title": "Hợp đồng",
-     "text": "Cố ý làm lượt chơi sau khó hơn để nhận thêm Tinh chất và Tinh chất thuần"
-    },
-    {
-     "title": "Chữ khắc trên tường",
-     "text": "Câu đố trên vách hang chỉ đến một tầng có tinh thể vàng đang chờ"
+     "title": "Các giải Đấu trường",
+     "text": "Năm giải từ Đồng đến Kim Cương, mỗi giải tối đa ba hạng, mùa giải hằng tháng"
     }
    ]
   },
   "id": {
-   "short": "Ambil beliungmu, turun ke kedalaman, dan jadilah penguasa kekayaan! 45 beliung, 270 skill, bos, Jurang, Arena, peristiwa cuaca, dan berkat. Tambangmu tetap bekerja bahkan saat kamu tidak ada.",
+   "short": "Ambil beliungmu dan gali sampai ke kedalaman! 45 beliung, 270 skill, peliharaan, golem, rune dan jiwa, bos, Jurang, dan liga Arena. Gratis dimainkan, dan tambangmu tetap bekerja bahkan saat kamu tidak ada.",
    "features": [
     {
      "title": "45 beliung, 270 skill",
@@ -1494,6 +1494,22 @@
     {
      "title": "8 skill aktif",
      "text": "Kembangkan cabangnya di Pohon Skill, bangun gayamu sendiri"
+    },
+    {
+     "title": "Rune dan Gulungan Rune",
+     "text": "Lima rune di dinding gua; gambar gulungan dengan tangan dan pasang di rune-mu"
+    },
+    {
+     "title": "Jiwa dan Ektoplasma",
+     "text": "Lima hantu di tambang yang meningkatkan Batu Bijih, kerusakan titik lemah, dan pendapatan offline"
+    },
+    {
+     "title": "5 peliharaan dan golem",
+     "text": "Peliharaan menambang di sisimu; golem yang dipanggil berdiri di tambang dan memberi buff"
+    },
+    {
+     "title": "Perpustakaan",
+     "text": "Buka peti dengan Elementium, kumpulkan buku, dan naikkan bintangnya di rakmu"
     },
     {
      "title": "Titik lemah",
@@ -1508,37 +1524,21 @@
      "text": "Dua lapisan prestise, pilihan yang mengubah setiap permainan"
     },
     {
-     "title": "10 bos",
-     "text": "Masuk dengan Kunci Dungeon, menang sebelum waktu habis"
+     "title": "10 bos dan tingkat Mimpi Buruk",
+     "text": "Masuk dengan Kunci Dungeon, lalu tembus tingkat Mimpi Buruk tanpa akhir"
     },
     {
      "title": "Jurang",
      "text": "Rantai batu berbatas waktu, hadiah yang tumbuh seiring kedalaman"
     },
     {
-     "title": "Arena",
-     "text": "Bertarung melawan pemain lain, musim bulanan"
-    },
-    {
-     "title": "Golem",
-     "text": "Menetas dari Telur golem; setiap golem yang kamu miliki berdiri di tambang dan memperkuatmu dengan skill-nya"
-    },
-    {
-     "title": "Tingkat Mimpi Buruk",
-     "text": "Kalahkan bos untuk membuka tingkat Mimpi Buruk tanpa akhir, dengan bos lebih kuat dan hadiah lebih besar"
-    },
-    {
-     "title": "Kontrak",
-     "text": "Sengaja buat run berikutnya lebih sulit dan dapatkan lebih banyak Esensi dan Esensi Murni"
-    },
-    {
-     "title": "Prasasti di dinding",
-     "text": "Teka-teki di dinding gua menunjuk ke lantai tempat kristal emas menunggu"
+     "title": "Liga Arena",
+     "text": "Lima liga dari Perunggu hingga Berlian, masing-masing hingga tiga divisi, musim bulanan"
     }
    ]
   },
   "ms": {
-   "short": "Capai beliung anda, turun ke kedalaman dan jadilah tuan kekayaan! 45 beliung, 270 kemahiran, bos, Jurang, Arena, peristiwa cuaca dan rahmat. Lombong anda terus bekerja walaupun anda tiada.",
+   "short": "Capai beliung anda dan gali hingga ke kedalaman! 45 beliung, 270 kemahiran, haiwan peliharaan, golem, rune dan jiwa, bos, Jurang dan liga Arena. Percuma untuk dimainkan, dan lombong anda terus bekerja walaupun anda tiada.",
    "features": [
     {
      "title": "45 beliung, 270 kemahiran",
@@ -1547,6 +1547,22 @@
     {
      "title": "8 kemahiran aktif",
      "text": "Cabangkan dalam Pokok Kemahiran, bina gaya anda sendiri"
+    },
+    {
+     "title": "Rune dan Gulungan Rune",
+     "text": "Lima rune di dinding gua; lukis gulungan dengan tangan dan pasang pada rune anda"
+    },
+    {
+     "title": "Jiwa dan Ektoplasma",
+     "text": "Lima hantu di lombong yang meningkatkan Batu Bijih, kerosakan titik lemah dan pendapatan luar talian"
+    },
+    {
+     "title": "5 haiwan peliharaan dan golem",
+     "text": "Haiwan peliharaan melombong di sisi anda; golem yang dipanggil berdiri di lombong dan memberikan buff"
+    },
+    {
+     "title": "Perpustakaan",
+     "text": "Buka peti Elementium, kumpul buku dan naikkan bintangnya di rak anda"
     },
     {
      "title": "Titik lemah",
@@ -1561,32 +1577,16 @@
      "text": "Dua lapisan prestij, pilihan yang mengubah setiap pusingan"
     },
     {
-     "title": "10 bos",
-     "text": "Masuk dengan kunci kurungan bawah tanah, menang sebelum masa tamat"
+     "title": "10 bos dan peringkat Mimpi Ngeri",
+     "text": "Masuk dengan kunci kurungan bawah tanah, kemudian teruskan ke peringkat Mimpi Ngeri tanpa penghujung"
     },
     {
      "title": "Jurang",
      "text": "Rantaian batu bermasa, ganjaran yang meningkat dengan kedalaman"
     },
     {
-     "title": "Arena",
-     "text": "Bertarung dengan pemain lain, musim bulanan"
-    },
-    {
-     "title": "Golem",
-     "text": "Menetas daripada Telur golem; setiap golem yang anda miliki berdiri di lombong dan menguatkan anda dengan kemahirannya"
-    },
-    {
-     "title": "Peringkat Mimpi Ngeri",
-     "text": "Kalahkan bos untuk membuka peringkat Mimpi Ngeri tanpa penghujung, dengan bos lebih kuat dan ganjaran lebih besar"
-    },
-    {
-     "title": "Kontrak",
-     "text": "Sengaja jadikan pusingan seterusnya lebih sukar dan dapatkan lebih banyak Esens dan Esens Tulen"
-    },
-    {
-     "title": "Inskripsi di dinding",
-     "text": "Teka-teki di dinding gua menunjuk ke tingkat tempat kristal emas menanti"
+     "title": "Liga Arena",
+     "text": "Lima liga dari Gangsa hingga Berlian, sehingga tiga divisyen setiap satu, musim bulanan"
     }
    ]
   }

@@ -16,11 +16,14 @@ CURRENCY_ROWS = [
     ("currency_abyss_key", "cur-abysskey", "abyss_key"),
     ("currency_pure_essence", "cur-pureessence", "pure_essence"),
     ("currency_elementium", "cur-elementium", "elementium"),
+    ("currency_ectoplasm", "cur-ectoplasm", "ectoplasm"),
 ]
 
-PACKAGE_CURRENCIES = ["currency_diamond", "currency_essence", "currency_skill_stone", "currency_dungeon_key"]
+PACKAGE_CURRENCIES = [
+    "currency_diamond", "currency_essence", "currency_skill_stone", "currency_dungeon_key", "currency_abyss_key",
+]
 
-RARITIES = ["common", "rare", "epic", "legendary"]
+RARITIES = ["uncommon", "rare", "epic", "legendary"]
 
 ARROW = " → "
 
@@ -129,12 +132,22 @@ def build_tokens(lang, names):
     values["task_reward_range"] = "{0}-{1}".format(
         locale.number(numbers_module.TASK_REWARD_MIN),
         locale.number(numbers_module.TASK_REWARD_MAX))
-    values["boss_first_health"] = "1e{0}".format(numbers_module.BOSSES[0][1])
-    values["boss_last_health"] = "1e{0}".format(numbers_module.BOSSES[-1][1])
-    values["boss_first_timer"] = locale.number(numbers_module.BOSSES[0][2])
-    values["boss_last_timer"] = locale.number(numbers_module.BOSSES[-1][2])
-    for slug, contents in (("small", numbers_module.PACKAGE_SMALL_CONTENTS),
-                           ("big", numbers_module.PACKAGE_BIG_CONTENTS)):
+    values["boss_first_health"] = "{0}e{1}".format(locale.number(numbers_module.BOSSES[0][1]), numbers_module.BOSSES[0][2])
+    values["boss_last_health"] = "{0}e{1}".format(locale.number(numbers_module.BOSSES[-1][1]), numbers_module.BOSSES[-1][2])
+    values["boss_first_timer"] = locale.number(numbers_module.BOSSES[0][3])
+    values["boss_last_timer"] = locale.number(numbers_module.BOSSES[-1][3])
+    for weather, floor in numbers_module.WEATHER_FLOORS:
+        values[weather + "_floor"] = locale.number(floor)
+    values["rune_first_floor"] = locale.number(numbers_module.RUNE_FLOORS[0])
+    values["rune_last_floor"] = locale.number(numbers_module.RUNE_FLOORS[-1])
+    values["soul_first_floor"] = locale.number(numbers_module.SOUL_FLOORS[0])
+    values["soul_last_floor"] = locale.number(numbers_module.SOUL_FLOORS[-1])
+    values["contract_reward_first"] = locale.percent(numbers_module.CONTRACT_REWARD_PERCENTS[0])
+    values["contract_reward_last"] = locale.percent(numbers_module.CONTRACT_REWARD_PERCENTS[-1])
+    for slug, contents in (("starter", numbers_module.PACKAGE_STARTER_CONTENTS),
+                           ("small", numbers_module.PACKAGE_SMALL_CONTENTS),
+                           ("big", numbers_module.PACKAGE_BIG_CONTENTS),
+                           ("large", numbers_module.PACKAGE_LARGE_CONTENTS)):
         parts = [
             "{0} {1}".format(locale.number(amount), names[currency])
             for amount, currency in zip(contents, PACKAGE_CURRENCIES)
@@ -186,16 +199,20 @@ def generated_table(key, lang, values, names, locale, labels):
                 effect_text(effect, locale, labels),
             ])
         return table_html(head, rows, numeric_columns=(1, 2, 3, 4))
+    if key == "unlocks":
+        head = [labels["system"], labels["unlock_floor"]]
+        rows = [[names[name], locale.number(floor)] for name, floor in numbers_module.UNLOCKS]
+        return table_html(head, rows, numeric_columns=(1,))
     if key == "bosses":
         head = [labels["boss"], labels["health"], labels["time_limit"], labels["reward"]]
         rows = []
-        for boss, exponent, timer, essence, ore_stone in numbers_module.BOSSES:
+        for boss, mantissa, exponent, timer, essence, ore_stone in numbers_module.BOSSES:
             reward = "{0} {1} + {2} {3}".format(
                 locale.number(essence), names["currency_essence"],
                 locale.number(ore_stone), names["currency_ore_stone"])
             rows.append([
                 names[boss],
-                "1e{0}".format(exponent),
+                "{0}e{1}".format(locale.number(mantissa), exponent),
                 "{0}{1}".format(locale.number(timer), labels["second_short"]),
                 reward,
             ])
@@ -207,20 +224,13 @@ def generated_table(key, lang, values, names, locale, labels):
             for parameter, effect, per_level in numbers_module.PRESTIGE_PARAMETERS
         ]
         return table_html(head, rows, numeric_columns=(2,))
-    if key == "depth":
-        head = [labels["depth"], labels["ore_types"], labels["around_floor"]]
-        rows = []
-        for (start, end), ore_types, floor in numbers_module.DEPTH_TIERS:
-            if end is None:
-                depth = "{0} {1}+".format(locale.number(start), labels["meter_short"])
-            else:
-                depth = "{0}-{1} {2}".format(locale.number(start), locale.number(end), labels["meter_short"])
-            rows.append([
-                depth,
-                locale.number(ore_types),
-                "~{0}".format(locale.number(floor)) if floor else "-",
-            ])
-        return table_html(head, rows, numeric_columns=(0, 1, 2))
+    if key == "elements":
+        head = [labels["ore_types"], labels["unlock_floor"]]
+        rows = [
+            [locale.number(index + 1), locale.number(floor)]
+            for index, floor in enumerate(numbers_module.ELEMENT_FLOORS) if floor
+        ]
+        return table_html(head, rows, numeric_columns=(0, 1))
     if key == "infinity":
         head = [labels["item"], labels["effect"], labels["cost"]]
         rows = [

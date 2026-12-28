@@ -2,9 +2,9 @@ LANG = {
     "code": "tr",
     "locale": {"group": ".", "decimal": ",", "percent": "%{0}"},
     "title": "Clicker Ore Game - Oyuncu Rehberi",
-    "description": "Madende ne nasıl işliyor: kazmalar, petler, golemler, işçiler, efsunlar, yetenekler, karakter ve ekipman, Arena, Uyanış, Yükseliş, bosslar, Uçurum ve mağaza - kısaca.",
+    "description": "Madende ne nasıl işliyor: kazmalar, petler, golemler, rünler, ruhlar, işçiler, efsunlar, yetenekler, karakter ve ekipman, Arena, Uyanış, Yükseliş, bosslar, Uçurum ve mağaza - kısaca.",
     "headline": "Madenin Tamamı,<br>Kısaca",
-    "subtitle": "Hangi sistem ne işe yarar ve zamanını nereye harcamalısın. Sayı ve formül yok - yalnızca bilmen gerekenler.",
+    "subtitle": "Hangi sistem ne işe yarar, ne zaman açılır ve zamanını nereye harcamalısın. Formül yok - yalnızca bilmen gerekenler.",
     "footer": "Oyun güncellemelerle değişebilir; bu rehber genel bir bakış sunar. Gerçek parayla satılan ürünlerin fiyatları Steam tarafından kendi para biriminde gösterilir.",
     "labels": {
         "contents": "İçindekiler",
@@ -44,6 +44,7 @@ LANG = {
         "craft_cost": "Üretim (toz / parça / Cevher Taşı)",
         "amount": "Miktar",
         "chance": "Şans",
+        "system": "Sistem",
     },
     "currencies": {
         "gold": ["<b>Cevher kırarak</b> kazanılır; ayrıca işçiler, çevrimdışı süre, saatlik ücretsiz altın, görevler, altın balonlar, zaman atlamaları ve {panel_lucky_spin} altın getirir.", "Kazmalara, yükseltmelere ve eşya yeteneklerine gider."],
@@ -54,8 +55,9 @@ LANG = {
         "dungeon_key": ["Mağazada günde bir bedava anahtar; ayrıca elmas, mağaza paketleri ve {panel_lucky_spin}.", "Boss dövüşüne girmek için harcanır."],
         "abyss_key": ["Mağazada günde bir bedava anahtar; ayrıca elmas ve mağaza paketleri.", "{panel_abyss} koşusuna girmek için harcanır."],
         "skill_stone": ["{panel_trader}, mağaza paketleri ve {panel_lucky_spin} verir.", "Aktif yetenekleri güçlendirmeye harcanır."],
-        "ore_stone": ["Kırdığın her cevherden düşer; ayrıca başarımlar, bosslar, {panel_abyss} koşuları, zaman atlamaları ve {panel_lucky_spin} verir.", "Takaslara ve takas ücretlerine, efsun üretimine ve işçi yükseltmelerine harcanır."],
-        "elementium": ["{panel_trader} panelinde, topladığın elementlerden ya da {currency_ore_stone} dönüştürülerek elde edilir; {panel_smith} panelinde ekipman satmak da kazandırır.", "{panel_character} ve {panel_crystal} statlarına ve {panel_shop} eşyalarına harcanır."],
+        "ore_stone": ["Kırdığın her cevherden düşer; ayrıca başarımlar, bosslar, {panel_abyss} koşuları, zaman atlamaları ve {panel_lucky_spin} verir.", "Takaslara ve takas ücretlerine, efsun üretimine, rünlere, rün parşömenlerine ve işçi yükseltmelerine harcanır."],
+        "elementium": ["{panel_trader} panelinde, topladığın elementlerden ya da {currency_ore_stone} dönüştürülerek elde edilir; {panel_smith} panelinde ekipman satmak da kazandırır, işçiler de kazabilir.", "{panel_character} ve {panel_crystal} statlarına, {panel_shop} eşyalarına, {panel_library} sandıklarına ve {currency_ectoplasm} yapımına harcanır."],
+        "ectoplasm": ["Yalnızca {panel_trader} panelinde, {currency_elementium} karşılığında elde edilir.", "Ruhları güçlendirmeye harcanır."],
     },
     "sections": [
         {
@@ -69,24 +71,29 @@ LANG = {
                         "Altın balon, {ore_gold_crystal} ve zayıf nokta gördükçe tıkla; ilk yeteneklerini kullanmaya başla.",
                         "Oynadığın her gün {panel_welcome_gifts} panelinden hediyeni al ve {daily_bonus} bölümüne bak.",
                         "Gücün yettiğinde ilk petini al.",
+                        "{panel_lucky_spin} panelinde çarkı çevir ve {panel_daily_missions} panelindeki görevleri bitir; ikisi de erken açılır.",
                     ]],
                     ["Orta", [
                         "İlerleme yavaşlayınca {panel_awakening} yap ve Öz kazan.",
-                        "Görevler, {panel_daily_missions}, {panel_lucky_spin}, {panel_trader}, yetenek ağacı ve hava olayları bu dönemde açılır.",
+                        "Görevler, {panel_trader}, {panel_runes}, yetenek ağacı ve hava olayları bu dönemde açılır.",
                         "Sana bir kutsama sunulduğunda her seferinde birini seç; Öz'ü de tek parametreye yığmak yerine dağıt.",
                     ]],
                     ["İleri", [
                         "{panel_character}, ona ait {panel_equipment} ve {panel_arena} açılır; elementler {panel_inventory} içinde birikmeye başlar.",
                         "Anahtarın oldukça bosslarla dövüş, sonra {panel_abyss} koşularına gir.",
                         "İşçiler katılır, efsun yuvaları açılır ve {panel_smith} ekipmanını geliştirmeye başlar.",
+                        "{panel_library} için kitap sandıkları aç ve rün parşömeni yazmaya başla.",
                         "Isı hasarını yemesin diye zırhını yükseltmeyi ihmal etme.",
                     ]],
                     ["Uzun vade", [
                         "Çok daha derinde {panel_ascension} açılır ve {panel_awakening} döngüsünün tamamını sıfırlar.",
                         "Karşılığında {currency_pure_essence} kazanırsın; o da sonraki her koşuyu kalıcı olarak hızlandırır.",
+                        "Ruhlar madende gezinmeye başlar; hiçbir zaman sıfırlanmazlar.",
                         "Yendiğin bosslar daha büyük ödüllü, sonu olmayan {nightmare} kademelerini açar.",
                     ]],
                 ]),
+                ("p", "Tablo, her sistemin açılması için geçmen gereken katı gösterir."),
+                ("table", "unlocks"),
                 ("note", ["Bilmekte fayda var", "Sayılar hızla büyür; oyun önce kısa gösterime, sonra bilimsel gösterime geçer. Hiçbir şey sınırlanmaz, değişen yalnızca yazım biçimidir."]),
                 ("note", ["Kısa öğreticiler", "Her yeni sistem ilk açıldığında kısa bir öğreticiyle tanıtılır. Ekranı karartan adımlarda atlama butonu vardır."]),
             ],
@@ -111,7 +118,7 @@ LANG = {
                     "{prestige_click_from_dps} yükseldikçe otomatik hasarının bir payı her tıklamaya da eklenir.",
                     "Her tıklama <strong>kritik</strong> olup çok daha sert vurabilir. Kritik şansı ve çarpanı yetenekler, {panel_awakening} parametreleri, unvanlar ve efsunlarla artar. Kritik şansı dolduğunda fazlası kritik hasarını artırmaya devam eder.",
                     "Cevherin üzerinde ara ara parlak bir <strong>zayıf nokta</strong> belirir; ona yapılan tıklama normal bir tıklamadan çok daha sert vurur.",
-                    "Golemler, kutsamalar ve {daily_bonus} bunların üstüne kendi güçlendirmelerini ekler. {panel_effect_status} paneli etkin her etkiyi ve nereden geldiğini listeler.",
+                    "Golemler, rünler, {panel_library} kitapları, kutsamalar ve {daily_bonus} bunların üstüne kendi güçlendirmelerini ekler. {panel_effect_status} paneli etkin her etkiyi ve nereden geldiğini listeler.",
                 ]),
             ],
         },
@@ -128,7 +135,7 @@ LANG = {
                     "Hepsinin yükseldikçe açılan kendi yetenekleri var; kimisi yalnızca o eşyaya, kimisi bütün aileye yarar. Bütün yetenekleri alınmış kart parlar.",
                 ]),
                 ("note", ["Büyük sıçrama", "Belirli seviyelere ulaştıkça bir eşyanın gücü büyük bir sıçrama yapar. Bir eşyayı bir sonraki eşiğe taşımak genelde en iyi yükseltmedir."]),
-                ("warn", ["{panel_awakening} sonrası", "{panel_awakening} kazmaları yeniden kilitler; zırh ve pet yükseltmelerini ve kazma ustalığını sıfırlar. Petlerin senin kalır."]),
+                ("warn", ["{panel_awakening} sonrası", "{panel_awakening} kazmaları yeniden kilitler; zırh ve pet yükseltmelerini sıfırlar. Petlerin ve kazma ustalığın senin kalır."]),
             ],
         },
         {
@@ -141,6 +148,35 @@ LANG = {
                     "Golemler kendileri hasar vermez; onun yerine yetenekleri seni güçlendirir - hasar, altın, kritik, {currency_ore_stone} ve daha fazlası. Bir yetenek etkinken golemin ayağının altında golemin renginde bir halka döner.",
                     "Golemler kırdığın cevherlerle seviye atlar. Zaten sahip olduğun bir golemin kopyası çıkınca yıldızı artar ve yetenekleri güçlenir.",
                     "Golemleri hiçbir şey sıfırlamaz - ne {panel_awakening} ne de {panel_ascension}.",
+                ]),
+            ],
+        },
+        {
+            "id": "runes",
+            "title": "{panel_runes} ve {panel_souls}",
+            "dek": "Hiçbir {panel_awakening} ile kaybolmayan kalıcı güç.",
+            "blocks": [
+                ("ul", [
+                    "<strong>{panel_runes}</strong> mağara duvarındaki {rune_count} taştır. İlki {rune_first_floor}. katta, sonuncusu {rune_last_floor}. katta açılır. Her biri tek bir şeyi güçlendirir: tıklama hasarı, otomatik hasar, altın, ısı direnci ya da kritik çarpanı.",
+                    "Rünler, petlerin yanındaki kendi sayfalarında {currency_ore_stone} ile yükseltilir. Belirli seviyelerde güçleri büyük bir sıçrama yapar.",
+                    "<strong>{rune_scrolls}</strong>, {panel_crafter} panelinde {rune_ink} ve {currency_ore_stone} ile yazılır; {rune_ink} {rune_scroll_floor}. kattan sonra cevherlerden düşer. Süre dolmadan soluk rünlerin üstünden fareyle geçersin; ne kadar isabetli çizersen parşömenin rastgele etkileri o kadar güçlü çıkar.",
+                    "Parşömenler rünlere takılır. Her rünün, sen derine indikçe açılan {rune_scroll_slot_count} parşömen yuvası vardır.",
+                    "<strong>{panel_souls}</strong> madende gezinen {soul_count} hayalettir; ilki {soul_first_floor}. katta, sonuncusu {soul_last_floor}. katta gelir. {currency_ore_stone} gelirini, zayıf nokta hasarını, efsun tozu şansını ve çevrimdışı kazancını artırırlar; biri de yükseltmeleri ucuzlatır.",
+                    "Ruhlar {currency_ectoplasm} ile güçlendirilir; onu yalnızca {panel_trader}, {currency_elementium} karşılığında yapar.",
+                ]),
+                ("note", ["Önce alıştırma yap", "Parşömenin malzemeleri sen çizmeye başlamadan harcanır. Alıştırma modu ücretsizdir ve süre sınırı yoktur."]),
+            ],
+        },
+        {
+            "id": "library",
+            "title": "{panel_library}",
+            "dek": "Senin için hep çalışan bir kitap rafı.",
+            "blocks": [
+                ("ul", [
+                    "{panel_library} {library_floor}. katta açılır ve {library_book_count} kitap barındırır. Bulduğun her kitap hasar, altın, işçi geliri ya da bosslara karşı ek süre gibi kalıcı bir bonus verir; takman gereken bir şey yoktur.",
+                    "Kitaplar {currency_elementium} ile alınan {library_chest_count} çeşit sandıktan çıkar. Pahalı sandıklarda daha nadir kitaplar bulunur.",
+                    "Aynı kitabın kopyaları yıldızını en fazla {library_max_stars} yıldıza kadar yükseltir ve bonusunu güçlendirir. Yıldızları dolan kitap bir daha çıkmaz.",
+                    "Kitaplar asla sıfırlanmaz - ne {panel_awakening} ne de {panel_ascension} ile.",
                 ]),
             ],
         },
@@ -162,6 +198,7 @@ LANG = {
                     "Derine indikçe yeni işçiler katılır ve bir daha kilitlenmez.",
                     "Her işçiye bir kazma ver; kazması olmayan işçi kazanmaz. Kazmayı işçiye vermek kendi hasarını azaltmaz.",
                     "Gelir ilerlemenle birlikte büyür, bir havuzda birikir ve sen toplayana kadar bekler. İşçiler {currency_ore_stone} ile yükseltilir.",
+                    "Bir işçi ya altın ya da {currency_elementium} kazar; ikisi arasında istediğin an ücretsiz geçiş yapabilirsin.",
                 ]),
                 ("warn", ["{panel_awakening} öncesi topla", "İşçiler yalnızca oyun açıkken kazanır. {panel_awakening} seviyelerini korur ama toplanmamış geliri siler."]),
             ],
@@ -202,7 +239,7 @@ LANG = {
             "title": "Hava Durumu",
             "dek": "Madenin kendine has halleri var.",
             "blocks": [
-                ("p", "Derine indikçe ana madende hava olayları açılır. Her biri bir süre sürer ve kendi yan etkilerini getirir; bazıları kat sıcaklığını da değiştirir. Olaylar asla üst üste binmez ve iki olay arasında her zaman sakin bir dönem olur."),
+                ("p", "Derine indikçe ana madende hava olayları açılır. Her biri bir süre sürer ve kendi yan etkilerini getirir; bazıları kat sıcaklığını da değiştirir. Olaylar asla üst üste binmez ve iki olay arasında her zaman sakin bir dönem olur. {weather_dust_storm} {weather_dust_storm_floor}. katta, {weather_heat_wave} {weather_heat_wave_floor}. katta, {weather_thunderstorm} {weather_thunderstorm_floor}. katta, {weather_blizzard} {weather_blizzard_floor}. katta başlar."),
             ],
         },
         {
@@ -240,10 +277,11 @@ LANG = {
                 ("ul", [
                     "Diğer oyuncuların sahip olduğu {panel_crystal} hedeflerine saldırır, Arena puanı kazanır ya da kaybedersin. Başkalarının sana saldırdığı maçlar da sayılır.",
                     "Sabit bir rakip listen olur; günde birkaç kez ücretsiz, sonrasında elmasla yenilenebilir.",
+                    "Oyuncular {league_bronze} ile {league_diamond} arasında {arena_league_count} lige, her lig de kademelere ayrılır. Sezon başında yerini en yüksek gücün belirler. Sezon içinde güçlenirsen yukarı çıkabilirsin ama asla aşağı düşmezsin; yeni kademende puanın baştan başlar.",
                     "Her gün birkaç ücretsiz saldırı hakkın olur. Bunlar bitince elmasla saldırmaya devam edebilirsin.",
                     "Çoğunlukla güçlü taraf kazanır; şansın payı küçüktür.",
                     "Her dövüşten sonra bir sonuç ekranı hasarı, vuruşları, kritikleri, kaçınılan vuruşları ve iki tarafın yeni puanını gösterir. <strong>{panel_match_history}</strong> son maçlarını saklar.",
-                    "Sezonlar bir ay sürer. Sonunda puanlar sıfırlanır, en iyi oyuncular elmas kazanır, ilk üç kalıcı bir madalya alır ve birinci Sezon Şampiyonu unvanını kazanır.",
+                    "Sezonlar bir ay sürer. Sonunda puanlar sıfırlanır, her kademenin en iyi oyuncuları elmas kazanır; en üst kademede ilk üç kalıcı bir madalya alır ve birinci Sezon Şampiyonu unvanını kazanır. Sıralamaya girmek için sezonda en az bir kez saldırman gerekir.",
                 ]),
             ],
         },
@@ -263,7 +301,7 @@ LANG = {
             "title": "{panel_trader}",
             "dek": "Artan kaynakları işe yarar şeylere çevirdiğin yer.",
             "blocks": [
-                ("p", "Burada {currency_ore_stone} Öz, {currency_skill_stone} ya da {currency_elementium} karşılığında takas edilir; topladığın elementler {currency_elementium} olarak dönüştürülür; efsun malzemesi ve {enhancement_stone} bir üst kademeye çıkarılır; istemediğin efsunlar parçalanır. Dönüşüm ücretleri {currency_ore_stone} ile ödenir. {currency_skill_stone} takası, mağazadan bir şey almadan yeteneklerini güçlendirmenin yoludur."),
+                ("p", "Burada {currency_ore_stone} Öz, {currency_skill_stone} ya da {currency_elementium} karşılığında takas edilir; topladığın elementler {currency_elementium} olarak dönüştürülür; {currency_elementium} ile {currency_ectoplasm} yapılır; efsun malzemesi ve {enhancement_stone} bir üst kademeye çıkarılır; istemediğin efsunlar parçalanır. Dönüşüm ücretleri {currency_ore_stone} ile ödenir. {currency_skill_stone} takası, mağazadan bir şey almadan yeteneklerini güçlendirmenin yoludur."),
             ],
         },
         {
@@ -291,8 +329,8 @@ LANG = {
             "blocks": [
                 ("ul", [
                     "Belirli bir derinliği geçince {panel_awakening} yapabilirsin. Her koşu yeniden ilk kattan başlar.",
-                    "<strong>Sıfırlananlar:</strong> altın, {currency_taskium}, kat ilerlemesi, kazma kilitleri, yükseltmeleri ve ustalığı, zırh ve pet yükseltmeleri, eşya yetenekleri, unvanlar, görev ilerlemesi, yetenek bekleme süreleri, kutsamalar, işçilere verilen kazmalar ve toplanmamış işçi geliri.",
-                    "<strong>Korunanlar:</strong> elmaslar, anahtarlar, Öz, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, {panel_awakening} ve {panel_ascension} parametreleri, yetenek ağacı, golemler, boss ve {panel_abyss} ilerlemesi, açılmış paneller, günlük ödüller, işçi seviyeleri, {panel_character} ve ekipmanı, {panel_arena} puanın ve {panel_inventory} içindeki her şey.",
+                    "<strong>Sıfırlananlar:</strong> altın, {currency_taskium}, kat ilerlemesi, kazma kilitleri ve yükseltmeleri, zırh ve pet yükseltmeleri, eşya yetenekleri, unvanlar, görev ilerlemesi, yetenek bekleme süreleri, kutsamalar, işçilere verilen kazmalar ve toplanmamış işçi geliri.",
+                    "<strong>Korunanlar:</strong> elmaslar, anahtarlar, Öz, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, {panel_awakening} ve {panel_ascension} parametreleri, kazma ustalığı, yetenek ağacı, golemler, rünler, ruhlar, {currency_ectoplasm}, {panel_library} kitapları, kontrat seçimleri, boss ve {panel_abyss} ilerlemesi, açılmış paneller, günlük ödüller, işçi seviyeleri, {panel_character} ve ekipmanı, {panel_arena} puanın ve {panel_inventory} içindeki her şey.",
                     "Kazandığın Öz ulaştığın en derin kata bağlıdır ve derinlikle hızla büyür. Öz'ü kalıcı parametrelere harca.",
                     "Ayarlarda seçersen otomatik kat ve ısı direnci otomatik alımı {panel_awakening} sonrasında da açık kalabilir.",
                     "Sayfadaki <strong>i</strong> butonu <strong>{panel_awakening_history}</strong> ekranını açar.",
@@ -309,11 +347,23 @@ LANG = {
                 ("ul", [
                     "Çok daha derin bir kata ulaşınca {panel_ascension} açılır; prestij sekmesinin altında kendi sayfası vardır.",
                     "<strong>Sıfırlananlar:</strong> {panel_awakening} parametreleri ve Öz - yani o döngü tamamen baştan başlar; kazmalar, katlar ve yükseltmeler de {panel_awakening} ile aynı şekilde sıfırlanır.",
-                    "<strong>Korunanlar:</strong> {panel_awakening} seviyen, elmaslar, anahtarlar, boss ve {panel_abyss} ilerlemesi, golemler, efsunlar ve ekipman, {panel_character}, yetenek ağacı, başarımlar, işçi seviyeleri ve biriken {currency_pure_essence}.",
+                    "<strong>Korunanlar:</strong> {panel_awakening} seviyen, elmaslar, anahtarlar, boss ve {panel_abyss} ilerlemesi, golemler, rünler, ruhlar, {panel_library} kitapları, kazma ustalığı, efsunlar ve ekipman, {panel_character}, yetenek ağacı, başarımlar, işçi seviyeleri ve biriken {currency_pure_essence}.",
                     "Karşılığında <strong>{currency_pure_essence}</strong> kazanırsın. İki parametreye harcanır: <strong>{ascension_awakening_parameter}</strong> her {panel_awakening} parametresinin bonusunu büyütür, <strong>{ascension_essence_reward}</strong> ise {panel_awakening} başına aldığın Öz'ü artırır.",
                     "İki parametre de satın aldığın her seviyeyle büyür.",
                 ]),
                 ("note", ["Ne zaman yükselmeli", "{panel_ascension} tek bir koşuyu değil, koşu döngüsünün tamamını hızlandırır. Öz ile alınan parametrelerin pahalılaştığı ve yeni {panel_awakening} turlarının artık az şey kattığı noktada değerlidir."]),
+            ],
+        },
+        {
+            "id": "contracts",
+            "title": "Kontratlar",
+            "dek": "Daha büyük bir ödül için sonraki koşunu bilerek zorlaştır.",
+            "blocks": [
+                ("ul", [
+                    "Kontrat butonu {panel_awakening} ve {panel_ascension} sayfalarındadır. {contract_count} kontrattan her ikisi için ayrı ayrı en fazla {contract_max_selected} tane seçebilirsin.",
+                    "Kontrat koşuyu zorlaştırır - örneğin daha sert cevher, daha düşük hasar, daha az altın, daha fazla ısı ya da daha kısa süreli katlar - ve karşılığında, zorluğuna göre sonunda kazanacağın Öz ya da {currency_pure_essence} miktarını {contract_reward_first} ile {contract_reward_last} arasında artırır.",
+                    "Seçimin içinde bulunduğun koşuda değil, bir sonrakinde geçerli olur. Kontratlar sen kaldırana kadar açık kalır.",
+                ]),
             ],
         },
         {
@@ -341,7 +391,7 @@ LANG = {
                     "<strong>{package_starter}</strong> hesap başına yalnızca bir kez alınabilir.",
                     "<strong>Premium</strong> belirli bir süre boyunca hasarını, altınını ve çevrimdışı kazancını artırır.",
                     "<strong>Zaman atlama</strong> oyunu birkaç saat ileri sarar; kazancın o anki gücüne göre hesaplanır.",
-                    "<strong>Sandıklar</strong> anında açılır: {chest_enchantment} efsun malzemesi verir; ekipman sandıkları ve {chest_mixed} ekipman verir.",
+                    "<strong>Sandıklar</strong> anında açılır: {chest_enchantment} efsun malzemesi verir; {chest_mixed} ekipman verir.",
                     "<strong>{golem_egg}</strong> açılınca rastgele bir golem çıkar.",
                     "<strong>Anahtar paketleri</strong> elmasla alınır; hem zindan anahtarı hem {currency_abyss_key} için paket vardır.",
                     "<strong>Sonsuz eşyalar</strong> bir kez alınır; {panel_awakening} ile de {panel_ascension} ile de kaybolmaz.",
@@ -355,7 +405,7 @@ LANG = {
             "dek": "Koşunu takip ettiğin, ilerlemenin korunduğu ve onu paylaştığın yerler.",
             "blocks": [
                 ("ul", [
-                    "<strong>{panel_guide}</strong> (kitap butonu) bulduğun elementleri, nadir cevherleri, bossları, uçurumları, para birimlerini, kazmaları, petleri ve golemleri toplar. Keşfedilmemiş olanlar siyah silüet olarak kalır.",
+                    "<strong>{panel_guide}</strong> (kitap butonu) bulduğun elementleri, nadir cevherleri, bossları, uçurumları, para birimlerini, kazmaları, petleri, golemleri, rünleri ve ruhları toplar. Keşfedilmemiş olanlar siyah silüet olarak kalır. İlk sekmesi oyundaki sistemlerin nasıl işlediğini anlatır.",
                     "Steam liderlik tabloları, istatistik ekranı ve <strong>{panel_activity_log}</strong> ilerlemeni gösterir. <strong>{panel_updates}</strong> paneli son güncelleme notlarını gösterir.",
                     "Ayarlardaki <strong>{button_export_card}</strong> butonu, önemli istatistiklerini taşıyan <strong>{panel_player_card}</strong> ekranını gösterir; onu PNG resmi olarak kaydedip paylaşabilirsin.",
                     "<strong>{setting_share_discord}</strong> açıkken en nadir anların - derin katlar, efsanevi düşüşler, boss ve {panel_abyss} zaferleri, Arena dövüşleri - Discord sunucumuzun #live kanalına düşer. Yalnızca Steam adın ve o an gösterilir; ayarlardan kapatabilirsin.",

@@ -2,9 +2,9 @@ LANG = {
     "code": "en",
     "locale": {"group": ",", "decimal": ".", "percent": "{0}%"},
     "title": "Clicker Ore Game - Player Guide",
-    "description": "How the mine works: pickaxes, pets, golems, workers, enchantments, skills, the character and equipment, the Arena, Awakening, Ascension, bosses, the Abyss and the store - in short.",
+    "description": "How the mine works: pickaxes, pets, golems, runes, souls, workers, enchantments, skills, the character and equipment, the Arena, Awakening, Ascension, bosses, the Abyss and the store - in short.",
     "headline": "The Whole Mine,<br>In Short",
-    "subtitle": "What each system does and where your time is worth spending. No numbers, no formulas - only what you need to know.",
+    "subtitle": "What each system does, when it opens and where your time is worth spending. No formulas - only what you need to know.",
     "footer": "The game changes with updates; this guide is an overview. Prices of items sold for real money are shown by Steam in your own currency.",
     "labels": {
         "contents": "Contents",
@@ -44,6 +44,7 @@ LANG = {
         "craft_cost": "Craft (dust / piece / Ore Stone)",
         "amount": "Amount",
         "chance": "Chance",
+        "system": "System",
     },
     "currencies": {
         "gold": ["Earned by <b>breaking ore</b>; workers, offline time, the hourly free gold, tasks, gold balloons, time skips and {panel_lucky_spin} bring gold too.", "Spent on pickaxes, upgrades and item skills."],
@@ -54,8 +55,9 @@ LANG = {
         "dungeon_key": ["One free key a day in the store, plus diamonds, store packs and {panel_lucky_spin}.", "Spent on entering a boss fight."],
         "abyss_key": ["One free key a day in the store, plus diamonds and store packs.", "Spent on entering an {panel_abyss} run."],
         "skill_stone": ["Comes from {panel_trader}, store packs and {panel_lucky_spin}.", "Spent on strengthening active skills."],
-        "ore_stone": ["Drops from every ore you break, and from achievements, bosses, {panel_abyss} runs, time skips and {panel_lucky_spin}.", "Spent on trades and their fees, enchantment crafting and worker upgrades."],
-        "elementium": ["Made at {panel_trader} from the elements you collect or from {currency_ore_stone}; selling equipment at the {panel_smith} pays it too.", "Spent on {panel_character} and {panel_crystal} stats and on items in the {panel_shop}."],
+        "ore_stone": ["Drops from every ore you break, and from achievements, bosses, {panel_abyss} runs, time skips and {panel_lucky_spin}.", "Spent on trades and their fees, enchantment crafting, {panel_runes}, {rune_scrolls} and worker upgrades."],
+        "elementium": ["Made at {panel_trader} from the elements you collect or from {currency_ore_stone}; selling equipment at the {panel_smith} pays it too, and workers can dig for it.", "Spent on {panel_character} and {panel_crystal} stats, on items in the {panel_shop}, on {panel_library} chests and on {currency_ectoplasm}."],
+        "ectoplasm": ["Made only at {panel_trader}, from {currency_elementium}.", "Spent on strengthening {panel_souls}."],
     },
     "sections": [
         {
@@ -69,24 +71,29 @@ LANG = {
                         "Click every gold balloon, {ore_gold_crystal} and weak spot you see, and start using your first skills.",
                         "Collect your {panel_welcome_gifts} and check the {daily_bonus} every day you play.",
                         "Buy your first pet once you can afford it.",
+                        "Spin the {panel_lucky_spin} and finish your {panel_daily_missions}; both open early.",
                     ]],
                     ["Mid", [
                         "When progress slows down, do an {panel_awakening} and earn Essence.",
-                        "Tasks, {panel_daily_missions}, {panel_lucky_spin}, {panel_trader}, the skill tree and weather events open up around here.",
+                        "Tasks, {panel_trader}, {panel_runes}, the skill tree and weather events open up around here.",
                         "Pick a blessing whenever one is offered, and spread Essence across parameters instead of stacking one.",
                     ]],
                     ["Late", [
                         "The {panel_character}, its {panel_equipment} and the {panel_arena} open up; elements start piling up in your {panel_inventory}.",
                         "Fight bosses whenever you have a key, then start running the {panel_abyss}.",
                         "Workers join you, enchantment slots open and the {panel_smith} starts enhancing your gear.",
+                        "Open book chests for the {panel_library} and start writing {rune_scrolls}.",
                         "Keep upgrading your suit so heat does not eat your damage.",
                     ]],
                     ["Long run", [
                         "Much deeper, {panel_ascension} unlocks and resets the whole {panel_awakening} loop.",
                         "In return you earn {currency_pure_essence}, which makes every later run permanently faster.",
+                        "{panel_souls} begin to drift through the mine; they are never reset.",
                         "Beaten bosses open endless {nightmare} tiers with bigger rewards.",
                     ]],
                 ]),
+                ("p", "The table shows the floor you have to pass for each system to open."),
+                ("table", "unlocks"),
                 ("note", ["Worth knowing", "Numbers grow fast; the game switches to short notation first and to scientific notation later. Nothing is capped - only the way it is written changes."]),
                 ("note", ["Short tutorials", "Every new system is introduced by a short tutorial the first time it opens. Steps that darken the screen have a skip button."]),
             ],
@@ -111,7 +118,7 @@ LANG = {
                     "As {prestige_click_from_dps} grows, a share of your auto damage is added to every click as well.",
                     "Every click can be a <strong>critical</strong> and hit far harder. Critical chance and multiplier grow with skills, {panel_awakening} parameters, titles and enchantments. Once critical chance is full, the extra keeps raising your critical damage.",
                     "A bright <strong>weak spot</strong> appears on the ore now and then; a click on it hits much harder than a normal click.",
-                    "Golems, blessings and the {daily_bonus} add their own boosts on top. The {panel_effect_status} panel lists every active effect and where it comes from.",
+                    "Golems, {panel_runes}, {panel_library} books, blessings and the {daily_bonus} add their own boosts on top. The {panel_effect_status} panel lists every active effect and where it comes from.",
                 ]),
             ],
         },
@@ -128,7 +135,7 @@ LANG = {
                     "Each of them has its own skills that unlock with levels; some help only that item, some help the whole family. A card whose skills are all bought glows.",
                 ]),
                 ("note", ["The big jump", "At certain levels an item's power takes a large jump. Pushing one item to its next threshold is usually the best upgrade you can buy."]),
-                ("warn", ["After an {panel_awakening}", "{panel_awakening} locks pickaxes again and resets suit and pet upgrades and pickaxe mastery. The pets themselves stay yours."]),
+                ("warn", ["After an {panel_awakening}", "{panel_awakening} locks pickaxes again and resets suit and pet upgrades. The pets themselves and the mastery of your pickaxes stay yours."]),
             ],
         },
         {
@@ -141,6 +148,35 @@ LANG = {
                     "Golems deal no damage themselves; their skills boost you instead - damage, gold, criticals, {currency_ore_stone} and more. While a skill is active, a ring in the golem's colour turns under its feet.",
                     "Golems level up from the ores you break. Hatching a copy of a golem you already own raises its star and strengthens its skills.",
                     "Golems are never reset - not by {panel_awakening}, not by {panel_ascension}.",
+                ]),
+            ],
+        },
+        {
+            "id": "runes",
+            "title": "{panel_runes} And {panel_souls}",
+            "dek": "Permanent power that no {panel_awakening} takes away.",
+            "blocks": [
+                ("ul", [
+                    "<strong>{panel_runes}</strong> are {rune_count} stones on the cave wall. The first one opens at floor {rune_first_floor}, the last at floor {rune_last_floor}. Each strengthens one thing: click damage, auto damage, gold, heat resistance or critical multiplier.",
+                    "Runes are upgraded with {currency_ore_stone} on their own page next to the pets. At certain levels their power takes a large jump.",
+                    "<strong>{rune_scrolls}</strong> are written at the {panel_crafter} with {rune_ink}, which drops from ores after floor {rune_scroll_floor}, and {currency_ore_stone}. You trace faded runes with the mouse before the time runs out; the more accurate you are, the stronger the scroll's random effects.",
+                    "Scrolls are equipped on runes. Every rune has {rune_scroll_slot_count} scroll slots that open as you go deeper.",
+                    "<strong>{panel_souls}</strong> are {soul_count} ghosts that drift through the mine, the first from floor {soul_first_floor}, the last from floor {soul_last_floor}. They raise your {currency_ore_stone} income, weak spot damage, enchantment dust chance and offline earnings, and one of them makes upgrades cheaper.",
+                    "Souls are strengthened with {currency_ectoplasm}, which only {panel_trader} makes, out of {currency_elementium}.",
+                ]),
+                ("note", ["Practise first", "The materials of a scroll are spent before you start tracing. Practice mode costs nothing and has no time limit."]),
+            ],
+        },
+        {
+            "id": "library",
+            "title": "{panel_library}",
+            "dek": "A shelf of books that always work for you.",
+            "blocks": [
+                ("ul", [
+                    "The {panel_library} opens at floor {library_floor} and holds {library_book_count} books. Every book you find gives a permanent bonus, such as damage, gold, worker income or more time against bosses; there is nothing to equip.",
+                    "Books come from {library_chest_count} kinds of chest bought with {currency_elementium}. Pricier chests hold rarer books.",
+                    "Extra copies raise a book's stars, up to {library_max_stars}, and make its bonus stronger. A book at full stars no longer drops.",
+                    "Books are never reset - not by {panel_awakening}, not by {panel_ascension}.",
                 ]),
             ],
         },
@@ -162,6 +198,7 @@ LANG = {
                     "New workers join as you go deeper and never lock again.",
                     "Give every worker a pickaxe; a worker without one earns nothing. Handing a pickaxe over does not reduce your own damage.",
                     "Income grows with your progress, piles up in a pool and waits until you collect it. Workers are upgraded with {currency_ore_stone}.",
+                    "A worker digs for either gold or {currency_elementium}; you can switch between them for free at any time.",
                 ]),
                 ("warn", ["Collect before an {panel_awakening}", "Workers only earn while the game is open. {panel_awakening} keeps their levels but wipes uncollected income."]),
             ],
@@ -202,7 +239,7 @@ LANG = {
             "title": "Weather",
             "dek": "The mine has moods of its own.",
             "blocks": [
-                ("p", "As you go deeper, weather events unlock in the main mine. Each one lasts a while and brings its own side effects; some also change the floor temperature. Events never overlap, and there is always a quiet spell between two of them."),
+                ("p", "As you go deeper, weather events unlock in the main mine. Each one lasts a while and brings its own side effects; some also change the floor temperature. Events never overlap, and there is always a quiet spell between two of them. {weather_dust_storm} starts at floor {weather_dust_storm_floor}, {weather_heat_wave} at {weather_heat_wave_floor}, {weather_thunderstorm} at {weather_thunderstorm_floor} and {weather_blizzard} at {weather_blizzard_floor}."),
             ],
         },
         {
@@ -240,10 +277,11 @@ LANG = {
                 ("ul", [
                     "You attack the {panel_crystal} of other players and win or lose Arena rating. Matches where others attack you count too.",
                     "You get a fixed list of opponents; it can be refreshed a few times a day for free and with diamonds after that.",
+                    "Players are split into {arena_league_count} leagues, from {league_bronze} to {league_diamond}, and each league into divisions. Your highest power places you when the season starts. If you grow stronger during the season you can move up but never down, and your rating starts over in the new division.",
                     "You get a few free attacks every day. Once they run out you can keep attacking with diamonds.",
                     "The stronger side usually wins; luck plays only a small part.",
                     "After each fight a result screen shows the damage, hits, criticals and dodges, and the new rating of both sides. <strong>{panel_match_history}</strong> keeps your latest matches.",
-                    "Seasons last a month. At the end the ratings reset, the top players earn diamonds, the top three win a permanent medal and the winner gets a season champion title.",
+                    "Seasons last a month. At the end the ratings reset, the top players of every division earn diamonds, and in the highest division the top three win a permanent medal and the winner gets a season champion title. You have to attack at least once in a season to be ranked.",
                 ]),
             ],
         },
@@ -263,7 +301,7 @@ LANG = {
             "title": "{panel_trader}",
             "dek": "Where spare resources become something useful.",
             "blocks": [
-                ("p", "You can convert {currency_ore_stone} into Essence, {currency_skill_stone} or {currency_elementium}, turn your collected elements into {currency_elementium}, trade enchantment materials and {enhancement_stone}s up a tier and dismantle enchantments you do not want. Conversion fees are paid in {currency_ore_stone}. The {currency_skill_stone} trade is how you strengthen skills without buying anything from the store."),
+                ("p", "You can convert {currency_ore_stone} into Essence, {currency_skill_stone} or {currency_elementium}, turn your collected elements into {currency_elementium}, make {currency_ectoplasm} out of {currency_elementium}, trade enchantment materials and {enhancement_stone}s up a tier and dismantle enchantments you do not want. Conversion fees are paid in {currency_ore_stone}. The {currency_skill_stone} trade is how you strengthen skills without buying anything from the store."),
             ],
         },
         {
@@ -291,8 +329,8 @@ LANG = {
             "blocks": [
                 ("ul", [
                     "Once you pass a certain depth you can {panel_awakening}. Every run starts again from the first floor.",
-                    "<strong>Reset:</strong> gold, {currency_taskium}, floor progress, pickaxe unlocks, upgrades and mastery, suit and pet upgrades, item skills, titles, task progress, skill cooldowns, blessings, worker pickaxe assignments and uncollected worker income.",
-                    "<strong>Kept:</strong> diamonds, keys, Essence, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, {panel_awakening} and {panel_ascension} parameters, the skill tree, golems, boss and {panel_abyss} progress, unlocked panels, daily rewards, worker levels, the {panel_character} and its equipment, your {panel_arena} rating and everything in your {panel_inventory}.",
+                    "<strong>Reset:</strong> gold, {currency_taskium}, floor progress, pickaxe unlocks, upgrades, suit and pet upgrades, item skills, titles, task progress, skill cooldowns, blessings, worker pickaxe assignments and uncollected worker income.",
+                    "<strong>Kept:</strong> diamonds, keys, Essence, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, {panel_awakening} and {panel_ascension} parameters, pickaxe mastery, the skill tree, golems, {panel_runes}, {panel_souls}, {currency_ectoplasm}, {panel_library} books, contract selections, boss and {panel_abyss} progress, unlocked panels, daily rewards, worker levels, the {panel_character} and its equipment, your {panel_arena} rating and everything in your {panel_inventory}.",
                     "The Essence you earn depends on the deepest floor you reached and grows quickly with depth. Spend it on permanent parameters.",
                     "Auto-advance and the heat resistance auto-buy can stay switched on after an {panel_awakening} if you choose so in the settings.",
                     "The <strong>i</strong> button on the page opens your <strong>{panel_awakening_history}</strong>.",
@@ -309,11 +347,23 @@ LANG = {
                 ("ul", [
                     "Reach a much deeper floor and {panel_ascension} unlocks; it gets its own page under the prestige tab.",
                     "<strong>Reset:</strong> your {panel_awakening} parameters and Essence - that whole loop starts over; pickaxes, floors and upgrades reset exactly as they do on an {panel_awakening}.",
-                    "<strong>Kept:</strong> your {panel_awakening} level, diamonds, keys, boss and {panel_abyss} progress, golems, enchantments and equipment, the {panel_character}, the skill tree, achievements, worker levels and the {currency_pure_essence} you have banked.",
+                    "<strong>Kept:</strong> your {panel_awakening} level, diamonds, keys, boss and {panel_abyss} progress, golems, {panel_runes}, {panel_souls}, {panel_library} books, pickaxe mastery, enchantments and equipment, the {panel_character}, the skill tree, achievements, worker levels and the {currency_pure_essence} you have banked.",
                     "In return you earn <strong>{currency_pure_essence}</strong>. It buys two parameters: <strong>{ascension_awakening_parameter}</strong> amplifies the bonus of every {panel_awakening} parameter, and <strong>{ascension_essence_reward}</strong> increases the Essence each {panel_awakening} pays.",
                     "Both parameters grow with every level you buy.",
                 ]),
                 ("note", ["When to ascend", "{panel_ascension} speeds up the whole loop rather than a single run. It is worth it once Essence parameters have grown expensive and another {panel_awakening} adds little."]),
+            ],
+        },
+        {
+            "id": "contracts",
+            "title": "Contracts",
+            "dek": "Make your next run harder on purpose, for a bigger reward.",
+            "blocks": [
+                ("ul", [
+                    "The contracts button is on the {panel_awakening} and {panel_ascension} pages. You can pick up to {contract_max_selected} of the {contract_count} contracts for each of the two.",
+                    "A contract makes the run harder - tougher ore, weaker damage, less gold, more heat or shorter timed floors, for example - and raises the Essence or {currency_pure_essence} you earn at the end by {contract_reward_first} to {contract_reward_last}, depending on its difficulty.",
+                    "Your choice takes effect with the next run, not the current one. Contracts stay on until you remove them.",
+                ]),
             ],
         },
         {
@@ -341,7 +391,7 @@ LANG = {
                     "<strong>{package_starter}</strong> can be bought only once per account.",
                     "<strong>Premium</strong> raises your damage, gold and offline earnings for a set period.",
                     "<strong>Time skips</strong> fast-forward the game by a few hours; the payout is calculated from your current power.",
-                    "<strong>Chests</strong> open instantly: {chest_enchantment} gives enchantment materials, the equipment chests and the {chest_mixed} give equipment.",
+                    "<strong>Chests</strong> open instantly: {chest_enchantment} gives enchantment materials, the {chest_mixed} gives equipment.",
                     "<strong>{golem_egg}</strong> hatches a random golem.",
                     "<strong>Key packs</strong> are bought with diamonds; there are packs for both dungeon keys and {currency_abyss_key}.",
                     "<strong>Infinity items</strong> are bought once and survive both {panel_awakening} and {panel_ascension}.",
@@ -355,7 +405,7 @@ LANG = {
             "dek": "Where you track your run, how your progress is kept and how you share it.",
             "blocks": [
                 ("ul", [
-                    "The <strong>{panel_guide}</strong> (the book button) collects the elements, rare ores, bosses, abysses, currencies, pickaxes, pets and golems you have found. Undiscovered ones stay as black silhouettes.",
+                    "The <strong>{panel_guide}</strong> (the book button) collects the elements, rare ores, bosses, abysses, currencies, pickaxes, pets, golems, runes and souls you have found. Undiscovered ones stay as black silhouettes. Its first tab explains how the game's systems work.",
                     "Steam leaderboards, the statistics screen and the <strong>{panel_activity_log}</strong> show your progress. The <strong>{panel_updates}</strong> panel shows the latest update notes.",
                     "The <strong>{button_export_card}</strong> button in the settings shows your <strong>{panel_player_card}</strong> with your key stats; you can save it as a PNG image and share it.",
                     "With <strong>{setting_share_discord}</strong> switched on, your rarest moments - deep floors, legendary drops, boss and {panel_abyss} wins, Arena fights - show up in the #live channel of our Discord server. Only your Steam name and the moment are shown; you can switch it off in the settings.",

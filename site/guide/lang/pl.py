@@ -2,9 +2,9 @@ LANG = {
     "code": "pl",
     "locale": {"group": " ", "decimal": ",", "percent": "{0}%"},
     "title": "Clicker Ore Game - Poradnik gracza",
-    "description": "Jak działa kopalnia: kilofy, pupile, golemy, robotnicy, zaklęcia, umiejętności, postać i wyposażenie, Arena, Przebudzenie, Wzniesienie, bossowie, Otchłań i sklep - w skrócie.",
+    "description": "Jak działa kopalnia: kilofy, pupile, golemy, runy, dusze, robotnicy, zaklęcia, umiejętności, postać i wyposażenie, Arena, Przebudzenie, Wzniesienie, bossowie, Otchłań i sklep - w skrócie.",
     "headline": "Cała kopalnia,<br>w skrócie",
-    "subtitle": "Do czego służy każdy system i gdzie warto poświęcić czas. Bez liczb i wzorów - tylko to, co trzeba wiedzieć.",
+    "subtitle": "Do czego służy każdy system, kiedy się otwiera i gdzie warto poświęcić czas. Bez wzorów - tylko to, co trzeba wiedzieć.",
     "footer": "Gra zmienia się wraz z aktualizacjami; ten poradnik to ogólny przegląd. Ceny przedmiotów za prawdziwe pieniądze pokazuje Steam w twojej walucie.",
     "labels": {
         "contents": "Spis treści",
@@ -44,6 +44,7 @@ LANG = {
         "craft_cost": "Wytwarzanie (pył / fragment / kamień rudy)",
         "amount": "Ilość",
         "chance": "Szansa",
+        "system": "System",
     },
     "currencies": {
         "gold": ["Zdobywasz je, <b>rozbijając rudę</b>; złoto dają też robotnicy, czas offline, darmowe złoto co godzinę, zadania, złote balony, przeskoki czasu i {panel_lucky_spin}.", "Idzie na kilofy, ulepszenia i umiejętności przedmiotów."],
@@ -54,8 +55,9 @@ LANG = {
         "dungeon_key": ["Jeden darmowy klucz dziennie w sklepie, a poza tym diamenty, paczki ze sklepu i {panel_lucky_spin}.", "Wydajesz go na wejście do walki z bossem."],
         "abyss_key": ["Jeden darmowy klucz dziennie w sklepie, a poza tym diamenty i paczki ze sklepu.", "Wydajesz go na wejście do {panel_abyss}."],
         "skill_stone": ["Dają go {panel_trader}, paczki ze sklepu i {panel_lucky_spin}.", "Wydajesz go na wzmacnianie umiejętności aktywnych."],
-        "ore_stone": ["Wypada z każdej rozbitej rudy, a także z osiągnięć, bossów, wypraw do {panel_abyss} i przeskoków czasu; daje go też {panel_lucky_spin}.", "Idzie na wymiany i ich opłaty, wytwarzanie zaklęć i ulepszanie robotników."],
-        "elementium": ["Wytwarza go {panel_trader} z zebranych pierwiastków albo za {currency_ore_stone}; płaci nim też {panel_smith} za sprzedane wyposażenie.", "Idzie na statystyki w panelach {panel_character} i {panel_crystal} oraz na przedmioty w panelu {panel_shop}."],
+        "ore_stone": ["Wypada z każdej rozbitej rudy, a także z osiągnięć, bossów, wypraw do {panel_abyss} i przeskoków czasu; daje go też {panel_lucky_spin}.", "Idzie na wymiany i ich opłaty, wytwarzanie zaklęć, runy, runiczne zwoje i ulepszanie robotników."],
+        "elementium": ["Wytwarza go {panel_trader} z zebranych pierwiastków albo za {currency_ore_stone}; płaci nim też {panel_smith} za sprzedane wyposażenie, a robotnicy mogą go wydobywać.", "Idzie na statystyki w panelach {panel_character} i {panel_crystal}, na przedmioty w panelu {panel_shop}, skrzynie z książkami i ektoplazmę."],
+        "ectoplasm": ["Wytwarza ją tylko {panel_trader}, za {currency_elementium}.", "Idzie na wzmacnianie dusz."],
     },
     "sections": [
         {
@@ -69,24 +71,29 @@ LANG = {
                         "Klikaj każdy złoty balon, każdy {ore_gold_crystal} i każdy słaby punkt, który zobaczysz, i zacznij używać pierwszych umiejętności.",
                         "Odbieraj {panel_welcome_gifts} i sprawdzaj {daily_bonus} każdego dnia, w którym grasz.",
                         "Kup pierwszego pupila, gdy tylko będzie cię na niego stać.",
+                        "Zakręć kołem w panelu {panel_lucky_spin} i ukończ {panel_daily_missions}; jedno i drugie otwiera się wcześnie.",
                     ]],
                     ["Środek", [
                         "Gdy postęp zwolni, wykonaj {panel_awakening} i zdobądź Esencję.",
-                        "Zadania, {panel_daily_missions}, {panel_lucky_spin}, {panel_trader}, drzewko umiejętności i zjawiska pogodowe otwierają się właśnie wtedy.",
+                        "Zadania, {panel_trader}, {panel_runes}, drzewko umiejętności i zjawiska pogodowe otwierają się właśnie wtedy.",
                         "Wybieraj błogosławieństwo za każdym razem, gdy jest oferowane, i rozkładaj Esencję zamiast pakować wszystko w jeden parametr.",
                     ]],
                     ["Późna gra", [
                         "Otwierają się {panel_character}, jej {panel_equipment} i {panel_arena}; w panelu {panel_inventory} zaczynają się gromadzić pierwiastki.",
                         "Walcz z bossami, gdy masz klucz, a potem zacznij wyprawy do {panel_abyss}.",
                         "Dołączają robotnicy, otwierają się gniazda na zaklęcia, a {panel_smith} zaczyna udoskonalać twoje wyposażenie.",
+                        "Otwieraj skrzynie z książkami w panelu {panel_library} i zacznij pisać runiczne zwoje.",
                         "Ulepszaj zbroję, żeby ciepło nie zjadało twoich obrażeń.",
                     ]],
                     ["Długi dystans", [
                         "Dużo głębiej odblokowuje się {panel_ascension} i zeruje całą pętlę {panel_awakening}.",
                         "W zamian zdobywasz {currency_pure_essence}, która trwale przyspiesza każdą kolejną grę.",
+                        "Po kopalni zaczynają krążyć dusze; nigdy się nie zerują.",
                         "Pokonani bossowie otwierają niekończące się poziomy {nightmare} z większymi nagrodami.",
                     ]],
                 ]),
+                ("p", "Tabela pokazuje piętro, które trzeba minąć, aby otworzył się dany system."),
+                ("table", "unlocks"),
                 ("note", ["Warto wiedzieć", "Liczby rosną szybko; gra przechodzi najpierw na skrócony, a później na naukowy zapis. Nic nie jest ograniczane - zmienia się tylko sposób zapisu."]),
                 ("note", ["Krótkie samouczki", "Każdy nowy system przedstawia krótki samouczek, gdy otwiera się po raz pierwszy. Kroki, które przyciemniają ekran, mają przycisk Pomiń."]),
             ],
@@ -111,7 +118,7 @@ LANG = {
                     "Im wyższa {prestige_click_from_dps}, tym większa część obrażeń automatycznych dolicza się również do każdego kliknięcia.",
                     "Każde kliknięcie może być <strong>krytyczne</strong> i uderzyć znacznie mocniej. Szansa i mnożnik krytyka rosną dzięki umiejętnościom, parametrom {panel_awakening}, tytułom i zaklęciom. Gdy szansa na krytyka jest pełna, nadwyżka dalej zwiększa obrażenia krytyczne.",
                     "Co jakiś czas na rudzie pojawia się świecący <strong>słaby punkt</strong>; kliknięcie w niego uderza znacznie mocniej niż zwykłe kliknięcie.",
-                    "Golemy, błogosławieństwa i {daily_bonus} dokładają własne wzmocnienia. Panel {panel_effect_status} pokazuje każdy aktywny efekt i jego źródło.",
+                    "Golemy, runy, książki, błogosławieństwa i {daily_bonus} dokładają własne wzmocnienia. Panel {panel_effect_status} pokazuje każdy aktywny efekt i jego źródło.",
                 ]),
             ],
         },
@@ -128,7 +135,7 @@ LANG = {
                     "Każde z nich ma własne umiejętności otwierane poziomami; część pomaga tylko temu przedmiotowi, część całej rodzinie. Karta z wszystkimi kupionymi umiejętnościami świeci.",
                 ]),
                 ("note", ["Wielki skok", "Na pewnych poziomach moc przedmiotu robi duży skok. Dociągnięcie jednego przedmiotu do kolejnego progu to zwykle najlepsze ulepszenie."]),
-                ("warn", ["Po {panel_awakening}", "{panel_awakening} ponownie blokuje kilofy i zeruje ulepszenia zbroi i pupili oraz mistrzostwo kilofów. Sami pupile zostają twoi."]),
+                ("warn", ["Po {panel_awakening}", "{panel_awakening} ponownie blokuje kilofy i zeruje ulepszenia zbroi i pupili. Sami pupile i mistrzostwo kilofów zostają twoje."]),
             ],
         },
         {
@@ -141,6 +148,35 @@ LANG = {
                     "Golemy same nie zadają obrażeń; zamiast tego ich umiejętności wzmacniają ciebie - obrażenia, złoto, krytyki, {currency_ore_stone} i więcej. Gdy umiejętność jest aktywna, u stóp golema obraca się pierścień w jego kolorze.",
                     "Golemy zdobywają poziomy za rudę, którą rozbijasz. Wyklucie kopii golema, którego już masz, zwiększa jego gwiazdki i wzmacnia jego umiejętności.",
                     "Golemy nigdy się nie zerują - ani przy {panel_awakening}, ani przy {panel_ascension}.",
+                ]),
+            ],
+        },
+        {
+            "id": "runes",
+            "title": "{panel_runes} i {panel_souls}",
+            "dek": "Trwała siła, której nie odbiera żadne {panel_awakening}.",
+            "blocks": [
+                ("ul", [
+                    "<strong>{panel_runes}</strong> to {rune_count} kamieni na ścianie jaskini. Pierwszy otwiera się na piętrze {rune_first_floor}, ostatni na piętrze {rune_last_floor}. Każdy wzmacnia jedną rzecz: obrażenia kliknięć, automatyczne obrażenia, złoto, odporność na ciepło albo mnożnik krytyczny.",
+                    "Runy ulepsza się za {currency_ore_stone} na ich własnej stronie, obok pupili. Na niektórych poziomach ich moc wykonuje duży skok.",
+                    "<strong>{rune_scrolls}</strong> pisze się w panelu {panel_crafter}; potrzebne są {rune_ink}, który wypada z rud za piętrem {rune_scroll_floor}, i {currency_ore_stone}. Obrysowujesz myszą wyblakłe runy, zanim skończy się czas; im dokładniej, tym silniejsze losowe efekty zwoju.",
+                    "Zwoje zakłada się na runy. Każda runa ma gniazda na zwoje ({rune_scroll_slot_count}), które otwierają się wraz z głębokością.",
+                    "<strong>{panel_souls}</strong> to {soul_count} duchów krążących po kopalni; pierwszy pojawia się od piętra {soul_first_floor}, ostatni od piętra {soul_last_floor}. Zwiększają zdobywaną liczbę kamieni rudy, obrażenia w słaby punkt, szansę na pył zaklęć i zarobek offline, a jeden z nich obniża koszt ulepszeń.",
+                    "Dusze wzmacnia {currency_ectoplasm}, którą wytwarza tylko {panel_trader} za {currency_elementium}.",
+                ]),
+                ("note", ["Najpierw poćwicz", "Materiały na zwój są zużywane, zanim zaczniesz rysować. Tryb ćwiczeń nic nie kosztuje i nie ma limitu czasu."]),
+            ],
+        },
+        {
+            "id": "library",
+            "title": "{panel_library}",
+            "dek": "Półka książek, które zawsze pracują dla ciebie.",
+            "blocks": [
+                ("ul", [
+                    "{panel_library} otwiera się na piętrze {library_floor} i mieści {library_book_count} książki. Każda znaleziona książka daje stałą premię, na przykład do obrażeń, złota, zarobku robotników albo czasu na bossa; niczego nie trzeba zakładać.",
+                    "Książki wypadają ze skrzyń kupowanych za {currency_elementium}; są {library_chest_count} ich rodzaje. W droższych skrzyniach są rzadsze książki.",
+                    "Dodatkowe egzemplarze podnoszą gwiazdki książki, najwyżej do {library_max_stars}, i wzmacniają jej premię. Książka z kompletem gwiazdek już nie wypada.",
+                    "Książki nigdy się nie zerują - ani przez {panel_awakening}, ani przez {panel_ascension}.",
                 ]),
             ],
         },
@@ -162,6 +198,7 @@ LANG = {
                     "W miarę schodzenia dołączają nowi robotnicy i już nigdy się nie blokują.",
                     "Daj każdemu robotnikowi kilof; bez kilofa nic nie zarabia. Oddanie kilofa nie obniża twoich własnych obrażeń.",
                     "Zarobek rośnie wraz z twoim postępem, zbiera się w puli i czeka, aż go odbierzesz. Robotników ulepsza się za {currency_ore_stone}.",
+                    "Robotnik wydobywa albo złoto, albo {currency_elementium}; możesz to zmienić za darmo w każdej chwili.",
                 ]),
                 ("warn", ["Odbierz przed {panel_awakening}", "Robotnicy zarabiają tylko przy włączonej grze. {panel_awakening} zachowuje ich poziomy, ale kasuje nieodebrany zarobek."]),
             ],
@@ -202,7 +239,7 @@ LANG = {
             "title": "Pogoda",
             "dek": "Kopalnia ma swoje nastroje.",
             "blocks": [
-                ("p", "W miarę schodzenia w głównej kopalni odblokowują się zjawiska pogodowe. Każde trwa przez jakiś czas i przynosi własne efekty uboczne; niektóre zmieniają też temperaturę piętra. Zjawiska nigdy się nie nakładają, a między dwoma zawsze jest chwila spokoju."),
+                ("p", "W miarę schodzenia w głównej kopalni odblokowują się zjawiska pogodowe. Każde trwa przez jakiś czas i przynosi własne efekty uboczne; niektóre zmieniają też temperaturę piętra. Zjawiska nigdy się nie nakładają, a między dwoma zawsze jest chwila spokoju. {weather_dust_storm} pojawia się od piętra {weather_dust_storm_floor}, {weather_heat_wave} od {weather_heat_wave_floor}, {weather_thunderstorm} od {weather_thunderstorm_floor}, a {weather_blizzard} od {weather_blizzard_floor}."),
             ],
         },
         {
@@ -240,10 +277,11 @@ LANG = {
                 ("ul", [
                     "Atakujesz {panel_crystal} innych graczy i zyskujesz lub tracisz ranking Areny. Liczą się też walki, w których to inni atakują ciebie.",
                     "Dostajesz stałą listę przeciwników; możesz ją odświeżyć kilka razy dziennie za darmo, a potem za diamenty.",
+                    "Gracze są podzieleni na {arena_league_count} lig (najniższa to {league_bronze}, najwyższa - {league_diamond}), a każda liga na dywizje. O miejscu na początku sezonu decyduje twoja najwyższa moc. Jeśli w trakcie sezonu urośniesz w siłę, możesz awansować, ale nigdy nie spadasz, a w nowej dywizji ranking zaczyna się od nowa.",
                     "Codziennie masz kilka darmowych ataków. Gdy się skończą, możesz dalej atakować za diamenty.",
                     "Zwykle wygrywa silniejsza strona; szczęście ma tylko niewielki wpływ.",
                     "Po każdej walce ekran wyniku pokazuje obrażenia, ciosy, krytyki i uniki oraz nowy ranking obu stron. <strong>{panel_match_history}</strong> przechowuje twoje ostatnie walki.",
-                    "Sezony trwają miesiąc. Na koniec ranking się zeruje, najlepsi gracze dostają diamenty, pierwsza trójka zdobywa stały medal, a zwycięzca - tytuł mistrza sezonu.",
+                    "Sezony trwają miesiąc. Na koniec ranking się zeruje, najlepsi gracze każdej dywizji dostają diamenty, a w najwyższej dywizji pierwsza trójka zdobywa stały medal, zwycięzca zaś - tytuł mistrza sezonu. Aby znaleźć się w rankingu, trzeba w sezonie zaatakować przynajmniej raz.",
                 ]),
             ],
         },
@@ -263,7 +301,7 @@ LANG = {
             "title": "{panel_trader}",
             "dek": "Miejsce, w którym nadmiar surowców zamienia się w coś przydatnego.",
             "blocks": [
-                ("p", "Możesz zamienić {currency_ore_stone} na Esencję, {currency_skill_stone} albo {currency_elementium}, przerobić zebrane pierwiastki na {currency_elementium}, wymienić materiały na zaklęcia i {enhancement_stone} na wyższą rangę oraz rozłożyć niechciane zaklęcia. Opłaty za wymianę płaci się, oddając {currency_ore_stone}. Wymiana na {currency_skill_stone} to sposób na wzmacnianie umiejętności bez kupowania czegokolwiek w sklepie."),
+                ("p", "Możesz zamienić {currency_ore_stone} na Esencję, {currency_skill_stone} albo {currency_elementium}, przerobić zebrane pierwiastki na {currency_elementium}, zrobić z niego ektoplazmę, wymienić materiały na zaklęcia i {enhancement_stone} na wyższą rangę oraz rozłożyć niechciane zaklęcia. Opłaty za wymianę płaci się, oddając {currency_ore_stone}. Wymiana na {currency_skill_stone} to sposób na wzmacnianie umiejętności bez kupowania czegokolwiek w sklepie."),
             ],
         },
         {
@@ -291,8 +329,8 @@ LANG = {
             "blocks": [
                 ("ul", [
                     "Po przekroczeniu pewnej głębokości możesz wykonać {panel_awakening}. Każde podejście zaczyna się znów od pierwszego piętra.",
-                    "<strong>Zerowane:</strong> złoto, {currency_taskium}, postęp pięter, odblokowanie, ulepszenia i mistrzostwo kilofów, ulepszenia zbroi i pupili, umiejętności przedmiotów, tytuły, postęp zadań, odnowienia umiejętności, błogosławieństwa, kilofy oddane robotnikom i nieodebrany zarobek robotników.",
-                    "<strong>Zachowane:</strong> diamenty, klucze, Esencja, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, parametry {panel_awakening} i {panel_ascension}, drzewko umiejętności, golemy, postęp bossów i {panel_abyss}, odblokowane panele, nagrody dzienne, poziomy robotników, {panel_character} i jej wyposażenie, twój ranking w panelu {panel_arena} i wszystko, co masz w panelu {panel_inventory}.",
+                    "<strong>Zerowane:</strong> złoto, {currency_taskium}, postęp pięter, odblokowanie i ulepszenia kilofów, ulepszenia zbroi i pupili, umiejętności przedmiotów, tytuły, postęp zadań, odnowienia umiejętności, błogosławieństwa, kilofy oddane robotnikom i nieodebrany zarobek robotników.",
+                    "<strong>Zachowane:</strong> diamenty, klucze, Esencja, {currency_pure_essence}, {currency_skill_stone}, {currency_ore_stone}, {currency_elementium}, parametry {panel_awakening} i {panel_ascension}, mistrzostwo kilofów, drzewko umiejętności, golemy, runy, dusze, {currency_ectoplasm}, książki, wybrane kontrakty, postęp bossów i {panel_abyss}, odblokowane panele, nagrody dzienne, poziomy robotników, {panel_character} i jej wyposażenie, twój ranking w panelu {panel_arena} i wszystko, co masz w panelu {panel_inventory}.",
                     "Zdobyta Esencja zależy od najgłębszego osiągniętego piętra i szybko rośnie z głębokością. Wydawaj ją na stałe parametry.",
                     "Auto-piętro i automatyczny zakup odporności na ciepło mogą pozostać włączone po {panel_awakening}, jeśli tak wybierzesz w ustawieniach.",
                     "Przycisk <strong>i</strong> na tej stronie otwiera <strong>{panel_awakening_history}</strong>.",
@@ -309,11 +347,23 @@ LANG = {
                 ("ul", [
                     "Po dotarciu na znacznie głębsze piętro odblokowuje się {panel_ascension}; ma własną stronę w zakładce prestiżu.",
                     "<strong>Zerowane:</strong> twoje parametry {panel_awakening} i Esencja - ta pętla startuje od zera; kilofy, piętra i ulepszenia zerują się tak samo jak przy {panel_awakening}.",
-                    "<strong>Zachowane:</strong> twój poziom {panel_awakening}, diamenty, klucze, postęp bossów i {panel_abyss}, golemy, zaklęcia i wyposażenie, {panel_character}, drzewko umiejętności, osiągnięcia, poziomy robotników oraz odłożona {currency_pure_essence}.",
+                    "<strong>Zachowane:</strong> twój poziom {panel_awakening}, diamenty, klucze, postęp bossów i {panel_abyss}, golemy, runy, dusze, książki, mistrzostwo kilofów, zaklęcia i wyposażenie, {panel_character}, drzewko umiejętności, osiągnięcia, poziomy robotników oraz odłożona {currency_pure_essence}.",
                     "W zamian zdobywasz <strong>{currency_pure_essence}</strong>. Kupuje ona dwa parametry: <strong>{ascension_awakening_parameter}</strong> wzmacnia bonus każdego parametru {panel_awakening}, a <strong>{ascension_essence_reward}</strong> zwiększa Esencję wypłacaną przez każde {panel_awakening}.",
                     "Oba parametry rosną z każdym kupionym poziomem.",
                 ]),
                 ("note", ["Kiedy wznosić", "{panel_ascension} przyspiesza nie jedno podejście, tylko całą pętlę. Opłaca się, gdy parametry za Esencję zdrożały, a kolejne {panel_awakening} niewiele już daje."]),
+            ],
+        },
+        {
+            "id": "contracts",
+            "title": "Kontrakty",
+            "dek": "Celowo utrudnij sobie następne podejście w zamian za większą nagrodę.",
+            "blocks": [
+                ("ul", [
+                    "Przycisk kontraktów znajdziesz na stronach {panel_awakening} i {panel_ascension}. Dla każdej z nich możesz wybrać najwyżej {contract_max_selected} z {contract_count} kontraktów.",
+                    "Kontrakt utrudnia podejście - na przykład twardsza ruda, mniejsze obrażenia, mniej złota, więcej ciepła albo krótsze piętra na czas - i w zamian zwiększa zdobywaną na końcu Esencję lub Czystą Esencję o {contract_reward_first} do {contract_reward_last}, zależnie od trudności.",
+                    "Wybór działa od następnego podejścia, nie od bieżącego. Kontrakty obowiązują, dopóki ich nie usuniesz.",
+                ]),
             ],
         },
         {
@@ -341,7 +391,7 @@ LANG = {
                     "<strong>{package_starter}</strong> można kupić tylko raz na konto.",
                     "<strong>Premium</strong> podnosi obrażenia, złoto i zarobek offline na określony czas.",
                     "<strong>Przeskoki czasu</strong> przewijają grę o kilka godzin; wypłata liczona jest z twojej obecnej mocy.",
-                    "<strong>Skrzynie</strong> otwierają się od razu: {chest_enchantment} daje materiały na zaklęcia, a skrzynie z wyposażeniem i {chest_mixed} dają wyposażenie.",
+                    "<strong>Skrzynie</strong> otwierają się od razu: {chest_enchantment} daje materiały na zaklęcia, a {chest_mixed} daje wyposażenie.",
                     "<strong>{golem_egg}</strong> daje losowego golema.",
                     "<strong>Paczki kluczy</strong> kupuje się za diamenty; są paczki zarówno kluczy do lochu, jak i {currency_abyss_key}.",
                     "<strong>Przedmioty Infinity</strong> kupuje się raz i przetrwają zarówno {panel_awakening}, jak i {panel_ascension}.",
@@ -355,7 +405,7 @@ LANG = {
             "dek": "Gdzie śledzisz swoje podejście, jak chroniony jest postęp i jak się nim dzielić.",
             "blocks": [
                 ("ul", [
-                    "<strong>{panel_guide}</strong> (przycisk z książką) zbiera znalezione przez ciebie pierwiastki, rzadkie rudy, bossów, otchłanie, waluty, kilofy, pupile i golemy. Nieodkryte pozostają czarnymi sylwetkami.",
+                    "<strong>{panel_guide}</strong> (przycisk z książką) zbiera znalezione przez ciebie pierwiastki, rzadkie rudy, bossów, otchłanie, waluty, kilofy, pupile, golemy, runy i dusze. Nieodkryte pozostają czarnymi sylwetkami. Jego pierwsza karta wyjaśnia, jak działają systemy gry.",
                     "Rankingi Steam, ekran statystyk i <strong>{panel_activity_log}</strong> pokazują twój postęp. Panel <strong>{panel_updates}</strong> pokazuje najnowsze informacje o aktualizacjach.",
                     "Przycisk <strong>{button_export_card}</strong> w ustawieniach pokazuje twoją <strong>{panel_player_card}</strong> z najważniejszymi statystykami; możesz zapisać ją jako obraz PNG i udostępnić.",
                     "Gdy opcja <strong>{setting_share_discord}</strong> jest włączona, twoje najrzadsze chwile - głębokie piętra, legendarne łupy, zwycięstwa nad bossami i w {panel_abyss}, walki na Arenie - pojawiają się na kanale #live naszego serwera Discord. Widać tylko twoją nazwę Steam i samą chwilę; możesz to wyłączyć w ustawieniach.",
