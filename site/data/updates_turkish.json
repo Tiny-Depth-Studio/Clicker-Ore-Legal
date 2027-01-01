@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "body": "<b>YENİLİKLER</b>\n- Arayüzün tamamı yeniden çizildi: düğmeler, paneller, ikonlar, ekipmanlar, kazmalar, beceriler, kutsamalar, kitaplar ve sandıklar artık tek bir tarzda.\n- Her elementin kendi kristal modeli var ve kristaller artık gerçek parçalara ayrılarak kırılıyor.\n- Ana maden yeni derinliklere ulaştıkça görünüm değiştiriyor: 250, 750, 3.000, 10.000, 30.000. kat ve ötesi.\n- On iki yeni dil: Portekizce (Portekiz), Felemenkçe, Danca, Norveççe, İsveççe, Fince, Çekçe, Macarca, Romence, Bulgarca, Yunanca ve Malayca. Mevcut çeviriler de düzeltildi.\n- Oyunun kendi çıkış düğmesiyle çıkarken bu oturumda yaptıklarını özetleyen bir pencere açılıyor.\n\n<b>İYİLEŞTİRMELER</b>\n- Sistemler artık en az 30 kat arayla tek tek açılıyor, oyunun başı daha sakin. Açmış olduğun her şey açık kalır.\n- Rehberin ilk sekmesi hangi sistemin kaçıncı katta açıldığını gösteriyor.\n- Açılış öğreticisi çok daha kısa.\n- Isı göstergesi artık bir termometre; ısı hasarını düşürdüğünde ekranın kenarlarında alevler yükseliyor.\n- Hasar sayıları her vuruşta fırlıyor, düğmeler basınca içe göçüyor.\n- Boş ekipman yuvaları oraya ne takılacağını gösteriyor; takabileceğin bir parça varsa yeşil artı çıkıyor.\n- Kutsama paneli seçimler arasında açık kalıyor.\n- Kat bilgisi, süreler ve can barları ekranda daha az yer kaplıyor.\n- Yeni ulaşılan kat, kat listesinde belirgin biçimde işaretleniyor.\n\n<b>DENGE</b>\n- Cevher Taşı'ndan Öz takası artık 500 yerine 200 Cevher Taşı.\n- Arena saldırı ve savunma gücünü ayrı gösteriyor; şans gücü artık en fazla %2 oynatıyor.\n- Elmas Ligi üç kademeli: 1M, 4M ve 15M güç.\n- Otomatik ısı direnci, ısı sisteminden 15 kat sonra açılıyor.\n- İlk kutsama, ilk Uyanış'tan sonra sunuluyor.\n\n<b>KALDIRILANLAR</b>\n- Mağara duvarındaki bilmeceler kaldırıldı.",
+   "date": "2027-01-02",
+   "id": "2027-01-02_1.16.4",
+   "subtitle": "Yepyeni görünüm, daha sakin bir başlangıç ve on iki yeni dil",
+   "summary": "Arayüz, kristaller ve maden yeniden çizildi, sistemler tek tek açılıyor ve oyun artık 30 dilde.",
+   "title": "1.16.4 Büyük Güncelleme — 2 Ocak 2027",
+   "version": "1.16.4"
+  },
+  {
    "body": "<b>YENİLİKLER</b>\n- Üç yeni arka plan müziği eklendi: Kristal Mağara, Derin Maden ve Fener Yolu; Ayarlar > Ses'ten seçebilirsin, eski müzik de \"Eski\" adıyla duruyor.\n- Arena'da rakiplerin yanındaki \"i\" düğmesi rakibin seviyesini, puanını, gücünü ve savaş statlarını gösteriyor.\n\n<b>İYİLEŞTİRMELER</b>\n- Açılır pencereler daha derli toplu ve simetrik; yazılar küçülmek yerine pencere yazıya göre büyüyor.\n- Arena rakip bilgisi, dövüş sonucu ve maç geçmişi pencereleri sadeleşti; maç geçmişi artık maç sayısı kadar yer kaplıyor.\n- Ayarlar > Genel'deki düğmeler iki sütuna dizildi; uzun yazılar artık küçülmüyor.\n- Bölge kartları, Arena başlığı, kontrat özeti ve mağaza açıklamalarında taşan yazılar düzeltildi.\n- Asansör penceresindeki kat kutusunun yazısı artık her dilde çevrili.\n- Günlük görev kartlarının yazısı ortalandı ve envanter filtreleri satırı eşit paylaşıyor.\n- Cevher kırarken oyunun arka planda yaptığı iş hafifletildi.\n\n<b>DENGE</b>\n- Kontratlar artık karakter, golem ve kazma ustalığı XP'sini artırmıyor.\n- Karakter seviyesi en fazla 150 olabilir.\n- Sezon 4'ten itibaren lig ödülü kademedeki oyuncu sayısıyla büyür, sıralanan herkes ödül alır.\n\n<b>DÜZELTMELER</b>\n- Uyanış ya da Yükseliş anında eski derin cevherin aşırı yüksek golem ve kazma ustalığı XP'si vermesi düzeltildi; etkilenen kayıtlar oyun açılırken onarılıyor.\n- Zayıf noktanın, cevheri kıran tıkta ödülünü vermemesi düzeltildi.\n- Sıcaklık göstergesinin boost, hava olayı ya da kontratın getirdiği ilk ısı eşiğinde güncellenmemesi düzeltildi.\n- Altın göstergesinin çarpan değişince güncellenmemesi düzeltildi.\n- Başlayamayan Altın Kristal'in kaybolması düzeltildi; artık sırada bekliyor.\n- Çok büyük sayılarda küçük kazanç ve harcamaların kayda geçmemesi düzeltildi.\n- Steam sıralamasına skor gönderiminin takılı kalması düzeltildi.\n\nMutlu Noeller! CHRISTMAS2026 kodunu Ayarlar > Promosyon Kodları'na yazarak 50 elmas kazan; kod 27 Aralık 23:59'a (UTC) kadar geçerli ve kullanım sayısı sınırlı.\n\nİyi kazılar!",
    "date": "2026-12-26",
    "id": "2026-12-26_1.15.3",
@@ -170,15 +179,6 @@
    "summary": "Yükseliş katmanı, Saf Öz, para seçici, yeniden düzenlenen başarımlar ve istatistikler.",
    "title": "1.9.21 Güncelleme Notları — 20 Eylül 2026",
    "version": "1.9.21"
-  },
-  {
-   "body": "<b>YENİLİKLER</b>\n- Uçurum eklendi: 700. kattan sonra açılan yeni bölge. Süreye karşı altı aşama kırıyorsunuz; aşama ilerledikçe taş güçleniyor ve size cezalar uygulanıyor.\n- Uçurum aşamaları cevher taşı ve efsun malzemesi veriyor. Süre dolsa da çıksanız da geçtiğiniz aşamaların ödülü sizde kalıyor.\n- Uçurum Anahtarı eklendi: mağazadan elmasla alınıyor, günde bir kez ücretsiz.\n- Zindan Anahtarı artık elmasla satılıyor.\n- Discord Rich Presence eklendi: profilinizde kat, Uyanış seviyesi ve bölge görünüyor.\n- Uçurumda aşama göstergesi eklendi; üzerine gelince o aşamanın ödülünü ve cezalarını gösteriyor.\n\n<b>İYİLEŞTİRMELER</b>\n- Prestij'in adı Uyanış oldu.\n- Boss ve uçurum kartları sadeleşti; ödül ve ceza ayrıntısı bilgi balonunda.\n- Yanıtı ulaşmayan satın alma ya da ücretli çark çevirmesi bir sonraki açılışta kendiliğinden tamamlanıyor.\n- Etkinlik günlüğüne anahtar paketi satın alma satırı eklendi.\n\n<b>DENGE</b>\n- Boss katları, canları ve ödülleri yeniden dengelendi.\n- Başarım ödülleri yeniden dengelendi; geç başarımlar artık çok daha fazla cevher taşı veriyor.\n\n<b>DÜZELTMELER</b>\n- Oyun penceresi kapatıldığında sürecin arka planda kalması ve Steam'de oyunun açık görünmesi düzeltildi.\n- Aynı satın almanın nadiren iki kez ödüllendirilmesi düzeltildi.\n- Steam çevrimdışıyken oyunun açılışta takılması düzeltildi.\n- İşçi gelirinin bir hata sonrasında oturum boyunca durması düzeltildi.\n- Uzun oturumlarda performansı düşüren bir sızıntı kapatıldı.\n\nİyi kazılar!",
-   "date": "2026-09-16",
-   "id": "2026-09-16_1.8.20",
-   "subtitle": "Uçurum açıldı: yeni bölge, yeni anahtar ve Discord Rich Presence!",
-   "summary": "Uçurum bölgesi, Uçurum Anahtarı, Discord Rich Presence, Uyanış adı ve bu turun denge ile düzeltmeleri.",
-   "title": "1.8.20 Güncelleme Notları — 16 Eylül 2026",
-   "version": "1.8.20"
   }
  ],
  "language": "turkish",
