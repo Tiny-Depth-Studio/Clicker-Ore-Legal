@@ -1,9 +1,9 @@
 """Balance numbers for the player guide, read out of the game once and kept here.
 
-Every value below was verified against the game and describes the 1.15.3
+Every value below was verified against the game and describes the 1.16.4
 release. Language files
 never hard-code a number: they use {token} placeholders that build.py fills from
-this file, so a balance change is a one-line edit here instead of an 18-file sweep.
+this file, so a balance change is a one-line edit here instead of a 30-file sweep.
 
 Values are stored as real numbers, never as pre-formatted strings, because the
 thousands separator and the decimal mark differ per language (1.000 / 0,5 in
@@ -11,7 +11,7 @@ Turkish, 1,000 / 0.5 in English). build.py formats them with the locale each
 language file declares.
 """
 
-DATE = "2026-12-28"
+DATE = "2027-01-02"
 
 CURRENCY_COUNT = 11
 
@@ -51,11 +51,11 @@ PET_COUNT = 5
 PET_COSTS = [150, 175, 200, 225, 250]
 PET_DPS_PERCENT_PER_LEVEL = 5
 PET_UPGRADE_GROWTH_PERCENT = 7
-PET_PANEL_FLOOR = 80
+PET_PANEL_FLOOR = 620
 PET_SKILL_COUNT = 6
 
 WORKER_COUNT = 5
-WORKER_SLOT_FLOORS = [400, 650, 850, 1100, 1400]
+WORKER_SLOT_FLOORS = [650, 900, 1100, 1350, 1650]
 WORKER_TICK_SECONDS = 1
 WORKER_INCOME_GROWTH_PERCENT = 1
 WORKER_ELEMENTIUM_GROWTH_PERCENT = 0.5
@@ -71,7 +71,7 @@ SKILL_LEVELS = 7
 SKILL_TOTAL_COST = 63
 SKILL_ALL_TOTAL_COST = 504
 SKILL_LINE_FLOOR = 50
-SKILL_TREE_FLOOR = 180
+SKILL_TREE_FLOOR = 360
 SKILLS = [
     ("skill_ore_breaker", 50, (30, 540), (90, 180), ("hits", 7, 13)),
     ("skill_anger_click", 100, (40, 660), (210, 300), ("multiplier", 2, 5)),
@@ -115,7 +115,7 @@ RARE_ORE_NAME_KEYS = ["rare_ore_1", "rare_ore_2", "rare_ore_3", "rare_ore_4", "r
 
 # Essence = floor(200 * 20 ^ (0.004 * (highest floor - 100))).
 PRESTIGE_FIRST_FLOOR = 100
-PRESTIGE_PANEL_FLOOR = 70
+PRESTIGE_PANEL_FLOOR = 100
 PRESTIGE_ESSENCE_AT_200 = 662
 PRESTIGE_ESSENCE_AT_300 = 2197
 PRESTIGE_ESSENCE_AT_500 = 24136
@@ -135,7 +135,7 @@ PRESTIGE_PARAMETERS = [
 
 # (boss, health mantissa, health exponent, seconds, essence, ore stone)
 BOSS_COUNT = 10
-BOSS_FLOOR = 200
+BOSS_FLOOR = 240
 BOSS_KEY_COST = 1
 BOSSES = [
     ("boss_1", 1.488, 9, 30, 716, 2500),
@@ -158,8 +158,8 @@ TITLE_LAST_FLOOR = 50000
 TITLE_EFFECT_STEP = 0.12
 TITLE_EFFECT_UNLOCKS = [2, 6, 11, 16, 21, 26, 31]
 
-TASK_PANEL_FLOOR = 115
-TASK_SLOT_FLOORS = [115, 225, 325, 425, 525, 625]
+TASK_PANEL_FLOOR = 300
+TASK_SLOT_FLOORS = [300, 400, 500, 600, 700, 800]
 TASK_SLOT_COUNT = 6
 TASK_ACCEPT_COST = 200
 TASK_REFRESH_COST = 25
@@ -170,14 +170,14 @@ TASK_REWARD_MIN = 50
 TASK_REWARD_MAX = 500
 TASKIUM_PER_CLICK = 1
 
-DAILY_MISSION_FLOOR = 40
+DAILY_MISSION_FLOOR = 270
 DAILY_MISSION_COUNT = 5
 DAILY_MISSION_BOOST_MINUTES = 10
 DAILY_MISSION_BOOST_MULTIPLIER = 2
 
-TRADE_FLOOR = 150
+TRADE_FLOOR = 330
 TRADE_SKILL_STONE_TO_ORE_STONE = 5000
-TRADE_ORE_STONE_TO_ESSENCE = 500
+TRADE_ORE_STONE_TO_ESSENCE = 200
 TRADE_ORE_STONE_TO_SKILL_STONE = 5000
 TRADE_ORE_STONE_TO_ELEMENTIUM = 10
 TRADE_ELEMENTIUM_TO_ECTOPLASM = 10
@@ -196,7 +196,7 @@ ENCHANT_SLOT_COUNT = 8
 ENCHANT_SLOT_FLOORS = [500, 800, 1300, 2000, 3000, 4500, 7000, 10000]
 ENCHANT_FALLOFF_FLOORS = 100
 ENCHANT_FALLOFF_MIN_PERCENT = 10
-INVENTORY_FLOOR = 275
+INVENTORY_FLOOR = 450
 
 BALLOON_FLOOR = 50
 BALLOON_MIN_SECONDS = 500
@@ -214,7 +214,7 @@ OFFLINE_MAX_HOURS = 12
 PLAYTIME_REWARD_MINUTES = 60
 PLAYTIME_REWARD_MULTIPLIER = 50
 
-LUCKY_FLOOR = 30
+LUCKY_FLOOR = 160
 LUCKY_SLOT_COUNT = 8
 LUCKY_CYCLE_HOURS = 3
 LUCKY_FREE_SPINS = 1
@@ -270,7 +270,7 @@ CHEST_REWARDS = [
     ("rarity_legendary", "piece", 3, 80),
 ]
 
-INSCRIPTION_FLOOR = 220
+ELEVATOR_FLOOR = 200
 
 WEATHER_FLOORS = [
     ("weather_dust_storm", 120),
@@ -279,27 +279,27 @@ WEATHER_FLOORS = [
     ("weather_blizzard", 550),
 ]
 
-CHARACTER_FLOOR = 250
-SHOP_FLOOR = 275
-SMITH_FLOOR = 325
+CHARACTER_FLOOR = 390
+SHOP_FLOOR = 450
+SMITH_FLOOR = 530
 
-ARENA_FLOOR = 300
+ARENA_FLOOR = 560
 ARENA_LEAGUE_COUNT = 5
 
-GOLEM_FLOOR = 400
-ABYSS_FLOOR = 700
+GOLEM_FLOOR = 680
+ABYSS_FLOOR = 740
 
 RUNE_COUNT = 5
-RUNE_FLOORS = [150, 230, 320, 420, 520]
-RUNE_SCROLL_FLOOR = 500
+RUNE_FLOORS = [420, 500, 590, 690, 790]
+RUNE_SCROLL_FLOOR = 710
 RUNE_SCROLL_SLOT_COUNT = 4
-RUNE_SCROLL_SLOT_FLOORS = [500, 1000, 2000, 4000]
+RUNE_SCROLL_SLOT_FLOORS = [710, 1000, 2000, 4000]
 RUNE_SCROLL_TIER_COUNT = 4
 
 SOUL_COUNT = 5
 SOUL_FLOORS = [1500, 2500, 4000, 6000, 10000]
 
-LIBRARY_FLOOR = 350
+LIBRARY_FLOOR = 590
 LIBRARY_BOOK_COUNT = 24
 LIBRARY_CHEST_COUNT = 3
 LIBRARY_MAX_STARS = 5
@@ -312,26 +312,26 @@ ASCENSION_FLOOR = 1000
 
 # (name from names.py, floor that has to be passed); the systems of the guide in the order they open.
 UNLOCKS = [
-    ("panel_lucky_spin", LUCKY_FLOOR),
-    ("panel_daily_missions", DAILY_MISSION_FLOOR),
-    ("panel_pets", PET_PANEL_FLOOR),
     ("panel_awakening", PRESTIGE_FIRST_FLOOR),
+    ("panel_lucky_spin", LUCKY_FLOOR),
+    ("panel_elevator", ELEVATOR_FLOOR),
+    ("ore_gold_crystal", CRYSTAL_FLOOR),
+    ("panel_dungeon", BOSS_FLOOR),
+    ("panel_daily_missions", DAILY_MISSION_FLOOR),
     ("panel_tasks", TASK_PANEL_FLOOR),
     ("panel_trader", TRADE_FLOOR),
-    ("panel_runes", RUNE_FLOORS[0]),
     ("panel_skill_tree", SKILL_TREE_FLOOR),
-    ("panel_dungeon", BOSS_FLOOR),
-    ("ore_gold_crystal", CRYSTAL_FLOOR),
-    ("inscription", INSCRIPTION_FLOOR),
     ("panel_character", CHARACTER_FLOOR),
+    ("panel_runes", RUNE_FLOORS[0]),
     ("panel_shop", SHOP_FLOOR),
     ("panel_inventory", INVENTORY_FLOOR),
-    ("panel_arena", ARENA_FLOOR),
-    ("panel_smith", SMITH_FLOOR),
-    ("panel_library", LIBRARY_FLOOR),
-    ("panel_golems", GOLEM_FLOOR),
-    ("panel_workers", WORKER_SLOT_FLOORS[0]),
     ("panel_enchantments", ENCHANT_SLOT_FLOORS[0]),
+    ("panel_smith", SMITH_FLOOR),
+    ("panel_arena", ARENA_FLOOR),
+    ("panel_library", LIBRARY_FLOOR),
+    ("panel_pets", PET_PANEL_FLOOR),
+    ("panel_workers", WORKER_SLOT_FLOORS[0]),
+    ("panel_golems", GOLEM_FLOOR),
     ("rune_scrolls", RUNE_SCROLL_FLOOR),
     ("panel_abyss", ABYSS_FLOOR),
     ("panel_ascension", ASCENSION_FLOOR),
@@ -340,6 +340,6 @@ UNLOCKS = [
 
 SAVE_SECONDS = 15
 
-LANGUAGE_COUNT = 18
+LANGUAGE_COUNT = 30
 
 SCALARS = [key for key, value in list(globals().items()) if key.isupper() and isinstance(value, (int, float))]

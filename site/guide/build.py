@@ -23,6 +23,7 @@ import render as render_module
 LANGUAGES = [
     "en", "tr", "de", "fr", "es", "es_la", "it", "pl", "pt_br", "ru", "uk",
     "ja", "ko", "zh_hans", "zh_hant", "th", "id", "vi",
+    "pt", "nl", "da", "no", "sv", "fi", "cs", "hu", "ro", "bg", "el", "ms",
 ]
 
 _CACHE = {}

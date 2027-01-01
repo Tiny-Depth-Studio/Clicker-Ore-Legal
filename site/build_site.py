@@ -45,7 +45,10 @@ UPDATE_FILES = {
     "es_la": "spanish_latin_america", "it": "italian", "pl": "polish", "pt_br": "portuguese_brazil",
     "ru": "russian", "uk": "ukrainian", "ja": "japanese", "ko": "korean", "zh_hans": "chinese_simplified",
     "zh_hant": "chinese_traditional", "th": "thai", "id": "indonesian", "vi": "vietnamese",
+    "pt": "portuguese", "nl": "dutch", "da": "danish", "no": "norwegian", "sv": "swedish", "fi": "finnish",
+    "cs": "czech", "hu": "hungarian", "ro": "romanian", "bg": "bulgarian", "el": "greek", "ms": "malay",
 }
+FALLBACK_UPDATE_FILE = "english"
 
 
 def load(name):
@@ -55,10 +58,16 @@ def load(name):
 def news(codes, hub):
     result = {}
     for code in codes:
-        entries = load("updates_{0}.json".format(UPDATE_FILES[code]))["entries"]
+        name = "updates_{0}.json"
+        own = name.format(UPDATE_FILES[code])
+        lang = None
+        if not os.path.exists(os.path.join(HERE, "data", own)):
+            own = name.format(FALLBACK_UPDATE_FILE)
+            lang = "en"
+        entries = load(own)["entries"]
         entries = sorted(entries, key=lambda entry: entry["date"], reverse=True)
         result[code] = [{"title": entry["title"], "summary": entry.get("summary") or entry.get("subtitle", ""),
-                         "date": entry["date"], "url": hub} for entry in entries]
+                         "date": entry["date"], "url": hub, "lang": lang} for entry in entries]
     return result
 
 

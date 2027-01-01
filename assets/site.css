@@ -583,3 +583,8 @@
   .cur-pureessence { --dot: #d7bff5; }
   .cur-elementium { --dot: #e07f9e; }
   .cur-ectoplasm { --dot: #8fe3b4; }
+
+  /* The unlock table scrolls inside its own frame on phones instead of widening the whole guide. */
+  @media (max-width: 860px) {
+    .guide { grid-template-columns: minmax(0, 1fr); }
+  }

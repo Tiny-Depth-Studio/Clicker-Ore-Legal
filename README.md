@@ -5,7 +5,7 @@ Game site for Clicker Ore, served by GitHub Pages at https://tiny-depth-studio.g
 Shipped game builds read the privacy policy, the terms, `player_guide_<code>.html` and `site/data/updates_<language>.json`
 from here, so the address and those file names must not move.
 
-The site comes in the 18 languages the game ships. English is `index.html`; every other language is
+The site comes in the 30 languages the game ships. English is `index.html`; every other language is
 `<code>/index.html`, and the guides are `player_guide_<code>.html`. A flag menu in the top bar switches language.
 The privacy policy and terms stay in English.
 
