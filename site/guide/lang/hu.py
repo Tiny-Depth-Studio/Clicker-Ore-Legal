@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["<b>Ércek szétzúzásával</b> szerzed; aranyat hoznak a munkások, az offline idő, az óránkénti ingyenes arany, a feladatok, az arany léggömbök, az időugrások és a {panel_lucky_spin} is.", "Csákányokra, fejlesztésekre és a tárgyak képességeire költöd."],
         "diamond": ["Forrásai: <b>{panel_store}</b>, promóciós kódok, az Aréna szezonjutalmai és {panel_lucky_spin}.", "Társakra, gólemekre, végtelen tárgyakra, időugrásokra, ládákra, kulcscsomagokra, további Aréna-támadásokra és a {panel_shop} kínálatának frissítésére költöd."],
-        "essence": ["Az <b>{panel_awakening}</b> jutalma; valamennyit a bossok, a feladatok, a {panel_trader}, az Áruház csomagjai és a {panel_lucky_spin} is adnak.", "Az {panel_awakening} állandó paramétereire költöd."],
+        "essence": ["Az <b>{panel_awakening}</b> jutalma; valamennyit a bossok, a {panel_trader}, az Áruház csomagjai és a {panel_lucky_spin} is adnak.", "Az {panel_awakening} állandó paramétereire költöd."],
         "pure_essence": ["A <b>{panel_ascension}</b> jutalma; máshonnan nem szerezhető.", "Csak a {panel_ascension} paramétereire költheted."],
         "taskium": ["Az ércre való minden kattintással szerzel egy keveset, és a {panel_lucky_spin} is ad valamennyit.", "Feladatok elfogadására és cseréjére költöd."],
         "dungeon_key": ["Naponta egy kulcs ingyenes az Áruházban, a többi gyémántért kapható; az Áruház csomagjai és a {panel_lucky_spin} is adnak.", "Bossharcba való belépésre költöd."],

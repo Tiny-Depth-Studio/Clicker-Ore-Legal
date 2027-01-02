@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Ganho <b>quebrando minério</b>; trabalhadores, tempo offline, o ouro grátis por hora, tarefas, balões dourados, saltos de tempo e a {panel_lucky_spin} também rendem ouro.", "Vai para picaretas, melhorias e habilidades de item."],
         "diamond": ["Vem da <b>{panel_store}</b>, de códigos promocionais, de prêmios de temporada da Arena e da {panel_lucky_spin}.", "Gasto em mascotes, golens, itens Infinity, saltos de tempo, baús, pacotes de chaves, ataques extras na Arena e renovações do {panel_shop}."],
-        "essence": ["É a recompensa do <b>{panel_awakening}</b>; chefes, tarefas, o {panel_trader}, pacotes da loja e a {panel_lucky_spin} também dão um pouco.", "Gasta em parâmetros permanentes de {panel_awakening}."],
+        "essence": ["É a recompensa do <b>{panel_awakening}</b>; chefes, o {panel_trader}, pacotes da loja e a {panel_lucky_spin} também dão um pouco.", "Gasta em parâmetros permanentes de {panel_awakening}."],
         "pure_essence": ["É a recompensa da <b>{panel_ascension}</b>; não vem de nenhum outro lugar.", "Gasta somente em parâmetros de {panel_ascension}."],
         "taskium": ["Um pouco é ganho a cada clique em um minério, e a {panel_lucky_spin} também dá um pouco.", "Gasto para aceitar e renovar tarefas."],
         "dungeon_key": ["Uma chave grátis por dia na loja, além de diamantes, pacotes da loja e a {panel_lucky_spin}.", "Gasta para entrar em uma luta contra chefe."],

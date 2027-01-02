@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Verdien je door <b>erts te breken</b>; arbeiders, offline tijd, het gratis goud per uur, taken, goudballonnen, tijdsprongen en het {panel_lucky_spin} leveren ook goud op.", "Geef je uit aan pikhouwelen, upgrades en vaardigheden van voorwerpen."],
         "diamond": ["Komt uit de <b>{panel_store}</b>, promocodes, seizoensbeloningen van de Arena en het {panel_lucky_spin}.", "Geef je uit aan huisdieren, golems, Oneindige voorwerpen, tijdsprongen, kisten, sleutelpakketten, extra Arena-aanvallen en het vernieuwen van de {panel_shop}."],
-        "essence": ["De beloning voor een <b>{panel_awakening}</b>; bazen, taken, de {panel_trader}, pakketten uit de winkel en het {panel_lucky_spin} geven ook wat.", "Geef je uit aan permanente parameters van de {panel_awakening}."],
+        "essence": ["De beloning voor een <b>{panel_awakening}</b>; bazen, de {panel_trader}, pakketten uit de winkel en het {panel_lucky_spin} geven ook wat.", "Geef je uit aan permanente parameters van de {panel_awakening}."],
         "pure_essence": ["De beloning voor een <b>{panel_ascension}</b>; je krijgt die nergens anders.", "Geef je alleen uit aan parameters van de {panel_ascension}."],
         "taskium": ["Je verdient een beetje met elke klik op een erts, en het {panel_lucky_spin} geeft ook wat.", "Geef je uit aan het accepteren en vernieuwen van taken."],
         "dungeon_key": ["Eén gratis sleutel per dag in de winkel, en verder via diamanten, pakketten uit de winkel en het {panel_lucky_spin}.", "Gebruik je om een gevecht met een baas te beginnen."],

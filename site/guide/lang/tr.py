@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["<b>Cevher kırarak</b> kazanılır; ayrıca işçiler, çevrimdışı süre, saatlik ücretsiz altın, görevler, altın balonlar, zaman atlamaları ve {panel_lucky_spin} altın getirir.", "Kazmalara, yükseltmelere ve eşya yeteneklerine gider."],
         "diamond": ["<b>{panel_store}</b>, promosyon kodları, Arena sezon ödülleri ve {panel_lucky_spin} elmas verir.", "Petlere, golemlere, Sonsuz eşyalara, zaman atlamaya, sandıklara, anahtar paketlerine, ek Arena saldırılarına ve {panel_shop} yenilemelerine harcanır."],
-        "essence": ["<b>{panel_awakening}</b> ödülüdür; ayrıca bosslar, görevler, {panel_trader}, mağaza paketleri ve {panel_lucky_spin} biraz verir.", "Kalıcı {panel_awakening} parametrelerine harcanır."],
+        "essence": ["<b>{panel_awakening}</b> ödülüdür; ayrıca bosslar, {panel_trader}, mağaza paketleri ve {panel_lucky_spin} biraz verir.", "Kalıcı {panel_awakening} parametrelerine harcanır."],
         "pure_essence": ["<b>{panel_ascension}</b> ödülüdür; başka hiçbir yerden gelmez.", "Yalnızca {panel_ascension} parametrelerine harcanır."],
         "taskium": ["Cevhere yapılan her tıklamada biraz kazanılır; ayrıca {panel_lucky_spin} verir.", "Görev kabul etmeye ve görev yenilemeye gider."],
         "dungeon_key": ["Mağazada günde bir bedava anahtar; ayrıca elmas, mağaza paketleri ve {panel_lucky_spin}.", "Boss dövüşüne girmek için harcanır."],

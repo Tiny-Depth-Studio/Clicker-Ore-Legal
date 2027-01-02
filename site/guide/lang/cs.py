@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Získáváš ho <b>rozbíjením rud</b>; zlato přinášejí i dělníci, čas strávený offline, hodinové zlato zdarma, úkoly, zlaté balonky, přeskočení času a {panel_lucky_spin}.", "Utrácíš ho za krumpáče, vylepšení a schopnosti předmětů."],
         "diamond": ["Dává je <b>{panel_store}</b>, promo kódy, sezónní odměny Arény a {panel_lucky_spin}.", "Utrácíš je za mazlíčky, golemy, nekonečné předměty, přeskočení času, truhly, balíčky klíčů, další útoky v Aréně a za novou nabídku, kterou má {panel_shop}."],
-        "essence": ["Je to odměna za <b>{panel_awakening}</b>; trochu jí dávají i bossové, úkoly, {panel_trader}, balíčky z Obchodu a {panel_lucky_spin}.", "Utrácíš ji za trvalé parametry {panel_awakening}."],
+        "essence": ["Je to odměna za <b>{panel_awakening}</b>; trochu jí dávají i bossové, {panel_trader}, balíčky z Obchodu a {panel_lucky_spin}.", "Utrácíš ji za trvalé parametry {panel_awakening}."],
         "pure_essence": ["Je to odměna za <b>{panel_ascension}</b>; odjinud ji nezískáš.", "Utrácíš ji jen za parametry {panel_ascension}."],
         "taskium": ["Trochu ho získáš každým kliknutím na rudu a něco přidá i {panel_lucky_spin}.", "Utrácíš ho za přijímání a obnovu úkolů."],
         "dungeon_key": ["Jeden klíč denně máš v Obchodě zdarma, další jsou za diamanty a v balíčcích z Obchodu; dává je i {panel_lucky_spin}.", "Utrácíš ho za vstup do souboje s bossem."],

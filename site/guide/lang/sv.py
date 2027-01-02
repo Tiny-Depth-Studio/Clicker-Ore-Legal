@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Tjänas genom att <b>krossa malm</b>; arbetare, offlinetid, gratisguldet varje timme, uppgifter, guldballonger, tidshopp och {panel_lucky_spin}et ger också guld.", "Spenderas på hackor, uppgraderingar och föremålens färdigheter."],
         "diamond": ["Kommer från <b>{panel_store}en</b>, kampanjkoder, arenans säsongsbelöningar och {panel_lucky_spin}et.", "Spenderas på husdjur, golemer, oändliga föremål, tidshopp, kistor, nyckelpaket, extra arenaattacker och förnyelser av {panel_shop}en."],
-        "essence": ["Belöningen för ett <b>{panel_awakening}</b>; bossar, uppgifter, {panel_trader}n, paket i butiken och {panel_lucky_spin}et ger också en del.", "Spenderas på permanenta {panel_awakening}parametrar."],
+        "essence": ["Belöningen för ett <b>{panel_awakening}</b>; bossar, {panel_trader}n, paket i butiken och {panel_lucky_spin}et ger också en del.", "Spenderas på permanenta {panel_awakening}parametrar."],
         "pure_essence": ["Belöningen för en <b>{panel_ascension}</b>; den går inte att få på något annat sätt.", "Spenderas bara på {panel_ascension}sparametrar."],
         "taskium": ["Du får lite vid varje klick på en malm, och {panel_lucky_spin}et ger en del.", "Spenderas på att acceptera och förnya uppgifter."],
         "dungeon_key": ["En gratis nyckel om dagen i butiken, dessutom via diamanter, paket i butiken och {panel_lucky_spin}et.", "Spenderas på att gå in i en bosstrid."],

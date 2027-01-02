@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Zdobywasz je, <b>rozbijając rudę</b>; złoto dają też robotnicy, czas offline, darmowe złoto co godzinę, zadania, złote balony, przeskoki czasu i {panel_lucky_spin}.", "Idzie na kilofy, ulepszenia i umiejętności przedmiotów."],
         "diamond": ["Dają je <b>{panel_store}</b>, kody promocyjne, nagrody za sezon Areny i {panel_lucky_spin}.", "Wydajesz je na pupili, golemy, przedmioty Infinity, przeskoki czasu, skrzynie, paczki kluczy, dodatkowe ataki na Arenie i odświeżanie oferty w panelu {panel_shop}."],
-        "essence": ["To nagroda z <b>{panel_awakening}</b>; trochę dają też bossowie, zadania, {panel_trader}, paczki ze sklepu i {panel_lucky_spin}.", "Wydajesz ją na stałe parametry {panel_awakening}."],
+        "essence": ["To nagroda z <b>{panel_awakening}</b>; trochę dają też bossowie, {panel_trader}, paczki ze sklepu i {panel_lucky_spin}.", "Wydajesz ją na stałe parametry {panel_awakening}."],
         "pure_essence": ["To nagroda z <b>{panel_ascension}</b>; nie pochodzi znikąd indziej.", "Wydajesz ją wyłącznie na parametry {panel_ascension}."],
         "taskium": ["Odrobina wpada przy każdym kliknięciu w rudę, trochę daje też {panel_lucky_spin}.", "Idzie na przyjmowanie i odświeżanie zadań."],
         "dungeon_key": ["Jeden darmowy klucz dziennie w sklepie, a poza tym diamenty, paczki ze sklepu i {panel_lucky_spin}.", "Wydajesz go na wejście do walki z bossem."],

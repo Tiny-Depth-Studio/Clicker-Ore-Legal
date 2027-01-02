@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Se gana <b>rompiendo mineral</b>; los trabajadores, el tiempo sin conexión, el oro gratis por hora, las tareas, los globos dorados, los saltos de tiempo y la {panel_lucky_spin} también dan oro.", "Se gasta en picos, mejoras y habilidades de objeto."],
         "diamond": ["Viene de la <b>{panel_store}</b>, de códigos promocionales, de recompensas de temporada de la Arena y de la {panel_lucky_spin}.", "Se gasta en mascotas, gólems, objetos Infinity, saltos de tiempo, cofres, paquetes de llaves, ataques extra en la Arena y renovaciones del {panel_shop}."],
-        "essence": ["Es la recompensa del <b>{panel_awakening}</b>; los jefes, las tareas, el {panel_trader}, los paquetes de la tienda y la {panel_lucky_spin} también dan algo.", "Se gasta en parámetros permanentes de {panel_awakening}."],
+        "essence": ["Es la recompensa del <b>{panel_awakening}</b>; los jefes, el {panel_trader}, los paquetes de la tienda y la {panel_lucky_spin} también dan algo.", "Se gasta en parámetros permanentes de {panel_awakening}."],
         "pure_essence": ["Es la recompensa de la <b>{panel_ascension}</b>; no llega de ningún otro sitio.", "Se gasta solo en parámetros de {panel_ascension}."],
         "taskium": ["Se gana un poco con cada clic en un mineral, y la {panel_lucky_spin} también da algo.", "Se gasta en aceptar y renovar tareas."],
         "dungeon_key": ["Una llave gratis al día en la tienda, además de diamantes, paquetes de la tienda y la {panel_lucky_spin}.", "Se gasta para entrar en un combate contra un jefe."],

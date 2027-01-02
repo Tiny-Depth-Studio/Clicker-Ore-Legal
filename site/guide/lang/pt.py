@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Ganha-se a <b>partir minério</b>; os trabalhadores, o tempo offline, o ouro grátis por hora, as tarefas, os balões dourados, os saltos no tempo e a {panel_lucky_spin} também dão ouro.", "Gasta-se em picaretas, melhorias e habilidades de itens."],
         "diamond": ["Vem da <b>{panel_store}</b>, dos códigos promocionais, das recompensas de época da Arena e da {panel_lucky_spin}.", "Gasta-se em mascotes, golens, itens Infinitos, saltos no tempo, baús, pacotes de chaves, ataques extra na Arena e renovações do {panel_shop}."],
-        "essence": ["É a recompensa do <b>{panel_awakening}</b>; os bosses, as tarefas, o {panel_trader}, os pacotes da loja e a {panel_lucky_spin} também dão alguma.", "Gasta-se em parâmetros permanentes de {panel_awakening}."],
+        "essence": ["É a recompensa do <b>{panel_awakening}</b>; os bosses, o {panel_trader}, os pacotes da loja e a {panel_lucky_spin} também dão alguma.", "Gasta-se em parâmetros permanentes de {panel_awakening}."],
         "pure_essence": ["É a recompensa da <b>{panel_ascension}</b>; não vem de mais lado nenhum.", "Gasta-se apenas em parâmetros de {panel_ascension}."],
         "taskium": ["Ganha-se um pouco em cada clique num minério, e a {panel_lucky_spin} também dá algum.", "Gasta-se a aceitar e a renovar tarefas."],
         "dungeon_key": ["Há uma chave grátis por dia na loja; também se obtém com diamantes, em pacotes da loja e na {panel_lucky_spin}.", "Gasta-se para entrar num combate contra um boss."],

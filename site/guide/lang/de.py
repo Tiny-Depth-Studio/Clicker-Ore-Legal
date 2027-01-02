@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Wird durch <b>Erzabbau</b> verdient; auch Arbeiter, Offline-Zeit, das stündliche Gratis-Gold, Aufgaben, goldene Ballons, Zeitsprünge und das {panel_lucky_spin} bringen Gold.", "Fließt in Spitzhacken, Verbesserungen und Gegenstandsfertigkeiten."],
         "diamond": ["Kommt aus dem <b>{panel_store}</b>, aus Aktionscodes, Arena-Saisonbelohnungen und dem {panel_lucky_spin}.", "Wird für Begleiter, Golems, Unendlichkeits-Gegenstände, Zeitsprünge, Truhen, Schlüsselpakete, zusätzliche Arena-Angriffe und das Erneuern im {panel_shop} ausgegeben."],
-        "essence": ["Die Belohnung des <b>{panel_awakening}</b>; auch Bosse, Aufgaben, der {panel_trader}, Shop-Pakete und das {panel_lucky_spin} geben etwas.", "Wird für dauerhafte {panel_awakening}-Parameter ausgegeben."],
+        "essence": ["Die Belohnung des <b>{panel_awakening}</b>; auch Bosse, der {panel_trader}, Shop-Pakete und das {panel_lucky_spin} geben etwas.", "Wird für dauerhafte {panel_awakening}-Parameter ausgegeben."],
         "pure_essence": ["Die Belohnung des <b>{panel_ascension}</b>; es gibt keine andere Quelle.", "Wird ausschließlich für {panel_ascension}-Parameter ausgegeben."],
         "taskium": ["Bei jedem Klick auf ein Erz fällt etwas davon ab, und auch das {panel_lucky_spin} gibt welches.", "Wird zum Annehmen und Neuwürfeln von Aufgaben gebraucht."],
         "dungeon_key": ["Ein Gratisschlüssel pro Tag im Shop, dazu Diamanten, Shop-Pakete und das {panel_lucky_spin}.", "Wird für den Eintritt in einen Bosskampf ausgegeben."],

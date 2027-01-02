@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["<b>鉱石を砕いて</b>手に入ります。作業員、オフライン時間、毎時の無料ゴールド、タスク、黄金の風船、タイムスキップ、{panel_lucky_spin}からもゴールドが入ります。", "ツルハシ、強化、アイテムスキルに使います。"],
         "diamond": ["<b>{panel_store}</b>、プロモコード、アリーナのシーズン報酬、{panel_lucky_spin}から手に入ります。", "ペット、ゴーレム、インフィニティアイテム、タイムスキップ、宝箱、キーパック、アリーナの追加攻撃、{panel_shop}の品ぞろえ更新に使います。"],
-        "essence": ["<b>{panel_awakening}</b>の報酬です。ボス、タスク、{panel_trader}、ショップのパック、{panel_lucky_spin}も少しくれます。", "永続的な{panel_awakening}パラメータに使います。"],
+        "essence": ["<b>{panel_awakening}</b>の報酬です。ボス、{panel_trader}、ショップのパック、{panel_lucky_spin}も少しくれます。", "永続的な{panel_awakening}パラメータに使います。"],
         "pure_essence": ["<b>{panel_ascension}</b>の報酬で、ほかに入手先はありません。", "{panel_ascension}のパラメータにのみ使います。"],
         "taskium": ["鉱石をクリックするたびに少しずつ貯まり、{panel_lucky_spin}でももらえます。", "タスクの受注と引き直しに使います。"],
         "dungeon_key": ["ショップで一日一個は無料。ほかにダイヤ、ショップのパック、{panel_lucky_spin}から。", "ボス戦に入るために使います。"],

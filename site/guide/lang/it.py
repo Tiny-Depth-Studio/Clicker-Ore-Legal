@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Si guadagna <b>spaccando minerale</b>; anche lavoratori, tempo offline, oro gratis orario, incarichi, palloncini dorati, salti temporali e {panel_lucky_spin} portano oro.", "Serve per picconi, potenziamenti e abilità degli oggetti."],
         "diamond": ["Arriva dal <b>{panel_store}</b>, dai codici promozionali, dalle ricompense di stagione dell'Arena e dal {panel_lucky_spin}.", "Serve per compagni, golem, oggetti Infinity, salti temporali, bauli, pacchetti di chiavi, attacchi extra nell'Arena e rinnovi della {panel_shop}."],
-        "essence": ["È la ricompensa del <b>{panel_awakening}</b>; ne danno un po' anche boss, incarichi, {panel_trader}, pacchetti del negozio e {panel_lucky_spin}.", "Serve per i parametri permanenti del {panel_awakening}."],
+        "essence": ["È la ricompensa del <b>{panel_awakening}</b>; ne danno un po' anche boss, {panel_trader}, pacchetti del negozio e {panel_lucky_spin}.", "Serve per i parametri permanenti del {panel_awakening}."],
         "pure_essence": ["È la ricompensa dell'<b>{panel_ascension}</b>; non arriva da nessun'altra parte.", "Serve soltanto per i parametri dell'{panel_ascension}."],
         "taskium": ["Se ne guadagna un po' a ogni clic su un minerale, e anche il {panel_lucky_spin} ne dà.", "Serve per accettare e rigenerare gli incarichi."],
         "dungeon_key": ["Una chiave gratis al giorno nel negozio, più diamanti, pacchetti del negozio e {panel_lucky_spin}.", "Serve per entrare in uno scontro con un boss."],

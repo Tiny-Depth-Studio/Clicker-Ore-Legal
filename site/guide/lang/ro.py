@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Se câștigă <b>spărgând minereu</b>; aduc aur și muncitorii, timpul offline, aurul gratuit din fiecare oră, sarcinile, baloanele de aur, salturile în timp și {panel_lucky_spin}.", "Se cheltuie pe târnăcoape, îmbunătățiri și abilitățile obiectelor."],
         "diamond": ["Vine din <b>{panel_store}</b>, din coduri promoționale, din recompensele de sezon din Arenă și de la {panel_lucky_spin}.", "Se cheltuie pe companioni, golemi, obiecte Infinite, salturi în timp, cufere, pachete de chei, atacuri suplimentare în Arenă și reînnoirea ofertei din {panel_shop}."],
-        "essence": ["E recompensa pentru <b>{panel_awakening}</b>; mai primești puțină de la boși, din sarcini, de la {panel_trader}, din pachetele din magazin și de la {panel_lucky_spin}.", "Se cheltuie pe parametrii permanenți de {panel_awakening}."],
+        "essence": ["E recompensa pentru <b>{panel_awakening}</b>; mai primești puțină de la boși, de la {panel_trader}, din pachetele din magazin și de la {panel_lucky_spin}.", "Se cheltuie pe parametrii permanenți de {panel_awakening}."],
         "pure_essence": ["E recompensa pentru <b>{panel_ascension}</b>; nu vine din nicio altă parte.", "Se cheltuie doar pe parametrii de {panel_ascension}."],
         "taskium": ["Câștigi puțin la fiecare clic pe minereu, iar {panel_lucky_spin} îți mai aduce puțin.", "Se cheltuie pe acceptarea și reînnoirea sarcinilor."],
         "dungeon_key": ["O cheie gratuită pe zi în magazin, plus diamante, pachetele din magazin și {panel_lucky_spin}.", "Se cheltuie la intrarea într-o luptă cu un boss."],

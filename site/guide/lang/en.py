@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Earned by <b>breaking ore</b>; workers, offline time, the hourly free gold, tasks, gold balloons, time skips and {panel_lucky_spin} bring gold too.", "Spent on pickaxes, upgrades and item skills."],
         "diamond": ["Comes from the <b>{panel_store}</b>, promo codes, Arena season rewards and {panel_lucky_spin}.", "Spent on pets, golems, Infinity items, time skips, chests, key packs, extra Arena attacks and {panel_shop} refreshes."],
-        "essence": ["The <b>{panel_awakening}</b> reward; bosses, tasks, {panel_trader}, store packs and {panel_lucky_spin} give some as well.", "Spent on permanent {panel_awakening} parameters."],
+        "essence": ["The <b>{panel_awakening}</b> reward; bosses, {panel_trader}, store packs and {panel_lucky_spin} give some as well.", "Spent on permanent {panel_awakening} parameters."],
         "pure_essence": ["The <b>{panel_ascension}</b> reward; it comes from nowhere else.", "Spent only on {panel_ascension} parameters."],
         "taskium": ["A little is earned on every click on an ore, and {panel_lucky_spin} gives some.", "Spent on accepting and rerolling tasks."],
         "dungeon_key": ["One free key a day in the store, plus diamonds, store packs and {panel_lucky_spin}.", "Spent on entering a boss fight."],

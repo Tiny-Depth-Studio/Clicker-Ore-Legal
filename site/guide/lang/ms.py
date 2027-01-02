@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Diperoleh dengan <b>memecahkan bijih</b>; pekerja, masa luar talian, emas percuma setiap jam, tugasan, belon emas, langkau masa dan {panel_lucky_spin} juga memberi emas.", "Dibelanjakan untuk beliung, naik taraf dan kemahiran item."],
         "diamond": ["Diperoleh daripada <b>{panel_store}</b>, kod promosi, ganjaran musim Arena dan {panel_lucky_spin}.", "Dibelanjakan untuk pet, golem, item Infiniti, langkau masa, peti, pek kunci, serangan Arena tambahan dan untuk menyegar semula {panel_shop}."],
-        "essence": ["Ganjaran <b>{panel_awakening}</b>; bos, tugasan, {panel_trader}, pakej kedai dan {panel_lucky_spin} juga memberi sedikit.", "Dibelanjakan untuk parameter kekal {panel_awakening}."],
+        "essence": ["Ganjaran <b>{panel_awakening}</b>; bos, {panel_trader}, pakej kedai dan {panel_lucky_spin} juga memberi sedikit.", "Dibelanjakan untuk parameter kekal {panel_awakening}."],
         "pure_essence": ["Ganjaran <b>{panel_ascension}</b>; ia tidak diperoleh dari tempat lain.", "Dibelanjakan hanya untuk parameter {panel_ascension}."],
         "taskium": ["Sedikit diperoleh dengan setiap klik pada bijih, dan {panel_lucky_spin} juga memberi sedikit.", "Dibelanjakan untuk menerima dan menyegar semula tugasan."],
         "dungeon_key": ["Satu kunci percuma sehari di kedai, selain berlian, pakej kedai dan {panel_lucky_spin}.", "Dibelanjakan untuk memasuki pertarungan bos."],

@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["<b>광석을 캐서</b> 얻습니다. 작업자, 오프라인 시간, 매시간 무료 골드, 임무, 황금 풍선, 시간 건너뛰기, {panel_lucky_spin}도 골드를 줍니다.", "곡괭이, 강화, 아이템 스킬에 씁니다."],
         "diamond": ["<b>{panel_store}</b>, 프로모션 코드, 아레나 시즌 보상, {panel_lucky_spin}에서 얻습니다.", "펫, 골렘, 무한 아이템, 시간 건너뛰기, 상자, 열쇠 묶음, 아레나 추가 공격, {panel_shop} 갱신에 씁니다."],
-        "essence": ["<b>{panel_awakening}</b> 보상입니다. 보스, 임무, {panel_trader}, 상점 패키지, {panel_lucky_spin}도 조금 줍니다.", "영구 {panel_awakening} 매개변수에 씁니다."],
+        "essence": ["<b>{panel_awakening}</b> 보상입니다. 보스, {panel_trader}, 상점 패키지, {panel_lucky_spin}도 조금 줍니다.", "영구 {panel_awakening} 매개변수에 씁니다."],
         "pure_essence": ["<b>{panel_ascension}</b> 보상이며 다른 곳에서는 얻을 수 없습니다.", "{panel_ascension} 매개변수에만 씁니다."],
         "taskium": ["광석을 클릭할 때마다 조금씩 쌓이고, {panel_lucky_spin}에서도 얻습니다.", "임무를 수락하고 다시 뽑는 데 씁니다."],
         "dungeon_key": ["상점에서 하루 한 개는 무료이며, 그 외에는 다이아몬드, 상점 패키지, {panel_lucky_spin}에서 얻습니다.", "보스전에 입장할 때 씁니다."],

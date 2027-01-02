@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Tjenes ved at <b>knuse malm</b>; arbejdere, offlinetid, det gratis guld hver time, opgaver, guldballoner, tidsspring og panelet {panel_lucky_spin} giver også guld.", "Bruges på hakker, opgraderinger og genstandenes evner."],
         "diamond": ["Fås i panelet <b>{panel_store}</b>, med kampagnekoder, som sæsonbelønning i arenaen og i panelet {panel_lucky_spin}.", "Bruges på kæledyr, golemer, uendelige genstande, tidsspring, kister, nøglepakker, ekstra arenaangreb og fornyelse af udvalget i panelet {panel_shop}."],
-        "essence": ["Belønningen for en <b>{panel_awakening}</b>; bosser, opgaver, butikkens pakker og panelerne {panel_trader} og {panel_lucky_spin} giver også lidt.", "Bruges på permanente parametre i panelet {panel_awakening}."],
+        "essence": ["Belønningen for en <b>{panel_awakening}</b>; bosser, butikkens pakker og panelerne {panel_trader} og {panel_lucky_spin} giver også lidt.", "Bruges på permanente parametre i panelet {panel_awakening}."],
         "pure_essence": ["Belønningen for en <b>{panel_ascension}</b>; den fås ingen andre steder.", "Bruges kun på parametre i panelet {panel_ascension}."],
         "taskium": ["Du tjener lidt ved hvert klik på malm, og panelet {panel_lucky_spin} giver også noget.", "Bruges på at acceptere og forny opgaver."],
         "dungeon_key": ["Én gratis nøgle om dagen i butikken, og desuden for diamanter, i butikkens pakker og i panelet {panel_lucky_spin}.", "Bruges på at gå ind i en bosskamp."],

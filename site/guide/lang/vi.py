@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Kiếm được bằng cách <b>đập quặng</b>; công nhân, thời gian ngoại tuyến, vàng miễn phí mỗi giờ, nhiệm vụ, bóng bay vàng, tua thời gian và {panel_lucky_spin} cũng mang lại vàng.", "Dùng cho cuốc chim, nâng cấp và kỹ năng vật phẩm."],
         "diamond": ["Đến từ <b>{panel_store}</b>, mã khuyến mãi, phần thưởng mùa giải Đấu trường và {panel_lucky_spin}.", "Dùng mua thú cưng, golem, vật phẩm Vô cực, tua thời gian, rương, gói chìa khóa, lượt tấn công Đấu trường thêm và làm mới {panel_shop}."],
-        "essence": ["Là phần thưởng của <b>{panel_awakening}</b>; trùm, nhiệm vụ, {panel_trader}, gói trong cửa hàng và {panel_lucky_spin} cũng cho một ít.", "Dùng cho các chỉ số vĩnh viễn của {panel_awakening}."],
+        "essence": ["Là phần thưởng của <b>{panel_awakening}</b>; trùm, {panel_trader}, gói trong cửa hàng và {panel_lucky_spin} cũng cho một ít.", "Dùng cho các chỉ số vĩnh viễn của {panel_awakening}."],
         "pure_essence": ["Là phần thưởng của <b>{panel_ascension}</b>; không có nguồn nào khác.", "Chỉ dùng cho các chỉ số của {panel_ascension}."],
         "taskium": ["Mỗi cú nhấp vào quặng đều cho một chút, và {panel_lucky_spin} cũng cho một ít.", "Dùng để nhận và đổi lại nhiệm vụ."],
         "dungeon_key": ["Mỗi ngày một chìa miễn phí trong cửa hàng, ngoài ra từ kim cương, gói trong cửa hàng và {panel_lucky_spin}.", "Dùng để vào trận đấu trùm."],

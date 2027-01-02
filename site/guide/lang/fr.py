@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Gagné en <b>cassant du minerai</b> ; les ouvriers, le temps hors ligne, l'or gratuit horaire, les tâches, les ballons dorés, les sauts temporels et la {panel_lucky_spin} en rapportent aussi.", "Sert aux pioches, aux améliorations et aux compétences d'objet."],
         "diamond": ["Vient de la <b>{panel_store}</b>, des codes promo, des récompenses de saison de l'Arène et de la {panel_lucky_spin}.", "Sert aux familiers, aux golems, aux objets Infinity, aux sauts temporels, aux coffres, aux packs de clés, aux attaques d'Arène supplémentaires et aux renouvellements de l'{panel_shop}."],
-        "essence": ["La récompense de l'<b>{panel_awakening}</b> ; les boss, les tâches, le {panel_trader}, les packs de la boutique et la {panel_lucky_spin} en donnent aussi.", "Sert aux paramètres permanents d'{panel_awakening}."],
+        "essence": ["La récompense de l'<b>{panel_awakening}</b> ; les boss, le {panel_trader}, les packs de la boutique et la {panel_lucky_spin} en donnent aussi.", "Sert aux paramètres permanents d'{panel_awakening}."],
         "pure_essence": ["La récompense de l'<b>{panel_ascension}</b> ; elle ne vient de nulle part ailleurs.", "Sert uniquement aux paramètres d'{panel_ascension}."],
         "taskium": ["Un peu est gagné à chaque clic sur un minerai, et la {panel_lucky_spin} en donne aussi.", "Sert à accepter et à relancer des tâches."],
         "dungeon_key": ["Une clé gratuite par jour en boutique, plus les diamants, les packs de la boutique et la {panel_lucky_spin}.", "Sert à entrer dans un combat de boss."],

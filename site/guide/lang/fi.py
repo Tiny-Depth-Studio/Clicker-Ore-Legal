@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["Ansaitaan <b>rikkomalla malmeja</b>; kultaa tuovat myös työläiset, offline-aika, tunneittainen ilmainen kulta, tehtävät, kultaiset ilmapallot, aikahypyt ja {panel_lucky_spin}.", "Kuluu hakkuihin, parannuksiin ja esineiden taitoihin."],
         "diamond": ["Lähteitä ovat <b>{panel_store}</b>, kampanjakoodit, areenan kausipalkinnot ja {panel_lucky_spin}.", "Kuluu lemmikkeihin, golemeihin, äärettömiin esineisiin, aikahyppyihin, arkkuihin, avainpaketteihin, ylimääräisiin areenahyökkäyksiin ja {panel_shop}-valikoiman päivityksiin."],
-        "essence": ["Palkinto, jonka <b>{panel_awakening}</b> antaa; jonkin verran sitä tuovat myös pomot, tehtävät, {panel_trader}, kaupan paketit ja {panel_lucky_spin}.", "Kuluu pysyviin {panel_awakening}-parametreihin."],
+        "essence": ["Palkinto, jonka <b>{panel_awakening}</b> antaa; jonkin verran sitä tuovat myös pomot, {panel_trader}, kaupan paketit ja {panel_lucky_spin}.", "Kuluu pysyviin {panel_awakening}-parametreihin."],
         "pure_essence": ["Palkinto, jonka <b>{panel_ascension}</b> antaa; muualta sitä ei saa.", "Kuluu vain {panel_ascension}-parametreihin."],
         "taskium": ["Jokainen malmin klikkaus tuo hieman, ja jonkin verran antaa myös {panel_lucky_spin}.", "Kuluu tehtävien hyväksymiseen ja päivittämiseen."],
         "dungeon_key": ["Kaupasta saa yhden ilmaisen avaimen päivässä; lisää tuovat timantit, kaupan paketit ja {panel_lucky_spin}.", "Kuluu pomotaisteluun menemiseen."],

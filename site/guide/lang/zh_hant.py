@@ -49,7 +49,7 @@ LANG = {
     "currencies": {
         "gold": ["靠<b>敲碎礦石</b>取得；工人、離線時間、每小時免費金幣、任務、黃金氣球、時間跳躍和{panel_lucky_spin}也會帶來金幣。", "用於十字鎬、升級和物品技能。"],
         "diamond": ["來自<b>{panel_store}</b>、優惠碼、競技場賽季獎勵和{panel_lucky_spin}。", "用於寵物、魔像、無限物品、時間跳躍、寶箱、鑰匙禮包、競技場額外進攻和{panel_shop}刷新。"],
-        "essence": ["是<b>{panel_awakening}</b>的獎勵；首領、任務、{panel_trader}、商店禮包和{panel_lucky_spin}也會給一些。", "用於永久的{panel_awakening}參數。"],
+        "essence": ["是<b>{panel_awakening}</b>的獎勵；首領、{panel_trader}、商店禮包和{panel_lucky_spin}也會給一些。", "用於永久的{panel_awakening}參數。"],
         "pure_essence": ["是<b>{panel_ascension}</b>的獎勵，別處拿不到。", "只用於{panel_ascension}參數。"],
         "taskium": ["每次點擊礦石都會攢下一點，{panel_lucky_spin}也會給一些。", "用於接受任務和重新刷新任務。"],
         "dungeon_key": ["商店每天一把免費，此外來自鑽石、商店禮包和{panel_lucky_spin}。", "用於進入首領戰。"],
